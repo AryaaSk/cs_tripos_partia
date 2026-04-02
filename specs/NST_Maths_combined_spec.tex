@@ -1,0 +1,1386 @@
+\documentclass[11pt,a4paper]{article}
+
+% Geometry
+\usepackage[margin=2.5cm, top=3cm, bottom=3cm]{geometry}
+
+% Typography
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% Math
+\usepackage{amsmath,amssymb,amsfonts}
+
+% Tables
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{tabularx}
+
+% Colors
+\usepackage[table]{xcolor}
+\definecolor{tier1}{RGB}{220, 38, 38}    % Red
+\definecolor{tier2}{RGB}{234, 88, 12}    % Orange
+\definecolor{tier3}{RGB}{22, 101, 52}    % Green
+\definecolor{tier4}{RGB}{30, 64, 175}    % Blue
+\definecolor{tier1bg}{RGB}{254, 226, 226}
+\definecolor{tier2bg}{RGB}{255, 237, 213}
+\definecolor{tier3bg}{RGB}{220, 252, 231}
+\definecolor{tier4bg}{RGB}{219, 234, 254}
+\definecolor{cambridgeblue}{RGB}{0, 72, 128}
+\definecolor{lightgray}{RGB}{245, 245, 245}
+\definecolor{sectioncolor}{RGB}{0, 72, 128}
+\definecolor{highrisk}{RGB}{185, 28, 28}
+\definecolor{medrisk}{RGB}{180, 83, 9}
+\definecolor{lowrisk}{RGB}{21, 128, 61}
+
+% Headers and footers
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{cambridgeblue}{NST Mathematics Part IA --- Complete Specification}}
+\fancyhead[R]{\small\textcolor{cambridgeblue}{Papers 1 \& 2, 2010--2025}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.2pt}
+
+% Hyperlinks
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=cambridgeblue,
+    urlcolor=cambridgeblue,
+    citecolor=cambridgeblue,
+    pdfauthor={CS Tripos Revision},
+    pdftitle={NST Mathematics Part IA -- Complete Specification},
+}
+
+% Section formatting
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\color{sectioncolor}}{\thesection}{1em}{}[\vspace{-0.5em}\textcolor{sectioncolor}{\rule{\textwidth}{0.5pt}}]
+\titleformat{\subsection}{\large\bfseries\color{sectioncolor!80!black}}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{sectioncolor!60!black}}{\thesubsubsection}{1em}{}
+
+% Enumitem
+\usepackage{enumitem}
+\setlist{nosep, leftmargin=1.5em}
+
+% For code-like blocks
+\usepackage{listings}
+\lstset{
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    frame=single,
+    backgroundcolor=\color{lightgray},
+    xleftmargin=1em,
+    framexleftmargin=0.5em,
+}
+
+% Paragraph spacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\newcommand{\tierone}[1]{\textcolor{tier1}{\textbf{#1}}}
+\newcommand{\tiertwo}[1]{\textcolor{tier2}{\textbf{#1}}}
+\newcommand{\tierthree}[1]{\textcolor{tier3}{\textbf{#1}}}
+\newcommand{\tierfour}[1]{\textcolor{tier4}{\textbf{#1}}}
+
+\begin{document}
+
+% ==================== TITLE PAGE ====================
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+
+{\Huge\bfseries\textcolor{cambridgeblue}{NST Mathematics Part IA}}\\[0.8cm]
+{\Huge\bfseries\textcolor{cambridgeblue}{Complete Specification}}\\[1.5cm]
+
+{\Large Combined Paper 1 \& Paper 2}\\[0.5cm]
+{\large\textit{Compiled from Past Papers 2010--2025 (16 Years)}}\\[2cm]
+
+\textcolor{cambridgeblue}{\rule{0.6\textwidth}{1pt}}\\[1.5cm]
+
+{\large Based on analysis of Paper~1 (16 papers, 2010--2025)\\
+and Paper~2 (15 readable papers, 2010--2025, excluding corrupted 2020)}\\[1.5cm]
+
+{\large\textbf{The Definitive Reference for CS Tripos Part~IA\\Exam Preparation (25\% of CS Tripos)}}\\[2cm]
+
+\textcolor{cambridgeblue}{\rule{0.6\textwidth}{1pt}}\\[1cm]
+
+{\small Compiled \the\year}
+
+\vfill
+\end{titlepage}
+
+% ==================== TABLE OF CONTENTS ====================
+\tableofcontents
+\newpage
+
+% ==================== SECTION 1 ====================
+\section{Paper Structures at a Glance}
+
+\begin{table}[ht]
+\centering
+\begin{tabularx}{\textwidth}{l X X}
+\toprule
+\textbf{Feature} & \textbf{Paper 1} & \textbf{Paper 2} \\
+\midrule
+\textbf{Section A} & 10 short questions, 20 marks (2 each) & 10 short questions, 20 marks (1--2 each) \\
+\textbf{Section B} & 10 long questions, 20 marks each; choose 5 & 10 long questions, 20 marks each; choose 5 \\
+\textbf{Total time} & 3 hours & 3 hours (2021: $+$40 min upload for remote) \\
+\textbf{Calculators} & Allowed 2010; not permitted 2011--2025 & Allowed 2010; not permitted 2011--2025 \\
+\textbf{Starred questions} & Q19, Q20 (B course material) & Q19, Q20 (B course material) \\
+\textbf{Max raw marks} & 20 (A) + 100 (B) = 120 & 20 (A) + 100 (B) = 120 \\
+\textbf{Character} & Foundational; emphasis on core calculus, algebra, computation & More advanced; emphasis on vector calculus, Fourier, PDEs, proofs \\
+\bottomrule
+\end{tabularx}
+\caption{Comparison of Paper 1 and Paper 2 structure.}
+\end{table}
+
+\subsection{Structural Evolution}
+
+\textbf{2010--2017}: Question topics rotate positions within Section B in both papers. The same core topics appear but not always in the same numbered slot.
+
+\textbf{2018--2025}: Question numbering becomes remarkably stable in both papers:
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabularx}{\textwidth}{c X X}
+\toprule
+\textbf{Slot} & \textbf{Paper 1 Topic} & \textbf{Paper 2 Topic} \\
+\midrule
+1--10 & Mixed short: algebra, trig, differentiation, integration, vectors, series, circles & Mixed short: eigenvalues, cross products, ODEs, Taylor, Fourier, gradient, PDE, suffix notation, probability \\
+11 & Complex Numbers & Vectors: Lines, Planes, Distances \\
+12 & Multiple Integration & Scalar Fields: Stationary Points, Contours \\
+13 & ODEs (first-order always) & Vector Calculus: Line Integrals, Conservative Fields \\
+14 & Partial Differentiation / Multivariable & Probability \\
+15 & Taylor Series & ODEs (1st + 2nd order + coupled) \\
+16 & Probability & Surface/Volume Integrals, Divergence Theorem \\
+17 & Integration Techniques & Linear Algebra: Simultaneous Equations, Suffix Notation \\
+18 & Linear Algebra & Fourier Series \\
+19* & Series/Analysis (B course) & Lagrange Multipliers (B course) \\
+20* & Leibniz Rule / Lagrange Multipliers / Vector Calculus (B course) & PDEs: Wave/Heat Equation (B course) \\
+\bottomrule
+\end{tabularx}
+\caption{Stable question slot assignments (2018--2025 era).}
+\end{table}
+
+% ==================== SECTION 2 ====================
+\newpage
+\section{Complete Topic Inventory Across Both Papers}
+
+Below is every mathematical topic tested across both papers over 16 years (2010--2025), indicating which paper(s) it appears in.
+
+\subsection{Topics Appearing in BOTH Papers}
+
+{\small
+\begin{longtable}{c p{3.2cm} p{4.8cm} p{4.8cm}}
+\toprule
+\textbf{\#} & \textbf{Topic} & \textbf{P1 Role} & \textbf{P2 Role} \\
+\midrule
+\endhead
+1 & \textbf{ODEs} & Sec B every year (16/16): 1st order always; 2nd order $\sim$10/16 & Sec B every year (15/15): 1st + 2nd order + coupled every year \\
+2 & \textbf{Linear Algebra / Matrices} & Sec B every year: eigenvalues, determinants, orthogonal, diagonalisation & Sec B every year: simultaneous eqs, parametric systems, suffix notation \\
+3 & \textbf{Probability \& Statistics} & Sec B every year: continuous RVs, PDFs, CDFs, Bayes, discrete & Sec B every year: continuous RVs, combinatorics, convolution, conditional \\
+4 & \textbf{Partial Diff / Multivariable} & Sec B every year: total differentials, chain rule, exact, Jacobians & Sec B 13/15: stationary pts of $f(x,y)$, Hessian, contours, gradient \\
+5 & \textbf{Taylor / Maclaurin Series} & Sec B every year: statement + composite expansions & Sec B 8/15 (full); Sec A 13/15 \\
+6 & \textbf{Integration Techniques} & Sec B every year: by parts, substitution, partial fractions, recursion & Sec B 6/15 (reduction, Leibniz); Sec A frequently \\
+7 & \textbf{Fourier Series} & Sec B 9/16: 2011--2017, then 2023, 2025 & Sec B 11/15: full coefficients, Parseval, series summation \\
+8 & \textbf{Complex Numbers} & Sec B every year: De Moivre, loci, hyperbolic & Sec B 3/15; Sec A 8/15 \\
+9 & \textbf{Vector Algebra \& Geometry} & Sec A nearly every year; Sec B 7/16 & Sec B 14/15: triple products, planes, distances, skew lines \\
+10 & \textbf{Multiple Integration} & Sec B 11/16 standalone; embedded remaining & Sec B 13/15: volume/surface integrals in various coords \\
+11 & \textbf{Series \& Sequences} & Sec B every year (B course $\star$): convergence, $\varepsilon$-$\delta$ & Sec B 1/15 (2025 only, B course) \\
+12 & \textbf{Exact Differentials} & Sec B 11/16: test and solve & Sec B 5/15 (2012--2017); Sec A 3/15 \\
+13 & \textbf{Eigenvalues \& Eigenvectors} & Sec B every year (part of LinAlg Q) & Sec A 11/15; Sec B 8/15 (diagonalisation) \\
+14 & \textbf{PDEs} & Sec B 5/16 (wave, heat, Laplace): mostly 2010--2016 & Sec B 14/15 (B course $\star$): separation of variables, wave/heat \\
+15 & \textbf{Lagrange Multipliers} & Sec B 5/16 (B course $\star$): 2012--2014, 2023, 2025 & Sec B 10/15 (B course $\star$): geometric optimisation \\
+16 & \textbf{Curve Sketching / Stationary Pts} & Sec A 13/16: single-variable & Sec B every year as part of scalar fields \\
+17 & \textbf{Newton--Raphson Method} & Sec B 3/16 (2017, 2018, 2020) & Sec A 2/15 (2023, 2024) \\
+\bottomrule
+\end{longtable}
+}
+
+\subsection{Topics Appearing ONLY in Paper 1}
+
+{\small
+\begin{longtable}{c p{5cm} p{7cm}}
+\toprule
+\textbf{\#} & \textbf{Topic} & \textbf{Where in P1} \\
+\midrule
+\endhead
+18 & Leibniz Integral Rule & Q20$^\star$ or similar (8/16, B course) \\
+19 & Riemann Sums & Q20$^\star$ (B course, 5/16) \\
+20 & Algebra (polynomials, factorisation, inequalities) & Section A (every year) \\
+21 & Trigonometry (identities, equations) & Section A (14/16) \\
+22 & Logarithms and Exponentials & Section A (8/16) \\
+23 & Circles (centre and radius) & Section A (10/16) \\
+24 & Ellipses and Conics & Section A (5/16) \\
+25 & Binomial Theorem / Expansion & Section A (6/16) \\
+26 & Implicit Differentiation & Section A (8/16) \\
+27 & Parametric Curves (arc length, surface area) & Sec B (6/16, all 2010--2015); Sec A (4/16) \\
+28 & L'H\^{o}pital's Rule & Q19$^\star$ (B course) \\
+29 & $\varepsilon$--$\delta$ Definitions & Q19$^\star$ (B course, nearly every year) \\
+30 & $x^m\sin(1/x)$ Pathological Functions & Q19$^\star$ (B course, $\sim$6/16) \\
+31 & Gamma and Beta Functions & Section B (2010 only) \\
+32 & Volume of Revolution / Arc Length & Sec A/B (mostly 2010--2015) \\
+\bottomrule
+\end{longtable}
+}
+
+\subsection{Topics Appearing ONLY in Paper 2}
+
+{\small
+\begin{longtable}{c p{5cm} p{7cm}}
+\toprule
+\textbf{\#} & \textbf{Topic} & \textbf{Where in P2} \\
+\midrule
+\endhead
+33 & Gradient, Divergence, Curl & Q13 + Q16 + Sec A (every year) \\
+34 & Line Integrals of Vector Fields & Q13 (every year) \\
+35 & Conservative Fields \& Scalar Potentials & Q13 (every year) \\
+36 & Surface Integrals and Flux & Q16 (13/15) \\
+37 & Divergence Theorem & Q16 (9/15) \\
+38 & Stokes' Theorem & Q13/Q16 (4/15) \\
+39 & Suffix / Index Notation (Einstein) & Sec A + Q17 (8/15) \\
+40 & Coordinate System Conversions & Sec A (7/15) \\
+41 & Vector Area & Sec A (5/15) \\
+42 & Parseval's Theorem & Q18 (6/15) \\
+43 & Separation of Variables for PDEs & Q20$^\star$ (B course, $\sim$10/15) \\
+44 & d'Alembert Solution of Wave Equation & Q20$^\star$ (5/15) \\
+45 & First-Order PDEs (Characteristics) & Q20$^\star$ (5/15) \\
+46 & Change of Variables in PDEs & Q20$^\star$ (4/15) \\
+47 & Schwarz Inequality & Q19$^\star$ (2/15) \\
+48 & Matrix Exponential & Q18Z (2025 only) \\
+49 & Convolution of Probability Distributions & Q14 (4/15) \\
+50 & Coupled ODE Systems / Normal Modes & Q15 (8/15) \\
+51 & Directional Derivatives & Q12 (5/15) \\
+52 & Laplacian & Q12 + Q16 (various) \\
+53 & Quadruple Product / BAC--CAB Rule & Q11 (4/15) \\
+54 & Projection \& Reflection Operators & Q11 (2024) \\
+55 & Special Polynomials (Hermite, Laguerre) & Q20$^\star$ (2010, 2011 only) \\
+56 & Thermodynamics / Maxwell Relations & Q17Y (2013 only) \\
+57 & Geodesics / Spherical Geometry & Q12S (2011 only) \\
+58 & Cauchy--Riemann / Conformal Mapping & Q19X (2011 only) \\
+59 & Elliptic Integrals & Q16T (2011 only) \\
+60 & Clairaut's Equation / $p$-substitution & Q15Y/Q14W (2016, 2017 only) \\
+\bottomrule
+\end{longtable}
+}
+
+% ==================== SECTION 3 ====================
+\newpage
+\section{Master Frequency Table}
+
+\subsection{Section B Topics --- Combined Frequency Across Both Papers (16 years)}
+
+This table counts how many years each topic appears as a full or substantial part of a Section~B question.
+
+{\small
+\begin{longtable}{p{4.5cm} c c c p{3cm}}
+\toprule
+\textbf{Topic} & \textbf{P1 (/16)} & \textbf{P2 (/15)} & \textbf{Combined (/16)} & \textbf{Status} \\
+\midrule
+\endhead
+\textbf{ODEs (1st order)} & 16 (100\%) & 15 (100\%) & 16 (100\%) & \tierone{GUARANTEED both} \\
+\textbf{Linear Algebra} & 16 (100\%) & 15 (100\%) & 16 (100\%) & \tierone{GUARANTEED both} \\
+\textbf{Probability} & 16 (100\%) & 15 (100\%) & 16 (100\%) & \tierone{GUARANTEED both} \\
+\textbf{Taylor Series} & 16 (100\%) & 8 (53\%) & 16 (100\%) & Guaranteed P1; frequent P2 \\
+\textbf{Complex Numbers} & 16 (100\%) & 3 (20\%) & 16 (100\%) & Guaranteed P1; rare P2 B \\
+\textbf{Integration Techniques} & 16 (100\%) & 6 (40\%) & 16 (100\%) & Guaranteed P1; regular P2 \\
+\textbf{Partial Differentiation} & 16 (100\%) & 13 (87\%) & 16 (100\%) & \tierone{GUARANTEED both} \\
+\textbf{Series / Analysis (B)} & 16 (100\%) & 1 (7\%) & 16 (100\%) & Guaranteed P1 $\star$ \\
+\textbf{Vector Calculus} & 4 (25\%) & 15 (100\%) & 16 (100\%) & Guaranteed P2; rare P1 \\
+\textbf{Vectors: Lines, Planes} & 7 (44\%) & 14 (93\%) & 16 (100\%) & Guaranteed P2 B \\
+\textbf{Scalar Fields: Stat.\ Pts} & 9 (56\%) & 13 (87\%) & 16 (100\%) & Both papers frequently \\
+\textbf{Multiple Integration} & 11 (69\%) & 13 (87\%) & 16 (100\%) & Both papers frequently \\
+\textbf{Fourier Series} & 9 (56\%) & 11 (73\%) & 14 (88\%) & Standard in both \\
+\textbf{PDEs (B course)} & 5 (31\%) & 14 (93\%) & 15 (94\%) & P2 primary \\
+\textbf{Lagrange Multipliers (B)} & 5 (31\%) & 10 (67\%) & 13 (81\%) & P2 primary \\
+\textbf{Exact Differentials} & 11 (69\%) & 5 (33\%) & 13 (81\%) & P1 primary \\
+\textbf{Leibniz Integral Rule (B)} & 8 (50\%) & 4 (27\%) & 10 (63\%) & Both (B course) \\
+\textbf{2nd order + coupled ODEs} & 10 (63\%) & 15 (100\%) & 16 (100\%) & Guaranteed P2; freq P1 \\
+\textbf{Surface/Vol Integrals + Div Thm} & 0 (0\%) & 13 (87\%) & 13 (81\%) & P2 speciality \\
+\textbf{Eigenvalues / Diag (full)} & 16 (part) & 8 (53\%) & 16 (100\%) & Always present \\
+\textbf{Suffix / Index Notation} & 1 (6\%) & 8 (53\%) & 9 (56\%) & Primarily P2 \\
+\textbf{Convolution} & 0 (0\%) & 4 (27\%) & 4 (25\%) & P2 only \\
+\textbf{Parametric Curves} & 6 (38\%) & 4 (27\%) & 8 (50\%) & Disappeared post-2016 \\
+\textbf{Newton--Raphson} & 3 (19\%) & 2 (13\%) & 4 (25\%) & Rare in both \\
+\textbf{Parseval's Theorem} & 4 (25\%) & 6 (40\%) & 8 (50\%) & Moderate; tied to Fourier \\
+\textbf{Coupled ODEs / Normal Modes} & 0 (0\%) & 8 (53\%) & 8 (50\%) & P2 speciality \\
+\textbf{Wave Eqn (d'Alembert/sep)} & 2 (13\%) & 5 (33\%) & 6 (38\%) & P2 B; increasing \\
+\textbf{Heat/Diffusion Equation} & 2 (13\%) & 5 (33\%) & 6 (38\%) & P2 B \\
+\textbf{Riemann Sums} & 5 (31\%) & 0 (0\%) & 5 (31\%) & P1 B only \\
+\textbf{Gamma/Beta Functions} & 1 (6\%) & 0 (0\%) & 1 (6\%) & Likely obsolete \\
+\bottomrule
+\end{longtable}
+}
+
+\subsection{Section A Topics --- Combined Frequency}
+
+{\small
+\begin{longtable}{p{4.5cm} c c p{4cm}}
+\toprule
+\textbf{Topic} & \textbf{P1 (/16)} & \textbf{P2 (/15)} & \textbf{Notes} \\
+\midrule
+\endhead
+Polynomial factorisation & 15/16 & 0/15 & P1 only \\
+Basic differentiation & 16/16 & 0/15 & P1 only \\
+Basic integration & 15/16 & 6/15 & Primarily P1 \\
+Trigonometric identities & 14/16 & 0/15 & P1 only \\
+Vectors (dot product, angles) & 13/16 & 12/15 & Both papers \\
+Series and sums & 14/16 & 0/15 & P1 only \\
+Circles (centre, radius) & 10/16 & 0/15 & P1 only \\
+Inequalities & 9/16 & 0/15 & P1 only \\
+Curve sketching / stat.\ pts & 13/16 & 8/15 & Both papers \\
+Partial fractions & 10/16 & 0/15 & P1 only \\
+Logarithms and exponentials & 8/16 & 0/15 & P1 only \\
+Implicit differentiation & 8/16 & 0/15 & P1 only \\
+Binomial expansion & 6/16 & 0/15 & P1 only \\
+Eigenvalues of $2\times 2$ & 0/16 & 11/15 & P2 only \\
+First-order ODE (short) & 5/16 & 13/15 & Both; heavier P2 \\
+Taylor/Maclaurin (short) & part of B & 13/15 & P2 Sec A standard \\
+Fourier series (quick) & 0/16 & 8/15 & P2 only \\
+Partial derivs / gradient & 0/16 & 7/15 & P2 Sec A \\
+PDE verification & 0/16 & 7/15 & P2 Sec A \\
+Vector cross/triple product & 0/16 & 12/15 & P2 Sec A \\
+Suffix notation & 0/16 & 5/15 & P2 Sec A \\
+Surface/line integral (short) & 0/16 & 7/15 & P2 Sec A \\
+Probability (basic) & 2/16 & 12/15 & Primarily P2 Sec A \\
+Divergence/curl computation & 0/16 & 10/15 & P2 Sec A \\
+Coordinate conversions & 0/16 & 7/15 & P2 only \\
+Newton--Raphson & 1/16 & 2/15 & Rare in both \\
+Complex number arithmetic & 0/16 & 8/15 & P2 Sec A \\
+\bottomrule
+\end{longtable}
+}
+
+% ==================== SECTION 4 ====================
+\newpage
+\section{Cross-Reference: Where Topics Overlap Between P1 and P2}
+
+\subsection{Ordinary Differential Equations}
+
+{\small
+\begin{tabularx}{\textwidth}{l X X}
+\toprule
+\textbf{Aspect} & \textbf{Paper 1} & \textbf{Paper 2} \\
+\midrule
+1st order: separable & Every year & Most years \\
+1st order: integrating factor & Every year & Most years \\
+1st order: exact & 11/16 years & 5/15 (mostly 2012--2017) \\
+1st order: homogeneous ($y=vx$) & Most years & Rarely \\
+1st order: Bernoulli & Frequent (esp.\ 2013+) & Occasionally (2021) \\
+2nd order: constant coeff & 10/16 (strong 2010--2017) & Every year \\
+2nd order: all three root cases & Not systematically & 2024 tests all cases \\
+Coupled systems & Never & 8/15 years \\
+Variable coefficient & Never & Occasionally \\
+Resonance in PI & Never & 2023, 2025 \\
+Boundary/initial conditions & Sometimes & Every year \\
+\textbf{Difficulty level} & \textbf{Moderate} & \textbf{Hard} \\
+\bottomrule
+\end{tabularx}
+}
+
+\subsection{Linear Algebra / Matrices}
+
+{\small
+\begin{tabularx}{\textwidth}{l X X}
+\toprule
+\textbf{Aspect} & \textbf{Paper 1} & \textbf{Paper 2} \\
+\midrule
+Eigenvalues/eigenvectors & Every year (compute, normalise) & Most years (compute + diagonalise + powers) \\
+Determinants & Every year (compute, properties) & Every year (parametric, classify) \\
+Trace & Frequent (properties) & Frequent (cyclic, similarity) \\
+Orthogonal matrices & Frequent (definition, rotation) & Frequent (prove, Gram--Schmidt) \\
+Diagonalisation $A=PDP^{-1}$ & Several years & 2012, 2019, 2023, 2025 \\
+Matrix powers $A^n$ & Rare & 2019, 2023 \\
+Solving $Ax=b$ & Most years (direct) & Every year (parametric) \\
+Suffix/index notation & 2025 only & 8/15 years \\
+Geometric interpretation & Occasionally & Every year \\
+\textbf{Difficulty level} & \textbf{Moderate} & \textbf{Hard} \\
+\bottomrule
+\end{tabularx}
+}
+
+\subsection{Probability and Statistics}
+
+{\small
+\begin{tabularx}{\textwidth}{l X X}
+\toprule
+\textbf{Aspect} & \textbf{Paper 1} & \textbf{Paper 2} \\
+\midrule
+Continuous RVs: PDF, CDF, $\mathbb{E}[X]$, $\mathrm{Var}(X)$ & Every year & Every year \\
+Normalisation & Every year & Every year \\
+Bayes' theorem & Most years & Some years \\
+Conditional probability & Most years & Most years \\
+Discrete probability & Many years & Many years \\
+Derived distributions & Some years & Some years \\
+Convolution (pdf of $X+Y$) & Never & 4/15 years \\
+Combinatorics & Rarely & 2011, 2023, 2025 \\
+\textbf{Difficulty level} & \textbf{Moderate} & \textbf{Moderate--Hard} \\
+\bottomrule
+\end{tabularx}
+}
+
+\subsection{Partial Differentiation / Multivariable Calculus}
+
+{\small
+\begin{tabularx}{\textwidth}{l X X}
+\toprule
+\textbf{Aspect} & \textbf{Paper 1} & \textbf{Paper 2} \\
+\midrule
+Total differential $\mathrm{d}F$ & Every year & Rarely \\
+Fractional/small changes & Every year (2018+) & Never \\
+Chain rule (several vars) & Every year & Every year (gradient) \\
+Stationary points of $f(x,y)$ & 9/16 years & 13/15 (main focus) \\
+Hessian classification & When stat.\ pts appear & Every year they appear \\
+Contour sketching & When stat.\ pts appear & Every year \\
+Gradient arrows on contours & Some years & Every year \\
+Directional derivatives & Rarely & 5/15 years \\
+Laplacian & Never & Some years \\
+Degenerate critical points ($H=0$) & Never & 2024 \\
+\textbf{Difficulty level} & \textbf{Moderate} & \textbf{Hard} \\
+\bottomrule
+\end{tabularx}
+}
+
+\subsection{Fourier Series}
+
+{\small
+\begin{tabularx}{\textwidth}{l X X}
+\toprule
+\textbf{Aspect} & \textbf{Paper 1} & \textbf{Paper 2} \\
+\midrule
+Computing coefficients & 9/16 years & 11/15 years \\
+Orthogonality of trig functions & When Fourier appears & Most years \\
+Parseval's theorem & 4/16 years & 6/15 years \\
+Series summation via Fourier & When Fourier appears & Every Fourier year \\
+Half-range sine/cosine series & 2014 & 2015, 2016 \\
+Even/odd function simplifications & 2025 ($e^{|x|}$) & Most years \\
+\textbf{Difficulty level} & \textbf{Moderate} & \textbf{Hard} \\
+\bottomrule
+\end{tabularx}
+}
+
+\subsection{Complex Numbers}
+
+{\small
+\begin{tabularx}{\textwidth}{l X X}
+\toprule
+\textbf{Aspect} & \textbf{Paper 1} & \textbf{Paper 2} \\
+\midrule
+Modulus, argument, Re/Im & Every year & Sec A 8/15 \\
+De Moivre's theorem & Every year & Never as main topic \\
+Loci in Argand diagram & Every year & 1/15 (2025 as full B) \\
+Hyperbolic with complex args & Every year & Sec A (2018 only) \\
+Complex logarithm, powers & Most years & Never \\
+Particle motion in $\mathbb{C}$ & 2013, 2015 & Never \\
+Complex transformations & 2015, 2016, 2025 & 2025 \\
+\textbf{Difficulty level} & \textbf{Standard P1} & \textbf{Not a P2 focus} \\
+\bottomrule
+\end{tabularx}
+}
+
+% ==================== SECTION 5 ====================
+\newpage
+\section{Difficulty Progression from P1 to P2 for Shared Topics}
+
+\subsection{ODEs: Clear Escalation}
+
+\begin{lstlisting}
+P1 Level                          P2 Level
+---------                         ---------
+Separable: basic                  Separable: still tested but as warm-up
+Integrating factor: standard      Integrating factor: with trickier P(x)
+Exact: test and solve (frequent)  Exact: less common (mostly 2012-2017)
+Homogeneous (y=vx): frequent      Homogeneous: rare
+Bernoulli: frequent               Bernoulli: occasionally
+2nd order: 10/16 years            2nd order: EVERY YEAR, all root cases
+  (CF + PI, mostly older papers)    (resonance, repeated roots, complex,
+                                     polynomial/exponential/trig forcing)
+Coupled systems: NEVER            Coupled systems: 8/15 YEARS
+                                    (convert to 2nd order, eigenvalue)
+Variable coeff: NEVER             Variable coeff: occasionally
+\end{lstlisting}
+
+\subsection{Linear Algebra: From Computation to Understanding}
+
+\begin{lstlisting}
+P1 Level                          P2 Level
+---------                         ---------
+Compute eigenvalues/vectors       Compute AND use for diagonalisation
+det(A), Tr(A) properties          Parametric det(A(lambda)): all cases
+Solve Ax=b directly               Solve Ax=b with param: 0, 1, inf solns
+Orthogonal matrix: definition     Orthogonal: prove product (suffix)
+Gaussian elimination (2013)       Geometric interpretation: EVERY question
+Cramer's rule (2013)              Suffix notation: MOST questions (2018+)
+                                  Matrix powers via A^n = P D^n P^{-1}
+                                  Matrix exponential (2025)
+\end{lstlisting}
+
+\subsection{Probability: From Basics to Convolution}
+
+\begin{lstlisting}
+P1 Level                          P2 Level
+---------                         ---------
+PDF, CDF, E[X], Var(X)           Same + derived distributions
+Bayes' theorem                    Bayes + combinatorics
+Discrete: balls/dice              Discrete: more complex counting
+Binomial, geometric               Poisson (full question 2017)
+                                  Cauchy distribution (no finite var)
+                                  Convolution: Z = X+Y, find pdf of sum
+\end{lstlisting}
+
+\subsection{Partial Differentiation: From Chain Rule to Full Analysis}
+
+\begin{lstlisting}
+P1 Level                          P2 Level
+---------                         ---------
+Total differential dF             Stationary points: find ALL of them
+Fractional changes dF/F           Classify each (min/max/saddle/degen)
+Chain rule with u(x,y), v(x,y)   Contour sketch with gradient arrows
+Exact differential test           Directional derivatives
+Homogeneous functions             Laplacian in polar/cylindrical coords
+Jacobian determinants              Degenerate critical points (H=0)
+                                  Trajectory following gradient field
+\end{lstlisting}
+
+\subsection{Taylor Series: P1 Speciality, P2 Quick Application}
+
+\begin{lstlisting}
+P1 Level                          P2 Level
+---------                         ---------
+State theorem with remainder      Quick computation in Section A
+Full expansion of composites      General term identification
+Numerical approximation           Full Section B in ~8/15 years
+Error bounds                      Not major Section B post-2016
+Series inversion (2016, rare)
+\end{lstlisting}
+
+\subsection{Fourier Series: P1 Moderate, P2 Deep}
+
+\begin{lstlisting}
+P1 Level                          P2 Level
+---------                         ---------
+Compute a_n, b_n by integration   Compute coefficients: same techniques
+Orthogonality (2023)              Orthogonality: prove and apply
+Parseval (2011,2013,2014,2023)    Parseval: 6/15 yrs, derive identities
+Half-range series (2014)          Translation, differentiation of FS
+                                  Product-to-sum in Section A
+                                  Deduce pi^2/8, pi^2/12, pi^6/945 etc.
+\end{lstlisting}
+
+% ==================== SECTION 6 ====================
+\newpage
+\section{Topics That Bridge P1 and P2}
+
+These are topics where P1 introduces the foundations and P2 builds on them. Understanding this progression is critical for study planning.
+
+\textbf{Bridge 1: Single-Variable Calculus (P1) $\longrightarrow$ Multivariable Calculus (P2).}
+P1 teaches differentiation, integration, Taylor series, and the chain rule for one variable. P2 uses these as building blocks for gradient, divergence, curl, line integrals, surface integrals, and divergence/Stokes theorems. Without solid P1 integration skills, P2 vector calculus is inaccessible.
+
+\textbf{Bridge 2: First-Order ODEs (P1) $\longrightarrow$ Second-Order and Coupled ODEs (P2).}
+P1 drills every first-order method: separable, integrating factor, exact, homogeneous, Bernoulli. P2 assumes fluency and tests second-order constant-coefficient equations (all root cases), particular integrals (including resonance), and coupled systems.
+
+\textbf{Bridge 3: Partial Differentiation Chain Rule (P1) $\longrightarrow$ Gradient and Scalar Fields (P2).}
+P1 tests the chain rule for functions of several variables, total differentials, and exact differentials. P2 uses gradient as the foundation for stationary point analysis, directional derivatives, contour plotting, and the Laplacian.
+
+\textbf{Bridge 4: Eigenvalues/Determinants (P1) $\longrightarrow$ Parametric Systems and Suffix Notation (P2).}
+P1 computes eigenvalues and determinants. P2 uses determinants to classify parametric families of simultaneous equations, employs suffix notation for proofs, and applies eigendecomposition for matrix powers and exponentials.
+
+\textbf{Bridge 5: Basic Probability (P1) $\longrightarrow$ Convolution and Advanced Distributions (P2).}
+P1 covers PDFs, CDFs, expectation, variance, and Bayes' theorem. P2 builds with convolution integrals for sums of random variables and more complex combinatorial probability.
+
+\textbf{Bridge 6: Integration Techniques (P1) $\longrightarrow$ Fourier Coefficients and Reduction Formulae (P2).}
+P1 drills integration by parts, substitution, partial fractions, and reduction formulae. P2 requires these to compute Fourier coefficients and evaluate reduction formulae.
+
+\textbf{Bridge 7: Taylor Series (P1) $\longrightarrow$ PDE Solutions and Approximations (P2).}
+P1 builds mastery of Taylor/Maclaurin expansions. P2 uses series in PDEs, Fourier series, and approximation arguments.
+
+\textbf{Bridge 8: Multiple Integration and Coordinate Systems (P1) $\longrightarrow$ Volume/Surface Integrals (P2).}
+P1 teaches setting up double and triple integrals in cylindrical and spherical coordinates. P2 uses these for surface integrals, flux calculations, and the divergence theorem.
+
+\textbf{Bridge 9: Complex Numbers (P1) $\longrightarrow$ Hyperbolic/Trig Identities and ODE Roots (P2).}
+P1 builds fluency with complex exponentials, Euler's formula, and hyperbolic functions. P2 uses these in ODEs, Fourier series, and PDEs.
+
+\textbf{Bridge 10: Vector Algebra (P1 Section A and old Section B) $\longrightarrow$ Vector Calculus (P2).}
+P1 tests dot products, cross products, and vector magnitude. P2 builds on this with scalar/vector triple products, projection operators, and all of vector calculus.
+
+% ==================== SECTION 7 ====================
+\newpage
+\section{Consolidated Subtopic Breakdown by Major Area}
+
+\subsection{Ordinary Differential Equations (Combined P1 + P2)}
+
+\textbf{P1 frequency}: 16/16 (always). \textbf{P2 frequency}: 15/15 (always).
+
+\subsubsection{First-Order Methods (Both Papers)}
+
+\textbf{Separable}: $\dfrac{dy}{dx} = f(x)\,g(y)$
+\begin{itemize}
+\item P1 examples: $x^2 \frac{dy}{dx} = 1-xy$ (2018); $y \sin x - \cos x \frac{dy}{dx} = 0$ (2025)
+\item P2 examples: 2010 A7, 2011 A7, 2018 A7(b)
+\end{itemize}
+
+\textbf{Integrating Factor}: $\dfrac{dy}{dx} + P(x)\,y = Q(x)$, multiply by $\mu = \exp\!\bigl(\int P\,dx\bigr)$
+\begin{itemize}
+\item P1 examples: $\frac{dy}{dx} + \frac{y}{\tan x} = \cos^2 x$ (2020); $\frac{dy}{dx} - y\tan x = 1$ (2023)
+\item P2 examples: $\frac{dy}{dx} + y = e^{-x}$ (2018 A7a); $\frac{dy}{dx} + \frac{4y}{t} = 3$ (2019 A3)
+\end{itemize}
+
+\textbf{Exact}: Test $\dfrac{\partial P}{\partial y} = \dfrac{\partial Q}{\partial x}$, then integrate.
+
+\textbf{Homogeneous} ($dy/dx = f(y/x)$, substitute $v = y/x$).
+
+\textbf{Bernoulli} ($\frac{dy}{dx} + P(x)\,y = Q(x)\,y^n$, substitute $v = y^{1-n}$).
+
+\subsubsection{Second-Order Linear ODEs (P1 frequent; P2 every year)}
+
+\textbf{Complementary function} (solve $ay'' + by' + cy = 0$):
+\begin{itemize}
+\item Real distinct roots, complex roots, repeated roots --- all tested across both papers
+\end{itemize}
+
+\textbf{Particular integrals}: polynomial, exponential, trigonometric/resonance forcing.
+
+\subsubsection{Coupled First-Order Systems (P2 only)}
+
+Convert to single second-order ODE; normal modes / spring-mass systems.
+
+\subsection{Vector Calculus (P2 Speciality)}
+
+\textbf{P2 frequency}: 15/15 --- typically 2--3 full Section B questions per paper.
+
+\subsubsection{Gradient, Divergence, Curl}
+Standard identities: $\nabla \cdot (\nabla \times \mathbf{F}) = 0$;\; $\nabla \times (\nabla \phi) = \mathbf{0}$.
+
+\subsubsection{Line Integrals}
+Parametric evaluation: $\int \mathbf{F} \cdot d\mathbf{r}$ along $\mathbf{r}(t)$.
+
+\subsubsection{Conservative Fields and Scalar Potentials}
+Test: $\nabla \times \mathbf{F} = \mathbf{0}$ iff $\mathbf{F} = \nabla \Phi$. Recovery: integrate component by component.
+
+\subsubsection{Surface Integrals and Flux}
+Surfaces tested: spheres, cubes, cones, paraboloids, tetrahedra, truncated spheres, hemispheres.
+$d\mathbf{S} = \left(\dfrac{\partial \mathbf{r}}{\partial u} \times \dfrac{\partial \mathbf{r}}{\partial v}\right) du\,dv$.
+
+\subsubsection{Divergence Theorem}
+$\displaystyle\oint \nabla \cdot \mathbf{F}\, dV = \oint \mathbf{F} \cdot d\mathbf{S}$ (closed surface). P2: tested $\sim$9/15 years.
+
+\subsubsection{Stokes' Theorem}
+$\displaystyle\oint (\nabla \times \mathbf{F}) \cdot d\mathbf{S} = \oint \mathbf{F} \cdot d\mathbf{r}$ (boundary curve). P2: 2011, 2013, 2021.
+
+\subsubsection{Coordinate Systems}
+Cylindrical $(r, \theta, z)$; spherical $(r, \theta, \phi)$; Laplacian in polar coordinates.
+
+\subsection{Linear Algebra and Matrices (Combined P1 + P2)}
+
+\textbf{P1 frequency}: 16/16. \textbf{P2 frequency}: 15/15.
+
+\begin{itemize}
+\item \textbf{Eigenvalues/Eigenvectors}: Characteristic equation $\det(A - \lambda I) = 0$.
+\item \textbf{Determinants}: $\det(A)$, $\det(A^T)$, $\det(A^2)$, $\det(AB)$ properties; parametric $\det(A(\alpha))$.
+\item \textbf{Simultaneous Equations $Ax = b$}: direct solution; parametric classification.
+\item \textbf{Orthogonal Matrices}: $A^T A = I$, rotation matrices, $\det = \pm 1$.
+\item \textbf{Diagonalisation}: $A = PDP^{-1}$; matrix powers $A^n = PD^nP^{-1}$.
+\item \textbf{Suffix / Index Notation}: Einstein summation convention.
+\item \textbf{Symmetric / Antisymmetric}: $M = \tfrac{1}{2}(M+M^T) + \tfrac{1}{2}(M-M^T)$.
+\item \textbf{Matrix Exponential}: $C = \sum S^p/p!$\;; eigenvalues of $\exp(S)$; $\exp(A)$ is rotation for antisymmetric $A$.
+\item \textbf{Trace}: $\operatorname{Tr}(AB) = \operatorname{Tr}(BA)$, $\operatorname{Tr}(PQR) = \operatorname{Tr}(QRP)$.
+\end{itemize}
+
+\subsection{Probability and Statistics (Combined P1 + P2)}
+
+\textbf{P1 frequency}: 16/16. \textbf{P2 frequency}: 15/15.
+
+\begin{itemize}
+\item \textbf{Continuous RVs}: PDF, CDF, normalisation, $\mathbb{E}[X]$, $\mathrm{Var}(X)$, standard deviation, mode, median.
+\item \textbf{Specific distributions}: Binomial, Geometric, Exponential, Uniform, Cauchy, Hypergeometric, Poisson, Rayleigh, Negative binomial, Logistic.
+\item \textbf{Conditional Probability and Bayes}: $P(A|B) = P(B|A)P(A)/P(B)$.
+\item \textbf{Convolution} (P2): $f_Z(z) = \int f_X(x)\,f_Y(z-x)\,dx$.
+\item \textbf{Combinatorics}: P1 (balls, dice, cards); P2 (arrangements, permutations).
+\end{itemize}
+
+\subsection{Complex Numbers (P1 Speciality)}
+
+\textbf{P1 frequency}: 16/16. \textbf{P2 frequency}: 3/15 Sec B; 8/15 Sec A.
+
+\begin{itemize}
+\item Exponential/polar form: $z = re^{i\theta}$
+\item Complex logarithm: $\ln z = \ln|z| + i\arg(z) + 2n\pi i$ (multi-valued)
+\item Complex powers: $z^w = e^{w \ln z}$ ($i^i$, $(i^i)^i$)
+\item De Moivre's theorem: express $\cos(n\theta)$, $\sin(n\theta)$ as polynomials
+\item Roots of complex equations: $n$th roots of unity
+\item Hyperbolic functions with complex arguments
+\item Loci in Argand diagram: circles, ellipses, lines, M\"{o}bius transforms
+\end{itemize}
+
+\subsection{Taylor and Maclaurin Series (Primarily P1)}
+
+\textbf{P1 frequency}: 16/16. \textbf{P2 frequency}: 8/15 full B; 13/15 Sec A.
+
+\subsubsection{Must-Know Standard Series}
+\begin{align*}
+e^x &= 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \cdots &
+\sin x &= x - \frac{x^3}{3!} + \frac{x^5}{5!} - \cdots \\
+\cos x &= 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots &
+\ln(1+x) &= x - \frac{x^2}{2} + \frac{x^3}{3} - \cdots \\
+\sinh x &= x + \frac{x^3}{3!} + \frac{x^5}{5!} + \cdots &
+\cosh x &= 1 + \frac{x^2}{2!} + \frac{x^4}{4!} + \cdots \\
+(1+x)^n &= 1 + nx + \frac{n(n-1)}{2!}x^2 + \cdots &
+\arctan x &= x - \frac{x^3}{3} + \frac{x^5}{5} - \cdots
+\end{align*}
+
+\subsubsection{Typical Question Structure}
+\begin{enumerate}
+\item State Taylor's theorem with remainder ($\sim$10/16 years in P1)
+\item Expand 2--3 composite functions to specified order
+\item Sometimes: numerical approximation with error bound
+\end{enumerate}
+
+\subsubsection{Notable Expansions Tested}
+$17^{1/4}$, $9^{1/3}$, $33^{1/5}$, $\ln(1.1)$, $e^{\sin x}$, $\dfrac{\cosh x}{\sqrt{1+x^2}}$, $\sin(\pi e^x/2)$, $\dfrac{\sin x}{\sinh x}$, $\tanh x$.
+
+\subsection{Integration Techniques (Primarily P1)}
+
+\textbf{P1 frequency}: 16/16. \textbf{P2 frequency}: 6/15 Sec B; Sec A frequently.
+
+\begin{itemize}
+\item \textbf{Integration by parts}: standard, repeated/tabular, with recursion, $\Gamma$-type $I_n = (n-1)!$
+\item \textbf{Substitution}: trigonometric, hyperbolic, Weierstrass ($t = \tan(x/2)$), algebraic
+\item \textbf{Partial fractions}: after substitution or direct decomposition (including repeated roots)
+\item \textbf{Reduction formulae}: $I_n$ in terms of $I_{n-1}$ or $I_{n-2}$
+\item \textbf{Gaussian integral}: $\displaystyle\int_{-\infty}^{\infty} e^{-x^2}\,dx = \sqrt{\pi}$
+\item \textbf{Weierstrass substitution}: $t = \tan(x/2)$ for $\frac{1}{a+b\cos x}$ type
+\item \textbf{Riemann sums}: definition of integral as limit (P1 B course)
+\end{itemize}
+
+\subsection{Multiple Integration (Both Papers)}
+
+\textbf{P1 frequency}: 11/16 standalone. \textbf{P2 frequency}: 13/15.
+
+\subsubsection{Volume Elements}
+\begin{itemize}
+\item Cartesian: $dV = dx\,dy\,dz$
+\item Cylindrical polar: $dV = r\,dr\,d\theta\,dz$
+\item Spherical polar: $dV = r^2 \sin\theta\,dr\,d\theta\,d\phi$
+\item Polar (2D): $dA = r\,dr\,d\theta$
+\end{itemize}
+
+\subsubsection{Key Skills}
+Choosing coordinate system, setting up limits, changing order of integration, Gaussian integral derivation via polar coordinates.
+
+\subsection{Fourier Series (Both Papers)}
+
+\textbf{P1 frequency}: 9/16. \textbf{P2 frequency}: 11/15.
+
+\subsubsection{Core Skills}
+Computing $a_0$, $a_n$, $b_n$; even/odd shortcuts ($b_n=0$ for even, $a_n=0$ for odd); product-to-sum identities; full-range on $[-L,L]$; half-range sine/cosine series.
+
+\subsubsection{Parseval's Theorem}
+\[
+\frac{1}{2L}\int_{-L}^{L}|f|^2\,dx = \frac{a_0^2}{4} + \frac{1}{2}\sum_{n=1}^{\infty}(a_n^2 + b_n^2)
+\]
+Used to evaluate: $\pi^2/8$, $\pi^2/12$, $\sum 1/(2n+1)^4$, $\pi^6/945$.
+
+\subsection{PDEs (B Course --- P2 Primary)}
+
+\textbf{P2 frequency}: 14/15 (Q20$^\star$ starred). \textbf{P1}: 5/16.
+
+\begin{itemize}
+\item \textbf{Heat / Diffusion}: Separation of variables $T(x,t) = X(x)G(t)$; Neumann and Dirichlet BCs; similarity solutions; Gaussian kernel.
+\item \textbf{Wave Equation}: d'Alembert $\psi = f(x-ct)+g(x+ct)$; change of variables $\xi = x+ct$, $\eta = x-ct$; separation on finite domain; superposition; normal modes.
+\item \textbf{First-Order PDEs}: Method of characteristics (P2: 2016, 2019, 2023).
+\item \textbf{Laplace's Equation}: P2: 2011, 2016.
+\item \textbf{Change of Variables}: e.g.\ $\xi = x+y$, $\eta = x-y$ (2018); $\xi = x+2\sqrt{y}$, $\eta = x-2\sqrt{y}$ (2025).
+\end{itemize}
+
+\subsection{Lagrange Multipliers (B Course --- Both Papers)}
+
+\textbf{P2 frequency}: 10/15 (Q19$^\star$). \textbf{P1 frequency}: 5/16 (Q20$^\star$).
+
+\textbf{The Method}: Optimise $f(\mathbf{x})$ subject to $g(\mathbf{x}) = c$. Solve $\nabla f = \lambda \nabla g$ simultaneously with the constraint.
+
+\textbf{Standard problem types}: cylinder inscribed in sphere, cone inscribed in sphere, prism with fixed surface area, box volume optimisation, entropy maximisation / Boltzmann distribution, Snell's law analogy, AM--GM inequality derivation.
+
+\subsection{Series, Sequences, and Analysis (B Course --- P1 Primary)}
+
+\textbf{P1 frequency}: 16/16 (always Q19$^\star$). \textbf{P2}: 1/15 (2025).
+
+\begin{itemize}
+\item \textbf{Convergence Tests}: ratio test $\lim|a_{n+1}/a_n| < 1$; comparison test; alternating series test; $p$-series: $\sum 1/n^p$ converges iff $p > 1$.
+\item \textbf{$\varepsilon$--$\delta$ Definitions}: continuity and differentiability proofs.
+\item \textbf{Pathological Functions}: $f(x) = x^m \sin(1/x)$: $m=0$ discontinuous, $m=1$ continuous not differentiable, $m=2$ differentiable.
+\item \textbf{L'H\^{o}pital's Rule}: $0/0$ and $\infty/\infty$ forms.
+\item \textbf{Big-$O$ Notation}: comparing growth rates.
+\item \textbf{Newton--Raphson Convergence}: error recurrence, quadratic convergence proof.
+\end{itemize}
+
+\subsection{Leibniz Integral Rule (B Course --- Both Papers)}
+
+\textbf{P1 frequency}: 8/16 (Q20$^\star$). \textbf{P2}: 4/15.
+\[
+\frac{d}{dx}\int_{a(x)}^{b(x)}f(x,t)\,dt = f(x,b(x))\,b'(x) - f(x,a(x))\,a'(x) + \int_{a(x)}^{b(x)}\frac{\partial f}{\partial x}\,dt
+\]
+
+\subsection{Vectors: Lines, Planes, Distances (P2 Primary)}
+
+\textbf{P2 frequency}: 14/15 (typically Q11). \textbf{P1}: 13/16 Sec A; 7/16 Sec B.
+
+Core skills: scalar triple product (volume, coplanarity), vector triple product (BAC--CAB rule), distance from point to line $|\mathbf{t} \times (\mathbf{r}_0 - \mathbf{a})|$, shortest distance between skew lines, plane equations $\mathbf{r} \cdot \mathbf{n} = d$, projection and reflection operators.
+
+\subsection{Scalar Fields: Stationary Points and Contours}
+
+\textbf{P2 frequency}: 13/15 (Q12). \textbf{P1}: 9/16.
+
+Standard workflow (fullest in P2):
+\begin{enumerate}
+\item Given $f(x,y)$, compute $\nabla f$
+\item Find all stationary points (solve $\nabla f = \mathbf{0}$)
+\item Classify using Hessian: $H = f_{xx}f_{yy} - f_{xy}^2$
+\item Sketch contour plot with gradient arrows
+\item Sometimes: directional derivative, trajectory along gradient
+\end{enumerate}
+
+\subsection{Surface/Volume Integrals and Divergence Theorem (P2 Only)}
+
+\textbf{P2 frequency}: 13/15. \textbf{P1}: 0/16.
+
+Flux through spheres, cubes, cones, tetrahedra; surface parametrisation; divergence theorem verification; Stokes' theorem occasionally.
+
+\subsection{Algebra, Trigonometry, and Pre-Calculus (P1 Section A Only)}
+
+\textbf{P1 frequency}: Every year in Sec A. \textbf{P2}: Not tested.
+
+Polynomial factorisation, quadratic/cubic inequalities, trigonometric identities, logarithmic/exponential equations, binomial theorem, circle equations, ellipses and conics, coordinate geometry.
+
+% ==================== SECTION 8 ====================
+\newpage
+\section{Unified ``Must Know'' Priority List}
+
+This combines both papers into a single prioritised study list, ordered by total exam impact across 16 years of data.
+
+\subsection{\tierone{TIER 1: ABSOLUTE ESSENTIALS --- Non-Negotiable}}
+
+\colorbox{tier1bg}{\parbox{\dimexpr\textwidth-2\fboxsep}{%
+These topics account for the majority of available marks. Master them first.
+}}
+
+\vspace{0.5em}
+{\small
+\begin{longtable}{c p{4cm} p{3cm} p{3cm} p{2.5cm}}
+\toprule
+\textbf{\#} & \textbf{Topic} & \textbf{P1 Impact} & \textbf{P2 Impact} & \textbf{Combined} \\
+\midrule
+\endhead
+1 & \textbf{First-order ODE methods} & 20 marks (full Q/yr) & $\sim$8--10 marks & $\sim$28--30/sitting \\
+2 & \textbf{Eigenvalues, determinants, trace} & $\sim$10--15 & $\sim$10--15 & $\sim$20--30/sitting \\
+3 & \textbf{Probability: PDF, CDF, $\mathbb{E}[X]$, Var, Bayes} & 20 marks (full Q/yr) & 20 marks (full Q/yr) & 40/sitting \\
+4 & \textbf{Partial derivs: chain rule, exact differentials} & 20 marks (full Q/yr) & $\sim$5--10 & $\sim$25--30/sitting \\
+5 & \textbf{Taylor/Maclaurin series} & 20 marks (full Q/yr) & $\sim$2--4 + variable B & $\sim$22--24/sitting \\
+6 & \textbf{Integration: by parts, substitution, reduction} & 20 marks (full Q/yr) & $\sim$4--6 & $\sim$24--26/sitting \\
+7 & \textbf{Complex numbers: De Moivre, loci, hyperbolic} & 20 marks (full Q/yr) & $\sim$2--4 & $\sim$22--24/sitting \\
+8 & \textbf{Multiple integration (all coords)} & $\sim$15--20 & $\sim$10--15 & $\sim$25--35/sitting \\
+9 & \textbf{Line integrals, conservative fields} & 0--10 (B only) & 20 marks (full Q/yr) & $\sim$20--30/sitting \\
+10 & \textbf{Stationary pts $f(x,y)$: Hessian, contours} & $\sim$5--10 & 20 marks (full Q) & $\sim$25--30/sitting \\
+11 & \textbf{2nd-order ODEs: CF+PI, coupled} & $\sim$5--15 & 20 marks (full Q/yr) & $\sim$25--35/sitting \\
+12 & \textbf{Vectors: cross/dot/triple, distances, planes} & $\sim$2--4 + 20 (standalone) & 20 marks (full Q/yr) & $\sim$22--24/sitting \\
+13 & \textbf{Simultaneous linear eqs: parametric, geometric} & $\sim$5--10 & $\sim$10--15 & $\sim$15--25/sitting \\
+14 & \textbf{P1 Section A fundamentals} & 20 marks (Sec A) & 0 & 20/sitting \\
+\bottomrule
+\end{longtable}
+}
+
+\subsection{\tiertwo{TIER 2: HIGH PRIORITY --- Appears Most Years}}
+
+\colorbox{tier2bg}{\parbox{\dimexpr\textwidth-2\fboxsep}{%
+High marks available in most sittings.
+}}
+
+\vspace{0.5em}
+{\small
+\begin{longtable}{c p{7cm} p{5cm}}
+\toprule
+\textbf{\#} & \textbf{Topic} & \textbf{Papers} \\
+\midrule
+\endhead
+15 & Fourier series: coefficients, even/odd, Parseval & P1 (9/16); P2 (11/15) \\
+16 & Surface integrals, flux, divergence theorem & P2 (13/15) \\
+17 & Gradient, divergence, curl + identities & P2 (every year) \\
+18 & Orthogonal matrices: properties, proofs & Both (most years) \\
+19 & Diagonalisation: $A = PDP^{-1}$, matrix powers & P2 (8/15); P1 (4/16) \\
+20 & Suffix/index notation & P2 (8/15); P1 (1/16) \\
+21 & Exact differentials: test, integrating factors & P1 (11/16); P2 (5/15) \\
+22 & Convolution of probability distributions & P2 (4/15) \\
+\bottomrule
+\end{longtable}
+}
+
+\subsection{\tierthree{TIER 3: IMPORTANT FOR TOP MARKS (B Course / Starred)}}
+
+\colorbox{tier3bg}{\parbox{\dimexpr\textwidth-2\fboxsep}{%
+Required for Q19$^\star$ and Q20$^\star$ in both papers.
+}}
+
+\vspace{0.5em}
+{\small
+\begin{longtable}{c p{7cm} p{5cm}}
+\toprule
+\textbf{\#} & \textbf{Topic} & \textbf{Papers} \\
+\midrule
+\endhead
+23 & Lagrange multipliers: geometric optimisation & P2 (10/15 $\star$); P1 (5/16 $\star$) \\
+24 & PDEs: separation of variables, wave/heat & P2 (14/15 $\star$); P1 (5/16) \\
+25 & Series convergence tests & P1 (16/16 $\star$) \\
+26 & $\varepsilon$--$\delta$ definitions and proofs & P1 ($\star$, most years) \\
+27 & Leibniz integral rule & P1 (8/16 $\star$); P2 (4/15) \\
+28 & d'Alembert solution of wave equation & P2 (5/15 $\star$, increasing) \\
+29 & $x^m\sin(1/x)$ pathological functions & P1 ($\sim$6/16 $\star$) \\
+30 & Riemann sums & P1 (5/16 $\star$) \\
+31 & L'H\^{o}pital's rule & P1 ($\star$, occasional) \\
+32 & Parseval's theorem (standalone) & P1 (4/16); P2 (6/15) \\
+33 & Parametric curves: arc length, area & P1 (6/16, 2010--2015); P2 (4/15) \\
+\bottomrule
+\end{longtable}
+}
+
+\subsection{\tierfour{TIER 4: OCCASIONAL / NICHE}}
+
+\colorbox{tier4bg}{\parbox{\dimexpr\textwidth-2\fboxsep}{%
+Appear sometimes; worth knowing if time permits.
+}}
+
+\vspace{0.5em}
+{\small
+\begin{longtable}{c p{7cm} p{5cm}}
+\toprule
+\textbf{\#} & \textbf{Topic} & \textbf{Papers} \\
+\midrule
+\endhead
+34 & Newton--Raphson method & P1 (3/16); P2 (2/15) \\
+35 & Change of variables in PDEs & P2 (4/15 $\star$) \\
+36 & First-order PDEs / characteristics & P2 (5/15 $\star$) \\
+37 & Schwarz inequality & P2 (2/15 $\star$) \\
+38 & Matrix exponential & P2 (1/15) \\
+39 & Stokes' theorem & P2 (4/15) \\
+40 & Ellipses and conics & P1 (5/16 Sec A) \\
+41 & Binomial theorem & P1 (6/16 Sec A) \\
+42 & Hypergeometric distribution & P1 (2/16); P2 (1/15) \\
+43 & Big-$O$ notation & P1 (2/16 $\star$) \\
+44 & Coupled ODEs / normal modes & P2 (8/15) \\
+45 & Suffix notation proofs & P2 (8/15) \\
+\bottomrule
+\end{longtable}
+}
+
+% ==================== SECTION 9 ====================
+\newpage
+\section{Recommended Study Order Based on Mathematical Dependencies}
+
+The following study order respects mathematical prerequisites. Each phase builds on the previous ones.
+
+\subsection{Phase 1: Foundations (Week 1--2)}
+Prerequisites for everything else (P1 Section A material).
+\begin{enumerate}
+\item \textbf{Algebra}: polynomial factorisation, inequalities, simultaneous equations (P1)
+\item \textbf{Trigonometry}: identities, equations, double/half-angle formulae (P1)
+\item \textbf{Logarithms and exponentials}: solving equations, laws of logs (P1)
+\item \textbf{Circles, ellipses, conics}: completing the square (P1)
+\item \textbf{Vectors}: dot product, cross product, magnitude, angles (P1 + P2)
+\item \textbf{Complex number arithmetic}: Re/Im, modulus, argument, conjugate, polar form (P1)
+\end{enumerate}
+
+\subsection{Phase 2: Single-Variable Calculus (Week 2--4)}
+Required before multivariable calculus, ODEs, and integration techniques.
+\begin{enumerate}[start=7]
+\item \textbf{Differentiation}: chain rule, product rule, implicit differentiation (P1)
+\item \textbf{Integration fundamentals}: by parts, substitution (P1)
+\item \textbf{Taylor and Maclaurin series}: standard series, composite expansions (P1)
+\item \textbf{Partial fractions} (needed for integration) (P1)
+\item \textbf{Reduction formulae and recursive integrals} (P1)
+\item \textbf{Advanced substitutions}: Weierstrass ($t = \tan(x/2)$), trigonometric, hyperbolic (P1)
+\end{enumerate}
+
+\subsection{Phase 3: Complex Numbers (Week 3--4)}
+Can be studied in parallel with Phase 2.
+\begin{enumerate}[start=13]
+\item \textbf{Euler's formula, De Moivre's theorem} (P1)
+\item \textbf{Complex logarithm and powers} (P1)
+\item \textbf{Hyperbolic functions with complex arguments} (P1)
+\item \textbf{Loci in the Argand diagram} (P1)
+\end{enumerate}
+
+\subsection{Phase 4: Ordinary Differential Equations (Week 4--6)}
+Requires Phases 1--3.
+\begin{enumerate}[start=17]
+\item \textbf{Separable equations} (P1 + P2)
+\item \textbf{Integrating factor method} (P1 + P2)
+\item \textbf{Exact equations} (P1 primary)
+\item \textbf{Homogeneous ($y = vx$ substitution)} (P1)
+\item \textbf{Bernoulli equations} (P1)
+\item \textbf{2nd order: complementary function (all three root cases)} (P1 + P2)
+\item \textbf{2nd order: particular integrals} (P1 + P2)
+\item \textbf{Coupled first-order systems} (P2)
+\end{enumerate}
+
+\subsection{Phase 5: Multivariable Calculus and Partial Differentiation (Week 5--7)}
+Requires single-variable calculus (Phase 2).
+\begin{enumerate}[start=25]
+\item Partial derivatives, chain rule for several variables (P1)
+\item Total differentials, fractional changes (P1)
+\item Exact differentials: test and solve (P1)
+\item Jacobian determinants (P1)
+\item Stationary points of $f(x,y)$ (P1 + P2)
+\item Hessian matrix and classification (P2 primary)
+\item Contour sketching with gradient arrows (P2)
+\item Directional derivatives (P2)
+\item Homogeneous functions and Euler's theorem (P1)
+\item Laplacian in Cartesian and polar coordinates (P2)
+\end{enumerate}
+
+\subsection{Phase 6: Multiple Integration (Week 6--7)}
+\begin{enumerate}[start=35]
+\item Double integrals in Cartesian coordinates (P1)
+\item Polar coordinates and $r\,dr\,d\theta$ (P1)
+\item Cylindrical polar coordinates (P1 + P2)
+\item Spherical polar coordinates (P1 + P2)
+\item The Gaussian integral (P1)
+\item Triple integrals for volumes and masses (P1)
+\item Changing order of integration (P1)
+\end{enumerate}
+
+\subsection{Phase 7: Linear Algebra (Week 6--8)}
+Can be studied in parallel with Phases 5--6.
+\begin{enumerate}[start=42]
+\item Matrix operations (P1 + P2)
+\item Determinants (P1 + P2)
+\item Solving $Ax = b$ (P1 + P2)
+\item Eigenvalues and eigenvectors (P1 + P2)
+\item Orthogonal matrices (P1 + P2)
+\item Trace properties (P1 + P2)
+\item Parametric linear systems (P2)
+\item Geometric interpretation: planes in 3D (P2)
+\item Diagonalisation: $A = PDP^{-1}$, matrix powers $A^n$ (P2)
+\item Suffix/index notation (P2)
+\item Symmetric/antisymmetric decomposition (P2)
+\end{enumerate}
+
+\subsection{Phase 8: Vector Calculus (Week 7--9)}
+Requires Phases 5, 6, and vector algebra (Phase 1).
+\begin{enumerate}[start=53]
+\item Gradient of scalar fields (P2)
+\item Divergence and curl (P2)
+\item Line integrals: parametric evaluation (P2)
+\item Conservative fields: curl test and scalar potential recovery (P2)
+\item Surface integrals: parametric surfaces, flux (P2)
+\item Divergence theorem (P2)
+\item Stokes' theorem (P2)
+\item Vector identities: $\nabla \cdot (\nabla \times \mathbf{F}) = 0$, $\nabla \times (\nabla \phi) = \mathbf{0}$ (P2)
+\end{enumerate}
+
+\subsection{Phase 9: Probability and Statistics (Week 7--9)}
+Largely self-contained; requires integration (Phase 2).
+\begin{enumerate}[start=61]
+\item Discrete probability, Bayes' theorem (P1 + P2)
+\item Continuous RVs: PDF, CDF, $\mathbb{E}[X]$, $\mathrm{Var}(X)$ (P1 + P2)
+\item Derived/transformed distributions (P1 + P2)
+\item Named distributions (P1 + P2)
+\item Convolution: pdf of $X+Y$ (P2)
+\item Combinatorics (P2)
+\end{enumerate}
+
+\subsection{Phase 10: Fourier Series (Week 8--9)}
+\begin{enumerate}[start=67]
+\item Orthogonality of trigonometric functions (P1 + P2)
+\item Computing Fourier coefficients $a_n$, $b_n$ (P1 + P2)
+\item Even/odd function shortcuts (P2)
+\item Parseval's theorem (P1 + P2)
+\item Product-to-sum identities (P2 Sec A)
+\end{enumerate}
+
+\subsection{Phase 11: B Course / Starred Material (Week 9--10)}
+Only if attempting Q19 and Q20.
+\begin{enumerate}[start=72]
+\item Series convergence tests (P1)
+\item $\varepsilon$--$\delta$ definitions (P1)
+\item $x^m\sin(1/x)$ pathological functions (P1)
+\item L'H\^{o}pital's rule (P1)
+\item Leibniz integral rule (P1, P2 older era)
+\item Lagrange multipliers (P2 primary, P1 emerging)
+\item PDEs: separation of variables (P2)
+\item d'Alembert solution (P2)
+\item Change of variables in PDEs (P2)
+\item First-order PDEs: method of characteristics (P2)
+\item Riemann sums (P1)
+\end{enumerate}
+
+% ==================== SECTION 10 ====================
+\newpage
+\section{Blind Spots: Topics That Disappeared But Could Return}
+
+Topics that appeared in 2010--2017 (``old era'') but are absent or reduced in 2018--2025 (``modern era'').
+
+\subsection{HIGH-RISK Blind Spots}
+
+\textbf{\textcolor{highrisk}{1. Fourier Series in Paper 1}} (7/8 old era vs 2/8 modern era)\\
+Full 20-mark Section B question in P1 every year 2011--2017. Only appeared in P1 2023 and 2025 in modern era. \textit{Risk}: Could return at any time.
+
+\textbf{\textcolor{highrisk}{2. Vectors as Standalone P1 Section B Question}} (6/8 old era vs 1/8 modern era)\\
+Full 20-mark questions on cross product identities, distances, planes. Only P1 Q11S in 2025 brought this back. \textit{Risk}: MEDIUM-HIGH.
+
+\textbf{\textcolor{highrisk}{3. Second-Order ODEs in P1}} (7/8 old era vs 3/8 modern era)\\
+CF + PI was regular in P1 ODE questions. Modern P1 focuses on first-order. \textit{Risk}: MEDIUM.
+
+\textbf{\textcolor{highrisk}{4. Parametric Curves}} (6/8 old P1 vs 0/8 modern P1)\\
+Cycloid, cardioid, arc length, surface area of revolution. Completely absent since 2016. \textit{Risk}: MEDIUM.
+
+\textbf{\textcolor{medrisk}{5. PDEs in Paper 1}} (4/8 old era vs 1/8 modern era)\\
+Full PDE treatment moved entirely to P2. \textit{Risk}: LOW-MEDIUM for P1.
+
+\textbf{\textcolor{medrisk}{6. Exact Differentials as Full P2 Section B}} (5/8 old era vs 0/7 modern P2)\\
+Only as short Sec A question in modern P2. \textit{Risk}: MODERATE for P2.
+
+\textbf{\textcolor{medrisk}{7. Leibniz Rule as Full P2 Section B}} (3/8 old era vs 0/7 modern P2)\\
+Only in P1 now. \textit{Risk}: LOW-MODERATE.
+
+\subsection{MEDIUM-RISK Blind Spots}
+
+\begin{itemize}
+\item \textbf{Vector Calculus in Paper 1}: P1 2011, 2015, 2016 (B course starred). Only 2020 in modern era. \textit{Risk}: LOW-MEDIUM.
+\item \textbf{Special Polynomials (Hermite, Laguerre)}: P2 2010, 2011 only. \textit{Risk}: LOW. Likely removed.
+\item \textbf{Clairaut's Equation / $p$-substitution}: P2 2016, 2017 only. \textit{Risk}: LOW-MODERATE.
+\item \textbf{Cauchy--Riemann / Conformal Mapping}: P2 2011 only. \textit{Risk}: LOW.
+\item \textbf{Thermodynamics / Maxwell Relations}: P2 2013 only. \textit{Risk}: LOW.
+\item \textbf{Geodesics / Spherical Geometry}: P2 2011 only. \textit{Risk}: LOW.
+\item \textbf{Elliptic Integrals}: P2 2011 only. \textit{Risk}: LOW.
+\item \textbf{Gamma and Beta Functions}: P1 2010 only. \textit{Risk}: LOW.
+\end{itemize}
+
+\subsection{LOW-RISK Blind Spots (One-off Appearances)}
+
+{\small
+\begin{tabularx}{\textwidth}{X c c c}
+\toprule
+\textbf{Topic} & \textbf{Year(s)} & \textbf{Paper} & \textbf{Risk} \\
+\midrule
+SVD-related ($AA^T$, $A^TA$) & 2017 & P1 & \textcolor{lowrisk}{LOW} \\
+Series inversion & 2016 & P1 & \textcolor{lowrisk}{LOW} \\
+Higher-order ODEs (5th order) & 2016 & P1 & \textcolor{lowrisk}{LOW} \\
+Spectral decomposition & 2016 & P1 & \textcolor{lowrisk}{LOW} \\
+Korteweg--de Vries / Airy equation & 2010 & P1 & \textcolor{lowrisk}{LOW} \\
+Orthogonal trajectories & 2017 & P1 & \textcolor{lowrisk}{LOW} \\
+Logistic distribution & 2017 & P1 & \textcolor{lowrisk}{LOW} \\
+Particle motion in complex plane & 2013, 2015 & P1 & \textcolor{lowrisk}{LOW} \\
+Cramer's rule (explicit application) & 2013 & P1 & \textcolor{lowrisk}{LOW} \\
+Big-$O$ notation & 2013, 2021 & P1 & \textcolor{lowrisk}{LOW} \\
+Poisson's equation & 2016 & P2 & \textcolor{lowrisk}{LOW} \\
+Cayley--Hamilton theorem & 2011 & P2 & \textcolor{lowrisk}{LOW} \\
+Taylor series error bounds (full Q) & 2012 & P2 & \textcolor{lowrisk}{LOW} \\
+\bottomrule
+\end{tabularx}
+}
+
+\subsection{Summary: Blind Spot Priority for Revision}
+
+\begin{table}[ht]
+\centering
+\begin{tabularx}{\textwidth}{l X c}
+\toprule
+\textbf{Priority} & \textbf{What to Revise} & \textbf{Est.\ Time} \\
+\midrule
+\textbf{Must revise} & Fourier series (if only studying modern P1), vectors (standalone Sec B), 2nd-order ODEs & 3--4 hours \\
+\textbf{Should revise} & Parametric curves (arc length, area), exact differentials (P2 full Q style), Leibniz rule (P2 style) & 2--3 hours \\
+\textbf{Quick review} & Vector calculus in P1 context, PDE separation in P1, Clairaut's equation & 1--2 hours \\
+\textbf{Low priority} & Special polynomials, Cauchy--Riemann, thermodynamics, geodesics, $\Gamma$/$B$ functions & Skip unless time permits \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ==================== SECTION 11 ====================
+\newpage
+\section{Dependency Graph}
+
+The following graph shows mathematical prerequisites for all major topic areas.
+
+\begin{lstlisting}
+Algebra & Trig (P1 Sec A)
+    |
+    v
+Single-Variable Calculus (P1 Q15, Q17)
+    |
+    +--> Complex Numbers (P1 Q11)
+    |         |
+    |         v
+    |     ODE Characteristic Equations (P1 + P2)
+    |         |
+    |         v
+    |     Coupled ODE Systems (P2 Q15)
+    |
+    +--> Integration Techniques (P1 Q17)
+    |         |
+    |         +--> Fourier Coefficients (P1 2011-17,23,25; P2 Q18)
+    |         +--> Reduction Formulae (P1 Q17; P2 2023)
+    |         +--> Multiple Integration (P1 Q12)
+    |         |         --> Surface Integrals (P2 Q16)
+    |         +--> Leibniz Integral Rule (P1 Q20*; P2 old era)
+    |
+    +--> Partial Differentiation (P1 Q14)
+    |         |
+    |         +--> Stationary Points f(x,y) (P1 Q14; P2 Q12)
+    |         +--> Gradient (P2 Q12, Q13)
+    |         +--> Divergence, Curl (P2 Q13, Q16)
+    |         +--> PDEs (P1 old era; P2 Q20*)
+    |         +--> Exact Differentials (P1 Q13/Q14; P2 old era)
+    |         +--> Lagrange Multipliers (P1 Q20*; P2 Q19*)
+    |
+    +--> ODEs First-Order (P1 Q13)
+              |
+              v
+          ODEs Second-Order (P1 old + occasional; P2 Q15)
+              |
+              v
+          Coupled Systems (P2 Q15)
+              |
+              v
+          Normal Modes (P2, older years)
+
+Vectors: Dot/Cross (P1 Sec A; P1 Sec B 2010-2015, 2025)
+    |
+    +--> Triple Products (P2 Q11)
+    +--> Line Integrals (P2 Q13)
+    +--> Surface Integrals (P2 Q16)
+    +--> Projection/Reflection Operators (P2 Q11, 2024)
+
+Eigenvalues (P1 Q18)
+    |
+    +--> Diagonalisation (P1 occasional; P2 Q17)
+    +--> Matrix Powers A^n (P2 Q17)
+    +--> Matrix Exponential (P2 Q18, 2025)
+    +--> Coupled ODE Systems (P2 Q15)
+    +--> PDE Separation of Variables (P2 Q20*)
+
+Probability Basics (P1 Q16)
+    |
+    +--> Convolution (P2 Q14)
+    +--> Combinatorics (P2 Q14)
+    +--> Named Distributions (both papers)
+
+Taylor Series (P1 Q15)
+    |
+    +--> Fourier Series (both papers)
+    +--> PDE Solutions (P2 Q20*)
+    +--> Numerical Approximation (P1 Q15)
+
+Series Convergence (P1 Q19*)
+    |
+    +--> Epsilon-Delta Analysis (P1 Q19*)
+    +--> L'Hopital's Rule (P1 Q19*)
+    +--> Pathological Functions (P1 Q19*)
+\end{lstlisting}
+
+% ==================== SECTION 12 ====================
+\newpage
+\section{Exam Strategy and Technique}
+
+\subsection{Time Allocation}
+
+\begin{table}[ht]
+\centering
+\begin{tabularx}{\textwidth}{l X X}
+\toprule
+& \textbf{Paper 1} & \textbf{Paper 2} \\
+\midrule
+\textbf{Section A} & $\sim$30--40 min for 10 questions (2 marks each) & $\sim$30--40 min for 10 questions (1--2 marks each) \\
+\textbf{Section B} & $\sim$25--30 min per question, choose 5 of 10 & $\sim$25--30 min per question, choose 5 of 10 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Optimal Question Selection}
+
+\textbf{Paper 1 --- Choose 5 from:}
+\begin{itemize}
+\item Q11 (Complex Numbers) --- guaranteed, well-defined, practiseable
+\item Q12 (Multiple Integration) --- guaranteed format, physical intuition helps
+\item Q13 (ODEs) --- guaranteed, method-driven, predictable
+\item Q14 (Partial Differentiation) --- guaranteed, computation-heavy
+\item Q15 (Taylor Series) --- guaranteed, pattern-driven
+\item Q16 (Probability) --- guaranteed, self-contained
+\item Q17 (Integration Techniques) --- guaranteed, showcases skills
+\item Q18 (Linear Algebra) --- guaranteed, computation + some proof
+\item Q19$^\star$ (Series/Analysis) --- B course, for strong students
+\item Q20$^\star$ (Leibniz/Lagrange/Vector Calculus) --- B course, for strong students
+\end{itemize}
+
+\textbf{Paper 2 --- Choose 5 from:}
+\begin{itemize}
+\item Q11 (Vectors) --- guaranteed, systematic
+\item Q12 (Scalar Fields) --- guaranteed, follow the recipe
+\item Q13 (Vector Calculus / Line Integrals) --- guaranteed, parametric computation
+\item Q14 (Probability) --- guaranteed, similar to P1 but with convolution
+\item Q15 (ODEs) --- guaranteed, more challenging than P1
+\item Q16 (Surface Integrals / Div Theorem) --- most years, geometrically demanding
+\item Q17 (Linear Algebra) --- guaranteed, parametric + suffix notation
+\item Q18 (Fourier Series) --- most years, systematic
+\item Q19$^\star$ (Lagrange Multipliers) --- B course
+\item Q20$^\star$ (PDEs) --- B course
+\end{itemize}
+
+\subsection{Cross-Paper Synergies}
+
+\begin{table}[ht]
+\centering
+{\small
+\begin{tabularx}{\textwidth}{X X X}
+\toprule
+\textbf{Study Focus} & \textbf{P1 Benefit} & \textbf{P2 Benefit} \\
+\midrule
+Integration techniques & Q17 directly & Fourier coefficients (Q18), surface integrals (Q16) \\
+Eigenvalues & Q18 directly & Q17, Section A, coupled ODEs (Q15) \\
+Taylor series & Q15 directly & Section A, PDE solutions \\
+Partial derivatives & Q14 directly & Q12 (stationary pts), Q13 (gradient/curl) \\
+Complex numbers & Q11 directly & ODE characteristic equations (Q15) \\
+Coordinate systems & Q12 directly & Q16 (surface integrals), Section A \\
+Probability basics & Q16 directly & Q14 directly \\
+First-order ODEs & Q13 directly & Q15 warm-up parts \\
+Fourier series & Q17Z/Q18R & Q18 directly \\
+\bottomrule
+\end{tabularx}
+}
+\end{table}
+
+\subsection{Common Pitfalls Across Both Papers}
+
+\begin{enumerate}
+\item \textbf{Forgetting the complementary function} when solving inhomogeneous ODEs (both papers)
+\item \textbf{Wrong sign in cross product} --- use determinant formula carefully (P2)
+\item \textbf{Not testing if a field is conservative} before computing line integrals (P2)
+\item \textbf{Hessian test fails at degenerate point ($H=0$)} --- need cross-section analysis (P2)
+\item \textbf{Fourier series: wrong period/normalisation} --- check the interval carefully (both)
+\item \textbf{Forgetting normalisation} in probability questions (both papers)
+\item \textbf{Parametric linear algebra: not checking ALL cases} of the parameter (both)
+\item \textbf{Taylor series: forgetting to state the theorem} when asked (P1 --- 4 free marks)
+\item \textbf{Surface integrals: wrong orientation of normal} (P2)
+\item \textbf{Coupled ODEs: algebraic errors during conversion} to single 2nd-order equation (P2)
+\item \textbf{Resonance in ODEs}: when forcing is a solution of the homogeneous equation, multiply PI by $x$ (or $x^2$ for repeated roots)
+\item \textbf{Exact differential test}: always check $\partial P/\partial y = \partial Q/\partial x$ before solving
+\item \textbf{Convolution integrals}: limits depend on the support of the pdfs --- draw a diagram
+\end{enumerate}
+
+\subsection{Era-Specific Advice}
+
+\begin{itemize}
+\item \textbf{If revising from 2010--2017 papers}: expect questions to rotate position in Section B. The core content is identical to modern papers, but Fourier series, parametric curves, exact differentials (P2), and Leibniz rule (P2) appear more frequently.
+\item \textbf{If revising from 2018--2025 papers only}: be aware of the blind spots in Section~10. In particular, Fourier series (P1), standalone vector questions (P1), second-order ODEs (P1), and parametric curves could return.
+\item \textbf{The overall difficulty and structure has remained remarkably consistent across all 16 years.} The exam tests the same mathematical skills year after year; only the packaging and emphasis shift.
+\end{itemize}
+
+\vfill
+
+\begin{center}
+\textcolor{cambridgeblue}{\rule{0.6\textwidth}{0.5pt}}\\[0.5em]
+{\small\textit{Master specification generated from analysis of Cambridge NST Mathematics Part IA Paper~1 (2010--2025, 16 papers) and Paper~2 (2010--2025, 15 readable papers with 2020 excluded due to corruption). This document covers 16 years of examination data and is the single authoritative reference for CS Tripos Part~IA mathematics exam preparation.}}
+\end{center}
+
+\end{document}

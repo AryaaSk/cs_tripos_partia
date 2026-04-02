@@ -1,0 +1,3266 @@
+{
+  "last_updated": "2026-04-02",
+  "total_spec_points": 343,
+  "overall_confidence": 0.004,
+  "papers": {
+    "P1": {
+      "modules": {
+        "Foundations of Computer Science": {
+          "topics": {
+            "ocaml_recursive_functions": {
+              "name": "Writing recursive functions in OCaml",
+              "description": "Define recursive functions on lists and custom types using let rec, including base cases and recursive cases",
+              "confidence": 0.09,
+              "times_tested": 1,
+              "times_correct": 0,
+              "last_tested": "2026-04-02",
+              "frequency": "16/16"
+            },
+            "ocaml_algebraic_datatypes": {
+              "name": "Algebraic/variant datatypes in OCaml",
+              "description": "Define custom variant types (e.g., type colour = Red | Blue), records, and use them in functions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "ocaml_higher_order_functions": {
+              "name": "Higher-order functions (map, fold, filter)",
+              "description": "Use and implement map, fold_left, fold_right, filter, and function composition in OCaml",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "11/16"
+            },
+            "ocaml_pattern_matching": {
+              "name": "Pattern matching in OCaml",
+              "description": "Write match expressions with exhaustive patterns, nested patterns, and wildcard patterns",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "ocaml_list_operations": {
+              "name": "List operations and manipulation",
+              "description": "Implement list reversal, concatenation, filtering, zipping, and other standard list operations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "ocaml_complexity_analysis": {
+              "name": "Time complexity of OCaml functions",
+              "description": "Analyse the time complexity of recursive OCaml functions, including tail-recursive vs non-tail-recursive",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/16"
+            },
+            "ocaml_type_inference": {
+              "name": "ML/OCaml type inference",
+              "description": "Determine the type of OCaml expressions, understand polymorphic types like 'a list and 'a -> 'b",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/16"
+            },
+            "ocaml_exceptions_options": {
+              "name": "Exceptions and option types",
+              "description": "Use Some/None option types and exception handling (raise, try...with) for error cases in OCaml",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16"
+            },
+            "ocaml_tree_structures": {
+              "name": "Tree data structures in OCaml",
+              "description": "Define and manipulate binary trees, quadtrees, and expression trees as algebraic datatypes",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/16"
+            },
+            "ocaml_currying": {
+              "name": "Currying and partial application",
+              "description": "Understand and use curried functions, partial application, and the difference between curried and tupled arguments",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "ocaml_lazy_evaluation": {
+              "name": "Lazy evaluation and sequences",
+              "description": "Implement lazy sequences using thunks (unit -> 'a), merge ascending sequences, and handle non-termination",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/16"
+            },
+            "ocaml_mutable_state": {
+              "name": "Mutable state vs pure functional",
+              "description": "Use ref cells for mutable state in OCaml, compare imperative and functional approaches, closures for encapsulated state",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "ocaml_set_representations": {
+              "name": "Set representations and operations",
+              "description": "Implement sets as ordered/unordered lists or interval lists, with union, intersection, and membership operations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "ocaml_code_debugging": {
+              "name": "Debugging OCaml code",
+              "description": "Find and fix errors in provided OCaml code, explain what corrections are needed and why",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "ocaml_expression_evaluation": {
+              "name": "Expression evaluation and reduction",
+              "description": "Build expression trees, evaluate them, represent in Polish notation, and perform step-by-step reduction",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "ocaml_permutation_generation": {
+              "name": "Permutation generation algorithms",
+              "description": "Generate all permutations of a list in OCaml, analyse laziness issues, combinatorial enumeration in functional style",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16 (2010-2017)"
+            },
+            "ocaml_game_search": {
+              "name": "Game/state-space search in OCaml",
+              "description": "Implement DFS/BFS game search, depth-limited search, iterative deepening, cycle detection in functional style",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            }
+          }
+        },
+        "Object-Oriented Programming": {
+          "topics": {
+            "java_generics_type_erasure": {
+              "name": "Java generics and type erasure",
+              "description": "Understand type erasure at runtime, wildcards (? extends, ? super), PECS principle, casting rules between generic types",
+              "confidence": 0.135,
+              "times_tested": 1,
+              "times_correct": 0,
+              "last_tested": "2026-04-02",
+              "frequency": "9/16"
+            },
+            "java_writing_classes": {
+              "name": "Writing Java classes from specification",
+              "description": "Implement Java classes with proper fields, constructors, methods, and adherence to given specifications",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "java_inheritance_hierarchy": {
+              "name": "Inheritance and class hierarchy design",
+              "description": "Design class hierarchies using extends/implements, choose between abstract classes and interfaces, handle diamond problem",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/16"
+            },
+            "java_uml_diagrams": {
+              "name": "UML class diagrams",
+              "description": "Draw and interpret UML class diagrams showing inheritance, association, composition, and interfaces",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "java_uml_sequence_diagrams": {
+              "name": "UML sequence diagrams",
+              "description": "Draw and interpret UML sequence diagrams showing object interactions over time, lifelines, messages, activation bars, and return values",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16 (2010-2017)"
+            },
+            "java_open_closed_principle": {
+              "name": "Open-Closed Principle",
+              "description": "Explain and apply the principle that classes should be open for extension but closed for modification",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "java_four_oop_principles": {
+              "name": "Four OOP principles",
+              "description": "Explain encapsulation, abstraction, inheritance, and polymorphism with examples and how they support good design",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "java_immutability": {
+              "name": "Immutability in Java",
+              "description": "Make classes immutable using final fields, no setters, defensive copies; explain advantages (thread safety) and disadvantages",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16"
+            },
+            "java_access_modifiers": {
+              "name": "Access modifiers (public/private/protected/default)",
+              "description": "Explain visibility rules for each modifier, best practices for field visibility, final and static modifiers",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/16"
+            },
+            "java_comparable_comparator": {
+              "name": "Comparable vs Comparator",
+              "description": "Implement Comparable and Comparator interfaces for custom ordering, use with PriorityQueue and Collections.sort",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "java_multiple_inheritance": {
+              "name": "Multiple inheritance and interfaces",
+              "description": "Explain diamond problem, Java's solution with interfaces, default methods, and their implications",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "java_static_fields_methods": {
+              "name": "Static fields and methods",
+              "description": "Understand class-level vs instance-level members, implications of static, shared state between instances",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "java_liskov_substitution": {
+              "name": "Liskov Substitution Principle",
+              "description": "Subtypes must be substitutable for base types without altering program correctness",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "java_single_responsibility": {
+              "name": "Single Responsibility Principle",
+              "description": "Each class should have one reason to change; identify violations and refactor accordingly",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "java_cohesion_coupling": {
+              "name": "Cohesion and coupling",
+              "description": "Distinguish high/low cohesion and tight/loose coupling; explain why high cohesion and loose coupling are desirable",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "java_type_system_primitives": {
+              "name": "Java type system (primitives, auto-boxing)",
+              "description": "Distinguish primitive types from objects, understand auto-boxing/unboxing, memory storage differences",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "java_equals_hashcode": {
+              "name": "equals/hashCode contract",
+              "description": "Implement equals and hashCode correctly, understand the contract between them, null handling",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "java_covariant_arrays": {
+              "name": "Covariant arrays vs invariant generics",
+              "description": "Explain why Java arrays are covariant (dangerous) while generics are invariant (safe), runtime exceptions from covariant arrays",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "java_singleton_pattern": {
+              "name": "Singleton design pattern",
+              "description": "Implement Singleton with lazy instantiation, final/Cloneable considerations, thread safety, inheritance problems",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16 (2010-2017)"
+            },
+            "java_deep_shallow_clone": {
+              "name": "Deep vs shallow cloning",
+              "description": "Implement deep cloning of object graphs, explain shallow vs deep copy semantics, Cloneable marker interface",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16 (2010-2017)"
+            },
+            "java_overloading_overriding_shadowing": {
+              "name": "Overloading vs overriding vs shadowing",
+              "description": "Distinguish method overloading (compile-time), overriding (runtime polymorphism), and field shadowing; trace output of inheritance code",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "java_checked_exceptions": {
+              "name": "Checked vs unchecked exceptions and hierarchy design",
+              "description": "Design exception hierarchies, advantages of checked exceptions over return values, when to use checked vs unchecked",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "java_observer_pattern": {
+              "name": "Observer design pattern",
+              "description": "Observer/Observable pattern, event-driven updates, publish-subscribe, decoupling subjects from observers",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "java_strategy_pattern": {
+              "name": "Strategy design pattern",
+              "description": "Encapsulating algorithms as interchangeable objects, runtime algorithm selection, composition over inheritance",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "java_decorator_pattern": {
+              "name": "Decorator design pattern",
+              "description": "Wrapping objects to add behaviour dynamically, decorator vs inheritance, java.io as decorator example",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "java_factory_pattern": {
+              "name": "Factory / Abstract Factory pattern",
+              "description": "Factory method, abstract factory, encapsulating object creation, decoupling client from concrete classes",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "java_adapter_pattern": {
+              "name": "Adapter design pattern",
+              "description": "Converting one interface to another, class adapter vs object adapter, wrapping incompatible interfaces",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "java_composite_pattern": {
+              "name": "Composite design pattern",
+              "description": "Tree structures of objects, uniform treatment of individual and composite objects, part-whole hierarchies",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "java_iterator_pattern": {
+              "name": "Iterator design pattern",
+              "description": "Sequential access to elements without exposing underlying representation, Iterable/Iterator interfaces, for-each loop",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "java_template_method_pattern": {
+              "name": "Template Method design pattern",
+              "description": "Defining skeleton of algorithm in superclass, subclasses override specific steps, Hollywood Principle",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "java_command_pattern": {
+              "name": "Command design pattern",
+              "description": "Encapsulating requests as objects, undo/redo, queuing commands, decoupling invoker from receiver",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "java_state_pattern": {
+              "name": "State design pattern",
+              "description": "Object behaviour changes based on internal state, state transitions, alternative to large switch statements",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "java_flyweight_pattern": {
+              "name": "Flyweight design pattern",
+              "description": "Sharing common state between many objects to reduce memory usage, intrinsic vs extrinsic state",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "java_proxy_pattern": {
+              "name": "Proxy design pattern",
+              "description": "Placeholder object controlling access to another object, virtual proxy, protection proxy, remote proxy",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "java_mvc_pattern": {
+              "name": "Model-View-Controller (MVC)",
+              "description": "Separating data model, UI view, and control logic, observer for view updates, strategy for controller",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            }
+          }
+        },
+        "Introduction to Probability": {
+          "topics": {
+            "prob_binomial_distribution": {
+              "name": "Binomial distribution",
+              "description": "State PMF of B(n,p), compute probabilities, expectation np and variance np(1-p), apply to real scenarios",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/6"
+            },
+            "prob_expectation_variance": {
+              "name": "Expectation and variance",
+              "description": "Compute E[X] and Var(X) for discrete and continuous distributions, use linearity of expectation",
+              "confidence": 0.24,
+              "times_tested": 1,
+              "times_correct": 1,
+              "last_tested": "2026-04-02",
+              "frequency": "6/6"
+            },
+            "prob_poisson_distribution": {
+              "name": "Poisson distribution and approximation",
+              "description": "State PMF of Poi(lambda), use as approximation to Binomial when n large and p small (np = lambda)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/6"
+            },
+            "prob_geometric_distribution": {
+              "name": "Geometric distribution",
+              "description": "State PMF, compute expectation 1/p and variance, understand memoryless property for discrete case",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/6"
+            },
+            "prob_normal_distribution": {
+              "name": "Normal distribution and approximation",
+              "description": "Use Normal N(mu, sigma^2), standardise to Z, apply Normal approximation to Binomial for large n",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/6"
+            },
+            "prob_exponential_distribution": {
+              "name": "Exponential distribution",
+              "description": "State PDF of Exp(lambda), memoryless property P(X>s+t|X>s)=P(X>t), minimum of exponentials",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/6"
+            },
+            "prob_uniform_distribution": {
+              "name": "Continuous uniform distribution",
+              "description": "State PDF of Uni(a,b), compute probabilities, CDF, expectation and variance",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/6"
+            },
+            "prob_hypergeometric_distribution": {
+              "name": "Hypergeometric distribution",
+              "description": "Model sampling without replacement, state PMF, compute probabilities for draws from mixed populations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/6"
+            },
+            "prob_unbiased_estimators": {
+              "name": "Unbiased estimators",
+              "description": "Construct estimators for distribution parameters, prove E[estimator] = parameter, compare estimators via MSE",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/6"
+            },
+            "prob_joint_distributions": {
+              "name": "Joint distributions and independence",
+              "description": "Construct joint distribution tables, compute marginals, test independence via P(A,B)=P(A)P(B)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/6"
+            },
+            "prob_covariance": {
+              "name": "Covariance",
+              "description": "Compute Cov(X,Y) = E[XY] - E[X]E[Y], understand relationship to independence",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/6"
+            },
+            "prob_bayes_theorem": {
+              "name": "Conditional probability and Bayes' theorem",
+              "description": "Apply Bayes' theorem P(A|B) = P(B|A)P(A)/P(B), compute posterior probabilities",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/6"
+            },
+            "prob_chebyshev_markov": {
+              "name": "Chebyshev's and Markov's inequalities",
+              "description": "State and apply Markov's inequality P(X>=a) <= E[X]/a and Chebyshev's P(|X-mu|>=k) <= Var(X)/k^2",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/6"
+            },
+            "prob_cdf_pdf_derivation": {
+              "name": "CDF and PDF derivation",
+              "description": "Derive PDF from CDF by differentiation, derive CDF of transformed random variables",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/6"
+            },
+            "prob_central_limit_theorem": {
+              "name": "Central Limit Theorem",
+              "description": "State CLT: sum of n iid RVs approaches Normal as n->infinity, apply to approximate probabilities",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/6"
+            }
+          }
+        },
+        "Algorithms": {
+          "topics": {
+            "alg_sorting_mergesort": {
+              "name": "Mergesort analysis",
+              "description": "Two-way vs three-way mergesort, bottom-up variant, recurrence T(n)=2T(n/2)+O(n), stability, bug finding",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "alg_sorting_quicksort": {
+              "name": "Quicksort analysis",
+              "description": "Best/worst/average case complexity, pivot selection strategies, comparison with other sorts",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "alg_sorting_heapsort": {
+              "name": "Heapsort analysis",
+              "description": "Heap construction, heapsort best/worst case O(n log n), comparison with other sorting algorithms",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "alg_hash_tables_chaining": {
+              "name": "Hash tables with chaining",
+              "description": "Implementation with linked lists, load factor analysis, average/worst case O(1+alpha) lookup",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/16"
+            },
+            "alg_hash_tables_open_addressing": {
+              "name": "Hash tables with open addressing",
+              "description": "Linear/quadratic probing, DELETED markers, probe sequence coverage, rehashing triggers",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "alg_bst_properties_operations": {
+              "name": "BST properties and operations",
+              "description": "BST invariant (local vs global), insertion, deletion (deleteRoot), successor function, in-order traversal",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "9/16"
+            },
+            "alg_balanced_trees": {
+              "name": "Balanced trees (2-3, 2-3-4, red-black, B-trees)",
+              "description": "Construction step-by-step, splitting nodes, red violations and resolution, left-leaning RB trees",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "alg_amortised_analysis": {
+              "name": "Amortised analysis (potential method)",
+              "description": "Define potential function, compute amortised cost, apply to dynamic arrays, hash table rehashing, stacks",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "alg_dijkstra_shortest_paths": {
+              "name": "Dijkstra's algorithm and shortest paths",
+              "description": "Dijkstra correctness proof, complexity with different priority queues, bidirectional variant, second shortest path",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/16"
+            },
+            "alg_dfs_bfs": {
+              "name": "DFS and BFS",
+              "description": "DFS correctness (all reachable vertices visited), BFS running time on adjacency matrix/list, origin finding",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "alg_spanning_trees": {
+              "name": "Minimum/maximum spanning trees",
+              "description": "Kruskal's and Boruvka's algorithms, correctness proofs, connected components, O(E + V log V) analysis",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "alg_dynamic_programming": {
+              "name": "Dynamic programming",
+              "description": "Identify optimal substructure, write recursive formulation, memoisation, reduction to known DP problems (LIS/LDS)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "alg_greedy_algorithms": {
+              "name": "Greedy algorithms",
+              "description": "Greedy choice property, exchange argument correctness proofs, car refuelling problem",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "alg_network_flow": {
+              "name": "Network flow (max-flow min-cut)",
+              "description": "Ford-Fulkerson method, flow conservation, max-flow min-cut theorem, undirected network flow",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "alg_correctness_proofs": {
+              "name": "Algorithm correctness proofs",
+              "description": "Prove algorithms return correct results using loop invariants, induction, or contradiction; construct counterexamples",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "14/16"
+            },
+            "alg_complexity_analysis": {
+              "name": "Asymptotic complexity analysis",
+              "description": "Derive Big-O, Theta, Omega from pseudocode; understand definitions and relationships between notations",
+              "confidence": 0.12,
+              "times_tested": 1,
+              "times_correct": 0,
+              "last_tested": "2026-04-02",
+              "frequency": "16/16"
+            },
+            "alg_recurrence_relations": {
+              "name": "Recurrence relations and Master Theorem",
+              "description": "Solve T(n)=aT(n/b)+f(n) using Master Theorem, solve non-standard recurrences, Akra-Bazzi style analysis",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16"
+            },
+            "alg_lower_bounds_impossibility": {
+              "name": "Lower bounds and impossibility proofs",
+              "description": "Prove lower bounds using Omega notation, impossibility of universal compression, amortised impossibility arguments",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "alg_fibonacci_heaps": {
+              "name": "Fibonacci heaps",
+              "description": "Structure and operations, constructing degenerate heaps, use with Dijkstra, comparison with other priority queues",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "alg_disjoint_sets": {
+              "name": "Disjoint sets (union-find)",
+              "description": "Weighted union and path compression, amortised analysis, alpha-balanced trees",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "alg_bipartite_matching": {
+              "name": "Bipartite matching",
+              "description": "Class roster allocation, correctness of matching algorithms, augmenting paths",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "alg_huffman_coding": {
+              "name": "Huffman coding",
+              "description": "Huffman tree construction, compression factor calculation, impossibility of universal lossless compression",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "alg_tree_traversals": {
+              "name": "Tree traversals (pre/in/post-order)",
+              "description": "Pre-order, in-order, post-order representations, reconstruct tree from traversal, string encoding",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "alg_pseudocode_writing": {
+              "name": "Pseudocode writing and tracing",
+              "description": "Write correct pseudocode for algorithms, trace algorithms on examples step by step",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "alg_linked_lists": {
+              "name": "Linked list implementations",
+              "description": "XOR doubly-linked lists (DLLx), circular variants, pointer manipulation, stable partition on linked lists",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "alg_data_structure_design": {
+              "name": "Data structure design for applications",
+              "description": "Design data structures for specific problems (e.g., top-k tracking, online median, bestseller lists), analyse trade-offs",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "alg_sorting_general": {
+              "name": "Sorting algorithm comparison",
+              "description": "Compare bubblesort, insertion sort, heapsort, mergesort, quicksort: best/worst/average case, stability, in-place properties",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "alg_topological_sort": {
+              "name": "Topological sort (for DAGs)",
+              "description": "Topological ordering of directed acyclic graphs using DFS or Kahn's algorithm, applications to dependency resolution",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "alg_bucket_sort": {
+              "name": "Bucket sort",
+              "description": "Distribute elements into buckets, sort each bucket, concatenate; average O(n+k) time, assumptions on input distribution",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "alg_radix_sort": {
+              "name": "Radix sort",
+              "description": "Sort by digit position (LSD or MSD), O(d(n+k)) complexity, non-comparison-based sorting, stability requirement",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "alg_counting_sort": {
+              "name": "Counting sort",
+              "description": "Count occurrences of each key, compute prefix sums, place elements; O(n+k) time, non-comparison-based, stable",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "alg_selection_sort": {
+              "name": "Selection sort",
+              "description": "Repeatedly find minimum element and swap into sorted position; O(n^2) time, in-place, not stable",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "alg_bellman_ford": {
+              "name": "Bellman-Ford algorithm",
+              "description": "Single-source shortest paths with negative edge weights, relax all edges V-1 times, detect negative cycles, O(VE) complexity",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "0/16 (syllabus topic, not yet examined)"
+            },
+            "alg_johnsons_algorithm": {
+              "name": "Johnson's algorithm",
+              "description": "All-pairs shortest paths using reweighting via Bellman-Ford then Dijkstra from each vertex, O(V^2 log V + VE) complexity",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "0/16 (syllabus topic, not yet examined)"
+            },
+            "alg_floyd_warshall": {
+              "name": "Floyd-Warshall algorithm",
+              "description": "All-pairs shortest paths via dynamic programming, O(V^3) complexity, detect negative cycles, path reconstruction",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "0/16 (syllabus topic, not yet examined)"
+            },
+            "alg_prims_algorithm": {
+              "name": "Prim's algorithm",
+              "description": "Minimum spanning tree by greedily adding nearest vertex to growing tree, O(E log V) with priority queue, comparison with Kruskal's",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "alg_avl_trees": {
+              "name": "AVL trees",
+              "description": "Self-balancing BST with height-balance property, rotations (single and double), insertion and deletion maintaining balance",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16 (2010-2017)"
+            },
+            "alg_heaps": {
+              "name": "Min/max heaps",
+              "description": "Binary heap structure, heap property, insert and extract-min/max in O(log n), build-heap in O(n), array representation",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/16"
+            },
+            "alg_priority_queues": {
+              "name": "Priority queues",
+              "description": "Abstract data type supporting insert and extract-min/max, implementations via binary heap, Fibonacci heap, comparison of complexities",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/16"
+            },
+            "alg_divide_and_conquer": {
+              "name": "Divide and conquer",
+              "description": "Problem decomposition into subproblems, recursive solving, combining results; Master Theorem for recurrences, examples (mergesort, binary search, Karatsuba)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "alg_strassen_matrix_mult": {
+              "name": "Strassen's matrix multiplication",
+              "description": "Divide-and-conquer matrix multiplication, recurrence T(n)=7T(n/2)+O(n^2), O(n^{log_2 7}) complexity",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16 (2010-2017)"
+            },
+            "alg_order_statistics": {
+              "name": "Order statistics and quickselect",
+              "description": "Find k-th smallest element via quickselect (expected O(n)), top-k elements, median of medians for worst-case O(n)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "alg_string_matching": {
+              "name": "String matching algorithms",
+              "description": "FSA-based string matching, suffix function, building automata for patterns, O(n) matching after O(m|Sigma|) preprocessing",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16 (2010-2017)"
+            }
+          }
+        }
+      }
+    },
+    "P2": {
+      "modules": {
+        "Digital Electronics": {
+          "topics": {
+            "de_boolean_algebra_sop_pos": {
+              "name": "Boolean algebra SOP/POS simplification",
+              "description": "Minimise Boolean expressions using algebraic laws (De Morgan's, Absorption, Consensus), convert between SOP and POS forms",
+              "confidence": 0.105,
+              "times_tested": 1,
+              "times_correct": 0,
+              "last_tested": "2026-04-02",
+              "frequency": "16/16"
+            },
+            "de_karnaugh_maps": {
+              "name": "Karnaugh maps",
+              "description": "3 and 4-variable K-maps, SOP and POS grouping, don't-care conditions, identifying multiple valid solutions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "14/16"
+            },
+            "de_fsm_design": {
+              "name": "Finite State Machine design",
+              "description": "Design Moore and Mealy FSMs from specifications, draw state diagrams, write state tables, derive next-state and output logic",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "14/16"
+            },
+            "de_d_flip_flops": {
+              "name": "D-type flip-flops and sequential logic",
+              "description": "Implement sequential circuits using D-type flip-flops, derive excitation logic from state tables",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "15/16"
+            },
+            "de_multiplexers": {
+              "name": "Multiplexer implementations",
+              "description": "Implement Boolean functions using 2:1, 4:1, 8:1, 16:1 multiplexers, Shannon decomposition approach",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/16"
+            },
+            "de_quine_mccluskey": {
+              "name": "Quine-McCluskey method",
+              "description": "Systematic minimisation for 4-5 variable functions, prime implicant identification and charts, essential prime implicants",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "de_state_minimisation": {
+              "name": "State minimisation",
+              "description": "Row matching and equivalence/implication table methods for reducing FSM states",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "de_counters": {
+              "name": "Synchronous counters",
+              "description": "Design synchronous up/down counters, mode control, self-starting analysis, derive next-state logic",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "9/16"
+            },
+            "de_static_hazards": {
+              "name": "Static hazards and timing",
+              "description": "Identify static hazards from timing diagrams, eliminate via consensus terms, propagation delay analysis",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "de_xor_xnor": {
+              "name": "XOR/XNOR properties and implementations",
+              "description": "XOR algebraic properties, decomposition into XOR of AND terms, XOR-based circuit implementations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "de_clock_timing": {
+              "name": "Clock frequency and timing constraints",
+              "description": "Calculate max clock frequency from setup time, hold time, propagation delay; clock skew effects",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "de_cmos_mosfet": {
+              "name": "MOSFET/CMOS circuit analysis",
+              "description": "Derive Boolean function from PMOS/NMOS network, power dissipation, rise time calculations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "de_metastability_synchronisers": {
+              "name": "Metastability and synchronisers",
+              "description": "P_fail calculation, MTBF calculation, cascaded flip-flops to reduce metastability risk",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "de_nand_nor_only": {
+              "name": "NAND-only and NOR-only circuit implementations",
+              "description": "Convert Boolean expressions to circuits using only NAND or only NOR gates, double-inversion technique",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/16 (2010-2017)"
+            },
+            "de_rs_latch": {
+              "name": "RS latch design and operation",
+              "description": "NOR-gate RS latch construction, truth tables, forbidden state, contact bounce elimination applications",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16 (2010-2017)"
+            },
+            "de_sequence_detectors": {
+              "name": "Sequence detectors (serial data)",
+              "description": "Design FSMs to detect bit patterns in serial streams, overlapping vs non-overlapping detection",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16 (2010-2017)"
+            },
+            "de_adder_circuits": {
+              "name": "Full adder and ripple carry adder design",
+              "description": "Full adder truth table, 4-bit ripple carry adder, carry lookahead concept for speed improvement",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16 (2010-2017)"
+            },
+            "de_encoder_decoder": {
+              "name": "Encoder and decoder circuits",
+              "description": "Design encoders (e.g., sign-magnitude to 2's complement) and decoders (2-to-4), use with multiplexers",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16 (2010-2017)"
+            }
+          }
+        },
+        "Operating Systems": {
+          "topics": {
+            "os_paging_virtual_memory": {
+              "name": "Paging and virtual memory",
+              "description": "Page table structure (single/multi-level), PTE contents, address translation, page table size calculations",
+              "confidence": 0.15,
+              "times_tested": 1,
+              "times_correct": 0,
+              "last_tested": "2026-04-02",
+              "frequency": "11/16"
+            },
+            "os_tlb": {
+              "name": "TLB (Translation Lookaside Buffer)",
+              "description": "TLB hit ratio, effective access time calculation t_eff = h*t_TLB + (1-h)*(levels*t_mem), superpages",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/16"
+            },
+            "os_page_replacement": {
+              "name": "Page replacement algorithms",
+              "description": "OPT, LRU, FIFO algorithms, trace page references, Belady's anomaly with FIFO, LRU approximation (clock algorithm)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "os_file_systems": {
+              "name": "File systems and inodes",
+              "description": "Unix i-node structure (direct/indirect blocks), maximum file size calculation, disk access counting",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "os_process_scheduling": {
+              "name": "Process scheduling algorithms",
+              "description": "FCFS, SJF, SRTF, Round Robin, CFS: compute waiting/turnaround times, understand convoy effect, batch vs interactive",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "9/16"
+            },
+            "os_access_control": {
+              "name": "Access control (ACLs, capabilities, permissions)",
+              "description": "Compare ACLs vs capabilities, UNIX rwx permissions, setuid/setgid, access matrix representation",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "9/16"
+            },
+            "os_context_switching": {
+              "name": "Context switching",
+              "description": "What state is saved (registers, PC, PSW, page table pointer), TLB flushing, overhead impact on scheduling",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16"
+            },
+            "os_process_states": {
+              "name": "Process states and transitions",
+              "description": "Process state machine (created, runnable, running, sleeping, zombie), transitions for timer/IO/signals",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "os_ipc": {
+              "name": "Inter-process communication",
+              "description": "UNIX signals, pipes, named pipes comparison, shared memory concepts",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "os_memory_protection": {
+              "name": "Memory protection mechanisms",
+              "description": "Segmentation vs paging for protection, hardware support for memory protection, address spaces",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "os_effective_access_time": {
+              "name": "Effective memory access time calculations",
+              "description": "Calculate effective access time with TLB hit ratio, multi-level page tables, page fault rates",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16"
+            },
+            "os_unix_file_permissions": {
+              "name": "UNIX file permissions (rwx, groups, setuid)",
+              "description": "Configure UNIX permissions for users/groups/others, understand setuid/setgid, practical permission problems",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "os_io_buffering": {
+              "name": "I/O buffering",
+              "description": "Single, double, and circular buffering strategies, simultaneous read/write challenges",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "os_interrupts_traps": {
+              "name": "Interrupts and traps",
+              "description": "Interrupt handling mechanism, traps as software interrupts, system call invocation",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "os_address_binding": {
+              "name": "Address binding",
+              "description": "Compile-time, load-time, and runtime address binding, relocation",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "os_io_models": {
+              "name": "Blocking, non-blocking, and asynchronous I/O",
+              "description": "Three I/O models: blocking (wait), non-blocking (poll), asynchronous (callback); comparison and when each is appropriate",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16 (2010-2017)"
+            },
+            "os_dma": {
+              "name": "Direct Memory Access (DMA)",
+              "description": "DMA operation from device driver perspective, advantages over programmed I/O, bus mastering",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16 (2010-2017)"
+            },
+            "os_copy_on_write": {
+              "name": "Copy-on-write mechanism",
+              "description": "Copy-on-write for fork(), shared pages until write, implementation via page protection bits",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16 (2010-2017)"
+            },
+            "os_page_thrashing": {
+              "name": "Page thrashing",
+              "description": "Definition (excessive paging causing no useful work), working set model, causes and avoidance strategies",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16 (2010-2017)"
+            },
+            "os_fragmentation": {
+              "name": "External and internal fragmentation",
+              "description": "External fragmentation (free space scattered), internal fragmentation (wasted space within allocation), compaction, best/first/worst fit",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "os_page_fault_handling": {
+              "name": "Page fault handling (hardware and software steps)",
+              "description": "Trap to OS, find page on disk, allocate frame, read page in, update page table, restart instruction; dirty bit for victim selection",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            }
+          }
+        },
+        "Software and Security Engineering": {
+          "topics": {
+            "sse_security_scenario_analysis": {
+              "name": "Real-world security scenario analysis",
+              "description": "Identify threats/risks in a described system, propose security/safety policies, evaluate security-usability-cost trade-offs",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "9/9"
+            },
+            "sse_threat_modelling": {
+              "name": "Security policy and threat modelling",
+              "description": "Define security policies, identify threat actors, model attack vectors, propose mitigations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/9"
+            },
+            "sse_testing": {
+              "name": "Testing (unit, integration, regression, E2E)",
+              "description": "Distinguish unit/integration/regression/E2E testing, critique poor tests, explain why 100% coverage is insufficient",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/9"
+            },
+            "sse_safety_analysis": {
+              "name": "Safety analysis (FTA, FMEA)",
+              "description": "Explain and apply Fault Tree Analysis (top-down) and FMEA (bottom-up), identify shortcomings of each",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/9"
+            },
+            "sse_authentication_recovery": {
+              "name": "Authentication and account recovery",
+              "description": "Evaluate email recovery, KYC, SMS 2FA, public key vs password auth, cross-server authentication",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/9"
+            },
+            "sse_privacy": {
+              "name": "Privacy concerns in systems",
+              "description": "Analyse privacy implications of monitoring/tracking systems, data protection, user privacy trade-offs",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/9"
+            },
+            "sse_development_methodology": {
+              "name": "Software development methodology",
+              "description": "Development environments, release processes, CI/CD, safety-oriented development, Agile approaches",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/9"
+            },
+            "sse_terminology": {
+              "name": "Security/safety terminology",
+              "description": "Distinguish error vs failure, hazard vs risk, safety vs reliability, dependability vs security",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "sse_insider_threats": {
+              "name": "Insider threats and separation of duty",
+              "description": "Multilevel security, separation of duty principle, insider threat mitigation strategies",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "sse_psychology_security": {
+              "name": "Psychology of security",
+              "description": "User error in security, behavioural approaches, nudging techniques for better security practices",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            }
+          }
+        },
+        "Discrete Mathematics": {
+          "topics": {
+            "dm_gcd_properties": {
+              "name": "GCD properties and proofs",
+              "description": "Prove gcd identities: gcd(a,b)=gcd(a-b,b), multiplicativity, associativity, coprimality, Fibonacci GCD, Mersenne GCD",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "13/16"
+            },
+            "dm_euclidean_algorithm": {
+              "name": "Euclidean and Extended Euclidean algorithm",
+              "description": "Compute GCD step by step, find Bezout coefficients ax+by=gcd(a,b)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "dm_modular_arithmetic": {
+              "name": "Modular arithmetic",
+              "description": "Z_n operations, congruences, multiplicative inverses (exist iff gcd(k,n)=1), solve congruence equations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "11/16"
+            },
+            "dm_fermats_little_theorem": {
+              "name": "Fermat's Little Theorem",
+              "description": "State a^(p-1) = 1 (mod p) for prime p, applications to RSA and modular exponentiation proofs",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "dm_chinese_remainder_theorem": {
+              "name": "Chinese Remainder Theorem",
+              "description": "State CRT for coprime moduli, prove existence and uniqueness of solutions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "dm_induction": {
+              "name": "Proof by induction (standard and strong)",
+              "description": "Construct induction proofs with base case and inductive step, strong induction, downward induction",
+              "confidence": 0.27,
+              "times_tested": 1,
+              "times_correct": 1,
+              "last_tested": "2026-04-02",
+              "frequency": "12/16"
+            },
+            "dm_structural_rule_induction": {
+              "name": "Structural and rule induction",
+              "description": "Prove properties of inductively defined sets/relations using structural induction and rule induction",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "13/16"
+            },
+            "dm_injections_surjections_bijections": {
+              "name": "Injections, surjections, bijections",
+              "description": "Define and prove injectivity/surjectivity of functions, construct bijections, sections and retractions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "dm_cardinality_countability": {
+              "name": "Cardinality and countability",
+              "description": "Prove sets countable/uncountable, Cantor's theorem (no injection P(X)->X), diagonalization, Schroder-Bernstein",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "dm_sets_powersets": {
+              "name": "Sets and powersets",
+              "description": "Powerset operations, set identity proofs, partitions, families of sets (big union/intersection)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "dm_relations": {
+              "name": "Relations (equivalence, reflexive-transitive closure)",
+              "description": "Prove equivalence relations, reflexive-transitive closure, well-founded relations, binary relations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "dm_dfa_construction": {
+              "name": "DFA construction",
+              "description": "Construct DFAs from language descriptions, identify what language an automaton accepts",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "13/16"
+            },
+            "dm_regular_expressions": {
+              "name": "Regular expressions",
+              "description": "Write regular expressions for given languages, analyse regular expression structure",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "11/16"
+            },
+            "dm_nfa_to_dfa": {
+              "name": "NFA to DFA conversion (subset construction)",
+              "description": "Apply subset construction to convert NFA (including epsilon-NFA) to equivalent DFA",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/16"
+            },
+            "dm_inductive_definitions": {
+              "name": "Inductively defined languages",
+              "description": "Define languages via axioms and rules, construct derivation trees, prove language properties",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "dm_regularity_proofs": {
+              "name": "Regularity and non-regularity proofs",
+              "description": "Prove languages regular via DFA/closure, prove non-regular via pumping lemma or closure arguments",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "dm_fixed_points": {
+              "name": "Fixed points on powersets",
+              "description": "Monotone functions on powersets, least fixed points, closure systems",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16"
+            },
+            "dm_logic_proofs": {
+              "name": "Logic and predicate proofs",
+              "description": "Prove predicate logic statements, manipulate quantifiers, contrapositive proofs, propositional logic",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "dm_well_founded_relations": {
+              "name": "Well-founded relations",
+              "description": "Prove relations are well-founded, minimal element characterisation, termination proofs",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "dm_sections_retractions": {
+              "name": "Sections and retractions",
+              "description": "Define sections (right inverses) and retractions (left inverses), prove uniqueness properties",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16"
+            },
+            "dm_isomorphisms_universal": {
+              "name": "Isomorphisms and universal properties",
+              "description": "Bijections between product types, function types, prove set isomorphisms, universal properties of products",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "dm_homomorphisms_dfa": {
+              "name": "Homomorphisms of DFAs",
+              "description": "Structure-preserving maps between automata, product DFA construction via homomorphisms",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "dm_simulation_relations": {
+              "name": "Simulation relations on DFAs",
+              "description": "Define simulation relations between automata, prove simulation properties by induction",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/16"
+            },
+            "dm_nfa_to_regex": {
+              "name": "NFA to regex conversion (state elimination)",
+              "description": "Convert NFA to equivalent regular expression using state elimination method, Kleene's theorem applications",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16 (2010-2017)"
+            },
+            "dm_equivalence_relations": {
+              "name": "Equivalence relations and equivalence classes",
+              "description": "Prove relations are equivalence relations (reflexive, symmetric, transitive), compute equivalence classes, quotient sets",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/16 (2010-2017)"
+            }
+          }
+        }
+      }
+    },
+    "P3": {
+      "modules": {
+        "Databases": {
+          "topics": {
+            "db_sql_query_writing": {
+              "name": "SQL query writing",
+              "description": "Write SELECT/JOIN/GROUP BY/HAVING/subquery/NOT EXISTS queries to extract specific information from schemas",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "9/9"
+            },
+            "db_er_modelling": {
+              "name": "Entity-Relationship modelling",
+              "description": "Draw E/R diagrams from descriptions, determine cardinalities, convert to relational schemas, compare alternative models",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/9"
+            },
+            "db_keys_referential_integrity": {
+              "name": "Keys, foreign keys, referential integrity",
+              "description": "Identify primary/foreign/composite/candidate keys, understand referential integrity constraints",
+              "confidence": 0.18,
+              "times_tested": 1,
+              "times_correct": 0,
+              "last_tested": "2026-04-02",
+              "frequency": "9/9"
+            },
+            "db_redundancy_normalisation": {
+              "name": "Redundancy and normalisation",
+              "description": "Identify redundant data, understand normalisation goals, functional dependencies, schema rearrangement",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/9"
+            },
+            "db_relational_algebra": {
+              "name": "Relational algebra",
+              "description": "Apply union, intersection, join, project, select operators; understand relational algebra equivalences",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/9"
+            },
+            "db_three_valued_logic_nulls": {
+              "name": "Three-valued logic and NULLs",
+              "description": "Understand how NULL propagates through Boolean expressions, three-valued truth tables",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/9"
+            },
+            "db_graph_databases": {
+              "name": "Graph databases",
+              "description": "Compare graph DB models with relational, understand when graph DBs are appropriate",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "db_cap_theorem": {
+              "name": "CAP theorem and distributed databases",
+              "description": "State CAP theorem, explain consistency/availability/partition-tolerance trade-offs, eventual consistency",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            }
+          }
+        },
+        "Introduction to Graphics": {
+          "topics": {
+            "gfx_ray_tracing": {
+              "name": "Ray tracing fundamentals",
+              "description": "Ray equation O+tD, ray-sphere/cone/plane intersection, recursive ray tracing (reflection, refraction), shadow rays",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/9"
+            },
+            "gfx_phong_model": {
+              "name": "Phong reflection model",
+              "description": "Ambient, diffuse, specular terms with parameters (ka,kd,ks,n), negative dot product handling, diagram with L/N/R/V vectors",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/9"
+            },
+            "gfx_geometric_transformations": {
+              "name": "Geometric transformations",
+              "description": "Translation, rotation, scaling matrices, homogeneous coordinates, composite transformations, normal transformation",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/9"
+            },
+            "gfx_colour_spaces": {
+              "name": "Colour spaces and colour management",
+              "description": "RGB, HLS, CIE L*a*b*, CIE XYZ, BT.709/BT.2020 primaries, colour matching functions, metamers, gamuts",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/9"
+            },
+            "gfx_gamma_correction": {
+              "name": "Gamma correction and display encoding",
+              "description": "Scene-referred vs display-referred, gamma encoding formula, tone mapping, HDR displays",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/9"
+            },
+            "gfx_opengl_pipeline": {
+              "name": "OpenGL rendering pipeline",
+              "description": "Vertex/fragment shaders, GLSL code, Z-buffer, rasterization, vertex attributes vs uniforms",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/9"
+            },
+            "gfx_texture_mapping": {
+              "name": "Texture mapping",
+              "description": "Mipmaps, bilinear/nearest-neighbour interpolation, UV coordinates, fragment vs vertex shader mapping",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "gfx_shadows": {
+              "name": "Shadow rendering",
+              "description": "Shadow rays in ray tracing, shadow maps in rasterization, soft shadows, shadow map artifacts",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "gfx_triangle_meshes_barycentric": {
+              "name": "Triangle meshes and barycentric coordinates",
+              "description": "Triangle index tables, barycentric coordinate computation, linear interpolation of vertex attributes",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "gfx_aliasing_antialiasing": {
+              "name": "Aliasing and anti-aliasing",
+              "description": "Spatial and temporal aliasing, super-sampling, distributed ray tracing for anti-aliasing",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/9"
+            },
+            "gfx_scene_graphs": {
+              "name": "Scene graphs and hierarchical modelling",
+              "description": "Build scene graphs for hierarchical object assemblies, transformation inheritance in scene tree",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/9"
+            }
+          }
+        },
+        "Interaction Design": {
+          "topics": {
+            "id_heuristic_evaluation": {
+              "name": "Heuristic Evaluation (Nielsen's heuristics)",
+              "description": "Apply Nielsen's 10 heuristics to evaluate interfaces, identify violations with severity ratings",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/9"
+            },
+            "id_cognitive_walkthrough": {
+              "name": "Cognitive Walkthrough",
+              "description": "Walk through tasks step-by-step evaluating learnability, compare CW with HE, write CW instruction sheets",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/9"
+            },
+            "id_requirements_analysis": {
+              "name": "Requirements analysis",
+              "description": "Identify functional, non-functional, and data requirements for a given system/app",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/9"
+            },
+            "id_stakeholder_analysis": {
+              "name": "Stakeholder analysis (CUSTOM)",
+              "description": "Apply CUSTOM framework to identify stakeholder types, describe primary/secondary stakeholders with examples",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/9"
+            },
+            "id_data_gathering": {
+              "name": "Data gathering techniques",
+              "description": "Describe and compare interviews, questionnaires, observation, focus groups for user research",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/9"
+            },
+            "id_design_principles": {
+              "name": "Design principles",
+              "description": "Apply product-specific design principles, explain design rationale for interface decisions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/9"
+            },
+            "id_app_design": {
+              "name": "App design from scratch",
+              "description": "Design app screens, sketch interfaces, apply design process to open-ended problems",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/9"
+            },
+            "id_prototyping": {
+              "name": "Prototyping (lo-fi, hi-fi, Wizard-of-Oz)",
+              "description": "Sketch lo-fi prototypes, explain advantages over hi-fi, describe Wizard-of-Oz technique",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/9"
+            },
+            "id_gestalt_principles": {
+              "name": "Gestalt principles",
+              "description": "Identify proximity, similarity, closure, continuity, figure-ground, common fate in interfaces",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/9"
+            },
+            "id_human_memory_attention": {
+              "name": "Human memory and attention in design",
+              "description": "Apply cognitive principles about memory limitations and attention to interface design decisions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "id_information_architecture": {
+              "name": "Information architecture",
+              "description": "Define and diagram information architecture for apps/websites, organize content hierarchically",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "id_iterative_design": {
+              "name": "Iterative user-centred design process",
+              "description": "Describe the iterative cycle of design, prototype, evaluate, refine in user-centred design",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "id_fitts_hick_law": {
+              "name": "Fitts' Law and Hick's Law",
+              "description": "Apply Fitts' Law (movement time = a + b log2(D/W+1)) and Hick's Law (choice time vs options) to compare designs",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/9"
+            },
+            "id_goms_klm": {
+              "name": "GOMS and KLM analysis",
+              "description": "Break tasks into Goals, Operators, Methods, Selection rules; compute task time using Keystroke-Level Model",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/9"
+            },
+            "id_card_sorting": {
+              "name": "Card sorting and similarity analysis",
+              "description": "Conduct card sorting sessions, compute similarity scores, use for information architecture design",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/9"
+            },
+            "id_user_personas": {
+              "name": "User personas",
+              "description": "Create representative user personas from research data, use to guide design decisions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/9"
+            }
+          }
+        },
+        "Machine Learning and Real-world Data": {
+          "topics": {
+            "ml_naive_bayes": {
+              "name": "Naive Bayes classifier",
+              "description": "State Naive Bayes formula P(C|features), compute with conditional independence assumption, handle new/missing features",
+              "confidence": 0.09,
+              "times_tested": 1,
+              "times_correct": 0,
+              "last_tested": "2026-04-02",
+              "frequency": "8/9"
+            },
+            "ml_hmm_definition": {
+              "name": "Hidden Markov Model definition and parameters",
+              "description": "Define HMM components (states, observations, transition/emission matrices, initial distribution), set up for applications",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/9"
+            },
+            "ml_viterbi_algorithm": {
+              "name": "Viterbi algorithm",
+              "description": "Trace Viterbi step-by-step to find most likely hidden state sequence, understand dynamic programming structure",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/9"
+            },
+            "ml_hmm_assumptions_limitations": {
+              "name": "HMM assumptions and limitations",
+              "description": "State Markov and output independence assumptions, critique their validity for specific applications",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/9"
+            },
+            "ml_parameter_estimation": {
+              "name": "Parameter estimation (MLE)",
+              "description": "Estimate transition/emission probabilities from training data using maximum likelihood, handle zero counts",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "7/9"
+            },
+            "ml_smoothing": {
+              "name": "Smoothing (Laplace/add-one)",
+              "description": "Apply add-one smoothing to avoid zero probabilities, explain when and why smoothing is needed",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/9"
+            },
+            "ml_evaluation_metrics": {
+              "name": "Evaluation metrics (accuracy, precision, recall, F1)",
+              "description": "Compute accuracy, precision, recall, F-measure from confusion matrix, explain trade-offs between metrics",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/9"
+            },
+            "ml_train_test_cross_validation": {
+              "name": "Train/test splits and cross-validation",
+              "description": "Design train/test/dev splits, explain k-fold cross-validation, avoid data leakage",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/9"
+            },
+            "ml_social_network_analysis": {
+              "name": "Social network analysis",
+              "description": "Compute betweenness centrality, graph diameter, clustering coefficient, identify local bridges and connectors",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/9"
+            },
+            "ml_newman_girvan": {
+              "name": "Newman-Girvan community detection",
+              "description": "Apply Newman-Girvan algorithm (iterative edge removal by betweenness) to find communities in graphs",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "ml_text_classification": {
+              "name": "Text classification and NLP features",
+              "description": "Bag-of-words model, feature extraction from text, types vs tokens, Zipf's law, vocabulary analysis",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/9"
+            },
+            "ml_significance_testing": {
+              "name": "Statistical significance testing (sign test)",
+              "description": "Apply sign test at significance level alpha, understand null hypothesis, one-sided vs two-sided tests",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "ml_inter_annotator_agreement": {
+              "name": "Inter-annotator agreement (Kappa)",
+              "description": "Compute raw agreement and chance-corrected Kappa, handle partial annotations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/9"
+            },
+            "ml_bias_fairness": {
+              "name": "Bias and fairness in classifiers",
+              "description": "Identify sources of bias in training data, evaluate fairness properties, propose mitigation strategies",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/9"
+            },
+            "ml_feature_engineering": {
+              "name": "Feature engineering and selection",
+              "description": "Design features from raw data, select discriminative features, handle feature preprocessing for classifiers",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/9"
+            },
+            "ml_lexicon_based": {
+              "name": "Lexicon-based classification",
+              "description": "Use word lists/lexicons for classification, compare with machine learning approaches, robustness to language change",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/9"
+            },
+            "ml_confusion_matrix": {
+              "name": "Confusion matrix construction",
+              "description": "Build confusion matrices from predictions, extract TP/FP/TN/FN counts, compute derived metrics",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/9"
+            }
+          }
+        }
+      }
+    },
+    "NST_Maths_P1": {
+      "modules": {
+        "Complex Numbers": {
+          "topics": {
+            "cn_arithmetic_modulus_argument": {
+              "name": "Complex number arithmetic, modulus, argument",
+              "description": "Addition, multiplication, division, modulus |z|, argument arg(z), conjugate properties, rationalising denominators",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "cn_exponential_polar_form": {
+              "name": "Exponential/polar form and Euler's formula",
+              "description": "Convert between z=x+iy and z=re^{itheta}, use Euler's formula e^{itheta}=cos theta + i sin theta",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "cn_de_moivre": {
+              "name": "De Moivre's theorem",
+              "description": "Apply (cos theta + i sin theta)^n = cos(n theta) + i sin(n theta) to express trig functions as polynomials",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "cn_complex_logarithm_powers": {
+              "name": "Complex logarithm and powers",
+              "description": "Compute ln z = ln|z| + i arg(z) + 2npi i (multi-valued), complex powers z^w = e^{w ln z}, e.g. i^i",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "cn_hyperbolic_complex": {
+              "name": "Hyperbolic functions with complex arguments",
+              "description": "Solve equations like tanh z = -i, cosh z = i using sinh(iz)=i sin z, cosh(iz)=cos z",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "cn_argand_loci": {
+              "name": "Loci in the Argand diagram",
+              "description": "Sketch circles |z-a|=r, ellipses |z-a|+|z-b|=c, lines, and more complex loci in the Argand plane",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "14/16"
+            }
+          }
+        },
+        "Integration Techniques": {
+          "topics": {
+            "int_by_parts": {
+              "name": "Integration by parts",
+              "description": "Standard, repeated/tabular, and with recursion/reduction formulae (e.g. I_n in terms of I_{n-1})",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "int_substitution": {
+              "name": "Integration by substitution",
+              "description": "Trigonometric, Weierstrass (t=tan(x/2)), algebraic substitutions for definite and indefinite integrals",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "int_partial_fractions": {
+              "name": "Partial fractions for integration",
+              "description": "Decompose rational functions and integrate, handle repeated roots and irreducible quadratics",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "int_reduction_formulae": {
+              "name": "Reduction formulae",
+              "description": "Derive and use I_n in terms of I_{n-1} or I_{n-2}, including Gamma-type and Gaussian recursions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "int_gaussian_integral": {
+              "name": "Gaussian integral and variants",
+              "description": "Know integral_{-inf}^{inf} e^{-x^2} dx = sqrt(pi), compute variants like integral x^n e^{-x^2} dx",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            }
+          }
+        },
+        "Ordinary Differential Equations": {
+          "topics": {
+            "ode_separable": {
+              "name": "Separable ODEs",
+              "description": "Solve dy/dx = f(x)g(y) by separating variables and integrating both sides",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "ode_integrating_factor": {
+              "name": "First-order linear ODEs (integrating factor)",
+              "description": "Solve dy/dx + P(x)y = Q(x) using integrating factor mu = e^{int P dx}",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "ode_exact": {
+              "name": "Exact ODEs",
+              "description": "Test dP/dy = dQ/dx for exactness, find solution F(x,y) = C, use integrating factors when not exact",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "ode_homogeneous_substitution": {
+              "name": "Homogeneous ODEs (y=vx substitution)",
+              "description": "Recognise dy/dx = f(y/x) form and solve using v = y/x substitution",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "ode_bernoulli": {
+              "name": "Bernoulli ODEs",
+              "description": "Solve dy/dx + P(x)y = Q(x)y^n using substitution v = y^{1-n}",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/16"
+            },
+            "ode_second_order": {
+              "name": "Second-order ODEs with constant coefficients",
+              "description": "Find complementary function (real/complex/repeated roots), particular integral, apply boundary conditions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16"
+            }
+          }
+        },
+        "Taylor Series": {
+          "topics": {
+            "taylor_theorem_statement": {
+              "name": "Taylor's theorem with remainder",
+              "description": "State Taylor's theorem including the Lagrange remainder R_n, explain convergence conditions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "taylor_maclaurin_expansion": {
+              "name": "Maclaurin and Taylor expansions",
+              "description": "Expand composite functions (products, quotients of sin, cos, exp, ln, sinh, cosh) to specified order about x=0 or other points",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "taylor_standard_series": {
+              "name": "Standard Taylor series",
+              "description": "Know series for sin x, cos x, e^x, ln(1+x), sinh x, cosh x, (1+x)^n, arctan x",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "taylor_numerical_approximation": {
+              "name": "Numerical approximation via Taylor series",
+              "description": "Use Taylor series to approximate numerical values (e.g., (33)^{1/5}, ln(1.1)) with error bounds",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16"
+            }
+          }
+        },
+        "Multiple Integration": {
+          "topics": {
+            "multi_int_double_integrals": {
+              "name": "Double integrals and change of order",
+              "description": "Set up and evaluate double integrals, change order of integration, appropriate limits",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "multi_int_coordinate_systems": {
+              "name": "Cylindrical and spherical polar coordinates",
+              "description": "Volume elements dV in Cartesian, cylindrical (r dr dtheta dz), and spherical (r^2 sin theta dr dtheta dphi)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "multi_int_volume_calculations": {
+              "name": "Volume calculations of 3D objects",
+              "description": "Compute volumes of ellipsoids, paraboloids, embankments, cups, dumbbells using appropriate integrals",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            }
+          }
+        },
+        "Partial Differentiation": {
+          "topics": {
+            "pd_chain_rule": {
+              "name": "Multivariable chain rule",
+              "description": "Apply chain rule for change of variables, compute partial derivatives of composite functions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "pd_total_differential": {
+              "name": "Total differential and small changes",
+              "description": "Compute dF in terms of partial derivatives, calculate fractional/small changes in physical quantities",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "pd_stationary_points": {
+              "name": "Stationary points of f(x,y)",
+              "description": "Find and classify stationary points using Hessian (H = f_xx f_yy - f_xy^2), sketch contour plots",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16"
+            },
+            "pd_jacobian": {
+              "name": "Jacobian determinant",
+              "description": "Compute Jacobian for coordinate transformations, use in change of variables for integration",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/16"
+            }
+          }
+        },
+        "Linear Algebra": {
+          "topics": {
+            "la_eigenvalues_eigenvectors": {
+              "name": "Eigenvalues and eigenvectors",
+              "description": "Find eigenvalues from characteristic equation, compute normalised eigenvectors, verify orthogonality",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "la_determinants_traces": {
+              "name": "Determinants and traces",
+              "description": "Compute det(A), Tr(A), use properties det(AB)=det(A)det(B), det(A^T)=det(A), Tr(AB)=Tr(BA)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "la_orthogonal_matrices": {
+              "name": "Orthogonal matrices",
+              "description": "Definition A^T A = I, rotation vs reflection, parametric orthogonal matrices, prove product is orthogonal",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "la_diagonalisation": {
+              "name": "Matrix diagonalisation",
+              "description": "Diagonalise A = PDP^{-1}, compute matrix powers A^n, decomposition A = BCB^T",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "la_solving_linear_systems": {
+              "name": "Solving Ax = b",
+              "description": "Solve linear systems including singular/parametric cases, eigenvector expansion method",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            }
+          }
+        },
+        "Probability and Statistics": {
+          "topics": {
+            "prob_p1_continuous_rv": {
+              "name": "Continuous random variables (PDF, CDF, E[X], Var[X])",
+              "description": "Normalise PDFs, compute CDF, expectation, variance, standard deviation, mode, median for continuous distributions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "prob_p1_conditional_bayes": {
+              "name": "Conditional probability and Bayes' theorem",
+              "description": "Compute conditional probabilities, apply Bayes' theorem, total probability law",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "prob_p1_derived_distributions": {
+              "name": "Derived distributions",
+              "description": "Find PDF of Y=g(X) from PDF of X using CDF method or transformation formula",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16"
+            },
+            "prob_p1_discrete": {
+              "name": "Discrete probability (dice, balls, counting)",
+              "description": "Compute probabilities for discrete scenarios, sample spaces, geometric series for expectations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            }
+          }
+        },
+        "Series and Analysis (B Course)": {
+          "topics": {
+            "series_convergence_tests": {
+              "name": "Series convergence/divergence tests",
+              "description": "Apply ratio test, comparison test, alternating series test to determine convergence; prove specific series converge/diverge",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "series_epsilon_delta": {
+              "name": "Epsilon-delta definitions",
+              "description": "State and apply epsilon-delta definitions of continuity and differentiability; analyse functions like x^m sin(1/x) at x=0",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "series_leibniz_rule": {
+              "name": "Leibniz integral rule",
+              "description": "Differentiate under the integral sign d/dalpha integral f(x,alpha)dx, handle variable limits",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "series_lagrange_multipliers_p1": {
+              "name": "Lagrange multipliers (P1)",
+              "description": "Optimise f(x,y,z) subject to constraint g=0, find extrema on surfaces using Lagrange method",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            }
+          }
+        },
+        "Fourier Series (P1)": {
+          "topics": {
+            "fourier_p1_expansion": {
+              "name": "Fourier series expansion (P1)",
+              "description": "Compute Fourier coefficients a_0, a_n, b_n, expand functions on intervals, orthogonality of trig basis",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "fourier_p1_parseval": {
+              "name": "Parseval's theorem (P1)",
+              "description": "Apply Parseval's identity to deduce series summation results from Fourier expansions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            }
+          }
+        },
+        "Section A Skills": {
+          "topics": {
+            "sa_polynomials_factorisation": {
+              "name": "Polynomial factorisation and root-finding",
+              "description": "Factorise cubics, solve polynomial equations, factor theorem, find number of real roots",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "16/16"
+            },
+            "sa_inequalities": {
+              "name": "Solving inequalities",
+              "description": "Solve quadratic inequalities, inequalities involving 1/x, absolute values, and products",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "sa_vectors_dot_product": {
+              "name": "Vectors and dot product",
+              "description": "Compute vector magnitudes, angles between vectors via dot product, basic vector operations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "14/16"
+            },
+            "sa_geometric_arithmetic_series": {
+              "name": "Geometric and arithmetic series",
+              "description": "Compute sums of geometric and arithmetic series, convergence conditions, binomial theorem",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "14/16"
+            },
+            "sa_trigonometric_identities": {
+              "name": "Trigonometric identities and equations",
+              "description": "Solve trig equations, apply double angle/addition formulae, half-angle substitutions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "14/16"
+            },
+            "sa_circles_conics": {
+              "name": "Circles and conics",
+              "description": "Find centre and radius from general equation, ellipse parameters, intersection of conics",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "sa_curve_sketching": {
+              "name": "Curve sketching and stationary points",
+              "description": "Sketch curves, find and classify stationary points of single-variable functions, asymptotes",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "12/16"
+            },
+            "sa_implicit_differentiation": {
+              "name": "Implicit differentiation",
+              "description": "Differentiate implicit equations F(x,y)=0 to find dy/dx, tangent lines to implicit curves",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16"
+            },
+            "sa_tangent_normal_lines": {
+              "name": "Tangent and normal lines",
+              "description": "Find equations of tangent and normal lines to curves at given points, common tangents",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16"
+            },
+            "sa_binomial_theorem": {
+              "name": "Binomial theorem and expansion",
+              "description": "Apply binomial theorem for integer and fractional powers, find specific coefficients, approximate values",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16"
+            },
+            "sa_logarithms_exponentials": {
+              "name": "Logarithms and exponential equations",
+              "description": "Solve exponential and logarithmic equations, change of base, simultaneous exponential equations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/16"
+            },
+            "sa_parametric_differentiation": {
+              "name": "Parametric differentiation and curves",
+              "description": "Compute dy/dx = (dy/dt)/(dx/dt) for parametric curves, find tangents, arc length, area under parametric curves",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/16 (2010-2017)"
+            },
+            "sa_polar_curves": {
+              "name": "Polar curves (area and arc length)",
+              "description": "Area in polar coords A = (1/2) integral r^2 dtheta, arc length, sketching cardioids, roses, spirals",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16 (2010-2017)"
+            },
+            "sa_volume_area_revolution": {
+              "name": "Volume and surface area of revolution",
+              "description": "Compute volume V = pi integral y^2 dx, surface area S = 2pi integral y ds for solids of revolution",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/16 (2010-2017)"
+            },
+            "sa_hyperbolic_functions": {
+              "name": "Hyperbolic function identities and equations",
+              "description": "Identities (cosh^2 - sinh^2 = 1), solving hyperbolic equations, inverse hyperbolic functions, integrals involving hyperbolic functions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/16 (2010-2017)"
+            },
+            "sa_l_hopital_rule": {
+              "name": "L'Hopital's rule and limits",
+              "description": "Evaluate limits of indeterminate forms (0/0, inf/inf) using L'Hopital's rule, limits at infinity",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/8 (2010-2017)"
+            }
+          }
+        }
+      }
+    },
+    "NST_Maths_P2": {
+      "modules": {
+        "Vector Calculus": {
+          "topics": {
+            "vc_line_integrals": {
+              "name": "Line integrals",
+              "description": "Evaluate integral F.dr along parametrised paths, test path dependence, scalar line integrals",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "15/15"
+            },
+            "vc_conservative_fields": {
+              "name": "Conservative fields and scalar potentials",
+              "description": "Test curl F = 0, find scalar potential phi with F = grad phi, determine parameter values for conservative",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "15/15"
+            },
+            "vc_gradient_divergence_curl": {
+              "name": "Gradient, divergence, curl computation",
+              "description": "Compute grad f, div F, curl F in Cartesian coordinates, apply vector identities (div curl=0, curl grad=0)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "15/15"
+            },
+            "vc_divergence_theorem": {
+              "name": "Divergence theorem",
+              "description": "State and apply integral div F dV = integral F.dS over closed surfaces, verify by direct computation",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "13/15"
+            },
+            "vc_surface_integrals": {
+              "name": "Surface integrals and flux",
+              "description": "Compute flux integral F.dS over parametrised surfaces (spheres, cones, paraboloids, planes), surface area elements",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "13/15"
+            },
+            "vc_stokes_theorem": {
+              "name": "Stokes' theorem",
+              "description": "Apply integral curl F.dS = integral F.dr relating surface and line integrals",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/15"
+            },
+            "vc_coordinate_systems": {
+              "name": "Cylindrical and spherical coordinates",
+              "description": "Convert between coordinate systems, compute div/curl/Laplacian in cylindrical and spherical polars",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/15"
+            }
+          }
+        },
+        "Vectors": {
+          "topics": {
+            "vec_lines_planes_distances": {
+              "name": "Lines, planes, and distances",
+              "description": "Perpendicular distance from point to line/plane, shortest distance between skew lines, plane equations from vectors",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "15/15"
+            },
+            "vec_scalar_triple_product": {
+              "name": "Scalar triple product",
+              "description": "Compute a.(b x c), test coplanarity, volume of parallelepiped, coplanarity condition [u,v,w] != 0",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "13/15"
+            },
+            "vec_cross_product": {
+              "name": "Cross product computations",
+              "description": "Compute a x b, triple cross product a x (b x c) = b(a.c) - c(a.b), geometric interpretation",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "13/15"
+            },
+            "vec_vector_area": {
+              "name": "Vector area",
+              "description": "Compute vector area of triangles and polygons using cross products, project onto directions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/15"
+            }
+          }
+        },
+        "Scalar Fields and Multivariable Calculus": {
+          "topics": {
+            "sf_stationary_points_classification": {
+              "name": "Stationary points and Hessian classification",
+              "description": "Find stationary points of f(x,y), classify using Hessian H = f_xx f_yy - f_xy^2, handle degenerate cases",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "15/15"
+            },
+            "sf_contour_sketching": {
+              "name": "Contour sketching with gradient arrows",
+              "description": "Draw contours of constant f(x,y), add gradient direction arrows perpendicular to contours",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "15/15"
+            },
+            "sf_directional_derivative": {
+              "name": "Directional derivatives",
+              "description": "Compute D_u f = grad f . u_hat, find direction of maximum rate of change",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/15"
+            },
+            "sf_laplacian_polar": {
+              "name": "Laplacian in polar coordinates",
+              "description": "Derive and use Laplacian in polar, cylindrical, and spherical coordinates via chain rule",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/15"
+            }
+          }
+        },
+        "ODEs (P2)": {
+          "topics": {
+            "ode_p2_second_order": {
+              "name": "Second-order linear ODEs (P2)",
+              "description": "Complementary function (real/complex/repeated roots), particular integrals, resonance, boundary conditions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "15/15"
+            },
+            "ode_p2_coupled_systems": {
+              "name": "Coupled first-order ODE systems",
+              "description": "Convert coupled du/dt=au+bv, dv/dt=cu+dv to single 2nd order ODE, solve with initial conditions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/15"
+            },
+            "ode_p2_resonance": {
+              "name": "Resonance in forced oscillations",
+              "description": "Identify resonance when forcing frequency matches natural frequency, use t*trial solution for particular integral",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/15"
+            },
+            "ode_p2_bernoulli": {
+              "name": "Bernoulli ODEs (P2)",
+              "description": "Solve Bernoulli-type ODEs using substitution v=y^{1-n} in P2 context",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/15"
+            },
+            "ode_p2_reduction_of_order": {
+              "name": "Reduction of order / variable substitution",
+              "description": "Reduce order of 2nd-order ODEs via substitution y=xu or similar, solve variable-coefficient ODEs",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/15"
+            }
+          }
+        },
+        "Linear Algebra (P2)": {
+          "topics": {
+            "la_p2_simultaneous_equations": {
+              "name": "Simultaneous equations (parametric)",
+              "description": "Classify solutions of Ax=b as unique/infinite/none based on det(A) and parameters, geometric interpretation (planes)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "15/15"
+            },
+            "la_p2_eigenvalue_diagonalisation": {
+              "name": "Eigenvalues, diagonalisation, matrix powers",
+              "description": "Diagonalise A=PDP^{-1}, compute A^n=PD^nP^{-1}, matrix exponential, eigendecomposition",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/15"
+            },
+            "la_p2_orthogonal_matrices": {
+              "name": "Orthogonal matrices and suffix notation",
+              "description": "Test orthogonality A^TA=I, prove properties using suffix notation, Gram-Schmidt orthogonalisation",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/15"
+            },
+            "la_p2_suffix_notation": {
+              "name": "Suffix (Einstein) notation",
+              "description": "Convert between suffix notation and vector/matrix form, use delta_ij and epsilon_ijk, simplify expressions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/15"
+            },
+            "la_p2_determinant_properties": {
+              "name": "Determinant properties",
+              "description": "Compute and use properties: |AB|=|A||B|, |A^T|=|A|, |aA|=a^n|A|, scalar triple product as determinant",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/15"
+            },
+            "la_p2_least_squares": {
+              "name": "Least squares regression",
+              "description": "Set up and solve least squares problems p=Mr, overdetermined systems, applications",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/15"
+            }
+          }
+        },
+        "Probability (P2)": {
+          "topics": {
+            "prob_p2_continuous_rv": {
+              "name": "Continuous RVs and convolution",
+              "description": "PDF normalisation, mean, variance, convolution for sum Z=X+Y, derived distributions, triangular distribution",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "15/15"
+            },
+            "prob_p2_conditional_bayes": {
+              "name": "Conditional probability and Bayes (P2)",
+              "description": "Apply Bayes' theorem in multi-step problems, total probability, conditional expectations",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/15"
+            },
+            "prob_p2_combinatorics": {
+              "name": "Combinatorics and counting",
+              "description": "Permutations, combinations, partition counting, arrangements with constraints",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/15"
+            },
+            "prob_p2_binomial": {
+              "name": "Binomial distribution (P2)",
+              "description": "Compute binomial probabilities, expected values, apply to seed germination/coin toss scenarios",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/15"
+            }
+          }
+        },
+        "Fourier Series (P2)": {
+          "topics": {
+            "fourier_p2_coefficients": {
+              "name": "Fourier coefficient computation",
+              "description": "Compute a_0, a_n, b_n via integration, use odd/even shortcuts, product-to-sum identities",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "13/15"
+            },
+            "fourier_p2_parseval": {
+              "name": "Parseval's theorem and series summation",
+              "description": "Apply Parseval's identity (1/2L)int|f|^2 = a_0^2/4 + (1/2)sum(a_n^2+b_n^2) to deduce series results",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/15"
+            },
+            "fourier_p2_orthogonality": {
+              "name": "Orthogonality of trigonometric functions",
+              "description": "State and use orthogonality relations for sin(nx) and cos(nx) on [-pi,pi]",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/15"
+            }
+          }
+        },
+        "PDEs (B Course)": {
+          "topics": {
+            "pde_separation_of_variables": {
+              "name": "Separation of variables for PDEs",
+              "description": "Separate T(x,t)=X(x)G(t), solve eigenvalue problems, apply boundary conditions (Dirichlet/Neumann)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "15/15"
+            },
+            "pde_wave_equation": {
+              "name": "Wave equation and d'Alembert solution",
+              "description": "Solve psi_xx = (1/c^2)psi_tt, d'Alembert solution f(x+ct)+g(x-ct), apply initial conditions, sketch evolution",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/15"
+            },
+            "pde_diffusion_equation": {
+              "name": "Diffusion/heat equation",
+              "description": "Solve dT/dt = kappa d^2T/dx^2 via separation of variables or similarity solutions",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/15"
+            },
+            "pde_change_of_variables": {
+              "name": "Change of variables in PDEs",
+              "description": "Transform PDEs using substitutions xi=x+y, eta=x-y etc., compute all derivatives in new coordinates",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "8/15"
+            },
+            "pde_first_order": {
+              "name": "First-order PDEs",
+              "description": "Solve first-order PDEs using method of characteristics or separation of variables",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "6/15"
+            }
+          }
+        },
+        "Lagrange Multipliers (B Course, P2)": {
+          "topics": {
+            "lagrange_p2_constrained_optimisation": {
+              "name": "Lagrange multipliers for constrained optimisation",
+              "description": "Optimise f(x,y,z) subject to g=0, set up grad f = lambda grad g, solve system, classify with bordered Hessian",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "13/15"
+            },
+            "lagrange_p2_geometric_problems": {
+              "name": "Geometric optimisation problems",
+              "description": "Maximise/minimise volumes and areas of cylinders, cones, prisms inscribed in spheres/ellipsoids",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "10/15"
+            }
+          }
+        },
+        "Exact Differentials and Integrating Factors (P2)": {
+          "topics": {
+            "exact_diff_integrating_factors": {
+              "name": "Exact differentials and integrating factors",
+              "description": "Test for exact differential (dP/dy = dQ/dx), find solution F(x,y)=C, derive integrating factors mu(x) or mu(y) when not exact",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "5/15 (2010-2017)"
+            }
+          }
+        },
+        "Normal Modes and Coupled Systems (P2)": {
+          "topics": {
+            "normal_modes_spring_mass": {
+              "name": "Normal modes and spring-mass systems",
+              "description": "Convert coupled spring-mass equations to eigenvalue problem, find normal mode frequencies and shapes, sketch modes",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "4/15 (2010-2017)"
+            }
+          }
+        },
+        "Advanced ODE Techniques (P2)": {
+          "topics": {
+            "ode_p2_clairaut": {
+              "name": "Clairaut's equation and p-substitution",
+              "description": "Solve y = px + f(p) where p=dy/dx, find general solution (family of lines) and singular solution (envelope)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/15 (2010-2017)"
+            }
+          }
+        },
+        "Advanced Integration Techniques (P2)": {
+          "topics": {
+            "int_p2_weierstrass": {
+              "name": "Weierstrass substitution t = tan(x/2)",
+              "description": "Transform integrals of rational functions of sin/cos using t=tan(x/2): sin x = 2t/(1+t^2), cos x = (1-t^2)/(1+t^2)",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/15 (2010-2017)"
+            },
+            "int_p2_surface_area": {
+              "name": "Surface area integrals",
+              "description": "Compute surface area of paraboloids, spherical caps, solids of revolution using parametric surface area formulae",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "3/15 (2010-2017)"
+            }
+          }
+        },
+        "Advanced Curve Analysis (P2)": {
+          "topics": {
+            "curves_singular_points": {
+              "name": "Singular points of implicit curves",
+              "description": "Find singular points where dF/dx = dF/dy = 0 for F(x,y)=0, analyse branches near singular points, sketch",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/15 (2010-2017)"
+            },
+            "curves_parametric_analysis": {
+              "name": "Detailed parametric curve analysis (folium, hyperbola)",
+              "description": "Analyse parametric curves: asymptotes, loop area (using line integral), converting to Cartesian, foci of conics",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "2/15 (2010-2017)"
+            }
+          }
+        },
+        "Taylor Series Error Analysis (P2)": {
+          "topics": {
+            "taylor_p2_remainder_error": {
+              "name": "Taylor series remainder and error bounds",
+              "description": "Use Lagrange remainder R_n to bound approximation error, prove numerical estimates accurate to specified precision",
+              "confidence": 0.0,
+              "times_tested": 0,
+              "times_correct": 0,
+              "last_tested": null,
+              "frequency": "1/15 (2010-2017)"
+            }
+          }
+        }
+      }
+    }
+  }
+}
