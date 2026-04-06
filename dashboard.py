@@ -114,7 +114,7 @@ def get_recent_history(n=10):
             elif line.startswith("## Result:"):
                 item["result"] = line.replace("## Result:", "").strip()
         # Extract sections
-        for section in ["Question", "Student Answer", "Model Answer", "Feedback"]:
+        for section in ["Question", "Student Answer", "Model Answer", "Feedback", "Student Questions"]:
             marker = f"## {section}"
             if marker in content:
                 start = content.index(marker) + len(marker)
@@ -295,7 +295,16 @@ def build_dashboard_html():
             model_answer = h.get("model_answer", "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("\n", "<br>")
             feedback = h.get("feedback", "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("\n", "<br>")
             student_answer = h.get("student_answer", "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("\n", "<br>")
+            student_questions = h.get("student_questions", "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("\n", "<br>")
             score_display = f"{score:.1f}" if isinstance(score, float) else str(score)
+
+            student_questions_html = ""
+            if student_questions:
+                student_questions_html = f"""
+                    <div class="history-section">
+                        <div class="history-section-label">Your Questions (Answered)</div>
+                        <div class="history-section-content">{student_questions}</div>
+                    </div>"""
 
             history_html += f"""
             <details class="history-item" style="border-color: {border_color}; background: {result_bg};">
@@ -326,7 +335,7 @@ def build_dashboard_html():
                     <div class="history-section">
                         <div class="history-section-label">Feedback</div>
                         <div class="history-section-content">{feedback}</div>
-                    </div>
+                    </div>{student_questions_html}
                 </div>
             </details>
             """
@@ -781,6 +790,46 @@ def build_dashboard_html():
             background: #27272a;
             border-radius: 2px;
         }}
+        .consolidate-box {{
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+        }}
+        .consolidate-label {{
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #6366f1;
+            margin-bottom: 8px;
+        }}
+        .consolidate-hint {{
+            font-size: 12px;
+            color: #52525b;
+            margin-bottom: 8px;
+        }}
+        .consolidate-textarea {{
+            width: 100%;
+            min-height: 80px;
+            background: rgba(99, 102, 241, 0.05);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            border-radius: 8px;
+            padding: 10px 12px;
+            color: #e4e4e7;
+            font-size: 13px;
+            font-family: inherit;
+            line-height: 1.6;
+            resize: vertical;
+            box-sizing: border-box;
+            outline: none;
+            transition: border-color 0.15s;
+        }}
+        .consolidate-textarea:focus {{
+            border-color: rgba(99, 102, 241, 0.5);
+        }}
+        .consolidate-textarea::placeholder {{
+            color: #3f3f46;
+        }}
 
         /* ── History items ── */
         .history-list {{
@@ -1077,6 +1126,10 @@ def build_dashboard_html():
                 Mark Answers
                 <span class="spinner" id="spin-mark"></span>
             </button>
+            <button class="btn" onclick="convertNudge()" id="btn-nudge">
+                Convert Nudge Topics
+                <span class="spinner" id="spin-nudge"></span>
+            </button>
         </div>
 
         <!-- Questions -->
@@ -1120,6 +1173,27 @@ def build_dashboard_html():
                 if (data.ok) {{
                     showStatus('Questions generated! Check your desktop.');
                     setTimeout(() => location.reload(), 2000);
+                }} else {{
+                    showStatus('Error: ' + data.error, true);
+                }}
+            }} catch(e) {{
+                showStatus('Error: ' + e.message, true);
+            }}
+            btn.disabled = false;
+            spin.style.display = 'none';
+        }}
+
+        async function convertNudge() {{
+            const btn = document.getElementById('btn-nudge');
+            const spin = document.getElementById('spin-nudge');
+            btn.disabled = true;
+            spin.style.display = 'inline-block';
+            showStatus('Converting nudge topics...');
+            try {{
+                const res = await fetch('/api/convert-nudge', {{method: 'POST'}});
+                const data = await res.json();
+                if (data.ok) {{
+                    showStatus('Nudge topics updated — ' + data.count + ' topics resolved.');
                 }} else {{
                     showStatus('Error: ' + data.error, true);
                 }}
@@ -1202,16 +1276,41 @@ def build_dashboard_html():
                             <div class="review-section-label">Feedback</div>
                             <div class="review-section-content">${{esc(item.feedback)}}</div>
                         </div>
+                        ${{item.student_questions ? `
+                        <div class="review-section">
+                            <div class="review-section-label">Your Questions (Answered)</div>
+                            <div class="review-section-content">${{esc(item.student_questions)}}</div>
+                        </div>` : ''}}
+
+                        <div class="consolidate-box">
+                            <div class="consolidate-label">Consolidate</div>
+                            <div class="consolidate-hint">Summarise your understanding in your own words before moving on.</div>
+                            <textarea
+                                class="consolidate-textarea"
+                                id="consolidate-input"
+                                placeholder="Write something..."
+                                oninput="window._onConsolidateInput(this)"
+                            ></textarea>
+                        </div>
 
                         <div class="review-actions">
                             ${{idx > 0 ? '<button class="btn" onclick="window._reviewPrev()">Back</button>' : '<div></div>'}}
-                            <button class="btn btn-primary" onclick="window._reviewNext()">
+                            <button class="btn btn-primary" id="review-next-btn" disabled style="opacity:0.35;cursor:not-allowed;" onclick="window._reviewNext()">
                                 ${{idx < items.length - 1 ? 'Next' : 'Done'}}
                             </button>
                         </div>
                     </div>
                 `;
             }}
+
+            window._onConsolidateInput = (el) => {{
+                const btn = document.getElementById('review-next-btn');
+                if (!btn) return;
+                const hasContent = el.value.trim().length > 0;
+                btn.disabled = !hasContent;
+                btn.style.opacity = hasContent ? '1' : '0.35';
+                btn.style.cursor = hasContent ? 'pointer' : 'not-allowed';
+            }};
 
             window._reviewNext = () => {{
                 currentIdx++;
@@ -1258,7 +1357,7 @@ def _parse_history_file(filepath):
             item["date"] = line.split(":", 1)[1].strip()
         elif line.startswith("## Result:"):
             item["result"] = line.replace("## Result:", "").strip()
-    for section in ["Question", "Student Answer", "Model Answer", "Feedback"]:
+    for section in ["Question", "Student Answer", "Model Answer", "Feedback", "Student Questions"]:
         marker = f"## {section}"
         if marker in content:
             start = content.index(marker) + len(marker)
@@ -1301,8 +1400,49 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             self._run_agent("generate")
         elif self.path == "/api/mark":
             self._run_agent("mark")
+        elif self.path == "/api/convert-nudge":
+            self._run_convert_nudge()
         else:
             self.send_error(404)
+
+    def _run_convert_nudge(self):
+        log("Convert Nudge: starting...")
+        prompt = (
+            f"Read {BASE_DIR}/convert_nudge.md and follow every step exactly. "
+            f"Working directory: {BASE_DIR}. "
+            f"Knowledge map: {KNOWLEDGE_MAP}."
+        )
+        try:
+            result = subprocess.run(
+                ["claude", "-p", prompt, "--model", "claude-opus-4-6",
+                 "--allowedTools", "Read,Write,Bash", "--output-format", "json"],
+                capture_output=True, text=True, timeout=120,
+            )
+            ok = result.returncode == 0
+            count = 0
+            nudge_topics_path = os.path.join(BASE_DIR, "nudge_topics.json")
+            if ok and os.path.exists(nudge_topics_path):
+                with open(nudge_topics_path) as f:
+                    data = json.load(f)
+                count = len(data.get("topic_ids", []))
+            log(f"Convert Nudge: {'done' if ok else 'FAILED'} — {count} topics resolved")
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.end_headers()
+            self.wfile.write(json.dumps({"ok": ok, "count": count,
+                                         "error": result.stderr[:300] if not ok else None}).encode())
+        except subprocess.TimeoutExpired:
+            log("Convert Nudge: TIMED OUT")
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.end_headers()
+            self.wfile.write(json.dumps({"ok": False, "error": "Timed out"}).encode())
+        except Exception as e:
+            log(f"Convert Nudge: ERROR: {e}")
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.end_headers()
+            self.wfile.write(json.dumps({"ok": False, "error": str(e)}).encode())
 
     def _run_agent(self, action):
         label = "Generate Questions" if action == "generate" else "Mark Questions"
@@ -1316,18 +1456,29 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 f"Place question files on the desktop at {DESKTOP}/question_<N>.md"
             )
         else:
+            # Find answered files so we can tell Claude exactly which ones to mark
+            answered_files = [q["path"] for q in get_desktop_questions() if q["answered"]]
+            if not answered_files:
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.end_headers()
+                self.wfile.write(json.dumps({"ok": False, "error": "No answered questions found"}).encode())
+                log("Mark Questions: no answered questions found, skipping")
+                return
+            file_list = ", ".join(answered_files)
             prompt = (
                 f"Read {BASE_DIR}/mark_questions.md and follow every step exactly. "
                 f"Working directory: {BASE_DIR}. "
                 f"Knowledge map: {KNOWLEDGE_MAP}. "
-                f"Question files are at {DESKTOP}/question_*.md. "
+                f"Mark ONLY these specific files (they have already been answered): {file_list}. "
+                f"Do NOT scan for other files. Skip Step 2 (completeness check) — these files are confirmed answered. "
                 f"Save history to {HISTORY_DIR}/."
             )
 
         try:
             start_time = time.time()
             result = subprocess.run(
-                ["claude", "-p", prompt, "--allowedTools", ALLOWED_TOOLS, "--output-format", "json"],
+                ["claude", "-p", prompt, "--model", "claude-opus-4-6", "--allowedTools", ALLOWED_TOOLS, "--output-format", "json"],
                 capture_output=True, text=True, timeout=300,
             )
             elapsed = time.time() - start_time
@@ -1391,7 +1542,7 @@ def generate_questions_background(count=10):
     try:
         start_time = time.time()
         result = subprocess.run(
-            ["claude", "-p", prompt, "--allowedTools", ALLOWED_TOOLS, "--output-format", "json"],
+            ["claude", "-p", prompt, "--model", "claude-opus-4-6", "--allowedTools", ALLOWED_TOOLS, "--output-format", "json"],
             capture_output=True, text=True, timeout=300,
         )
         elapsed = time.time() - start_time

@@ -29,7 +29,7 @@
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small\textcolor{headergray}{Cambridge CS Tripos Part~IA --- Combined Specification}}
-\fancyhead[R]{\small\textcolor{headergray}{2010--2025}}
+\fancyhead[R]{\small\textcolor{headergray}{2010--2025 + Course Slides}}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\footrulewidth}{0pt}
@@ -73,7 +73,7 @@
 \vfill
 {\small\textcolor{gray}{Consolidates every module, topic, subtopic, frequency count,\\cross-reference, and trend into a single definitive reference.}\par}
 \vspace{1cm}
-{\footnotesize Last updated: March 2026\par}
+{\footnotesize Last updated: April 2026\par}
 \end{titlepage}
 
 % ── Table of Contents ──
@@ -241,6 +241,9 @@ Functional arrays & 2/16 & 2015, 2021 & Rare \\
 Code debugging (find errors) & 1/16 & 2025 & New \\
 Expression evaluation / Polish notation & 1/16 & 2025 & New \\
 Tail recursion & 1/16 & 2024 & New \\
+Sorting algorithms in OCaml (insertion sort, quicksort, mergesort) & -- & Course slides & New (slides) \\
+Dictionaries and BSTs (association lists, BSTs, functional arrays) & -- & Course slides & New (slides) \\
+Queues and search strategies (BFS vs DFS, iterative deepening) & -- & Course slides & New (slides) \\
 \end{longtable}
 }
 
@@ -264,6 +267,11 @@ Encapsulation / access modifiers & 8/16 & 2010, 2013--16, 2018, 2021, 2024 & Con
 Inheritance and class hierarchy & 7/16 & 2015--16, 2018--21, 2024 & Constant \\
 Design patterns (any) & 8/16 & Various & Stable \\
 Immutability & 6/16 & 2011--12, 2017, 2019, 2022--23 & Stable \\
+Stack vs heap memory (call stack, heap, references) & -- & Course slides & New (slides) \\
+Garbage collection (mark-and-sweep, G1, generations) & -- & Course slides & New (slides) \\
+Lambdas and functional interfaces (lambdas, method refs, streams) & -- & Course slides & New (slides) \\
+Java Collections Framework (ArrayList, HashSet, HashMap, etc.) & -- & Course slides & New (slides) \\
+Boxing and autoboxing & -- & Course slides & New (slides) \\
 UML diagrams & 5/16 & 2010, 2018--20, 2023 & Declining \\
 Interfaces vs abstract classes & 4/16 & 2010, 2015, 2018, 2020 & Stable \\
 Type erasure (specific) & 4/16 & 2012, 2020, 2022--23 & Increasing \\
@@ -347,6 +355,9 @@ Dijkstra / shortest paths & 7/16 & 2018, 2021, 2023--25 & Increasing \\
 DFS / BFS & 5/16 & 2015--16, 2020, 2025 & Stable \\
 MST (Kruskal, Prim, Boruvka) & 3/16 & 2015, 2021, 2025 & Stable \\
 Network flow (max-flow min-cut) & 2/16 & 2015, 2019 & Rare \\
+Strongly connected components (Kosaraju's algorithm) & -- & Course slides & New (slides) \\
+Convex hull algorithms (Graham scan) & -- & Course slides & New (slides) \\
+Binomial heaps & -- & Course slides & New (slides) \\
 \end{longtable}
 }
 
@@ -436,8 +447,9 @@ Quine-McCluskey method & 4/16 & 1/8 & 3/8 & Increasing \\
 RS latches & 4/16 & 4/8 & 0/8 & \textbf{Disappeared} \\
 State minimisation & 4/16 & 0/8 & 4/8 & \textbf{New} \\
 Timing analysis (setup/hold/clock) & 3/16 & 0/8 & 3/8 & \textbf{New, increasing} \\
-Sequence detectors & 3/16 & 3/8 & 0/8 & \textbf{Disappeared} \\
 Metastability / synchroniser & 2/16 & 0/8 & 2/8 & \textbf{New} \\
+Processor architecture (single-cycle, pipelining, hazards) & -- & -- & -- & New (slides) \\
+Programmable logic devices (ROM, PLA, FPGA) & -- & -- & -- & New (slides) \\
 One-hot encoding & 1/16 & 0/8 & 1/8 & New \\
 \end{longtable}
 }
@@ -476,6 +488,11 @@ IPC (signals, pipes) & 2/16 & 0/8 & 2/8 & New \\
 Interrupts and traps & 2/16 & 1/8 & 1/8 & Stable \\
 Blocking/non-blocking/async I/O & 2/16 & 2/8 & 0/8 & \textbf{Disappeared} \\
 Device drivers / DMA / disk scheduling & 2/16 & 2/8 & 0/8 & \textbf{Disappeared} \\
+Threads (TCB, kernel vs user threads) & -- & -- & -- & New (slides) \\
+Segmentation (segment tables, IA-32) & -- & -- & -- & New (slides) \\
+System calls (traps, parameter passing) & -- & -- & -- & New (slides) \\
+Scheduling algorithms (FCFS, SJF, RR, priority) & -- & -- & -- & New (slides) \\
+Disk scheduling (SSTF, SCAN, C-SCAN) & -- & -- & -- & New (slides) \\
 \end{longtable}
 }
 
@@ -577,6 +594,14 @@ Product construction & 2/16 & 0/8 & 2/8 & New \\
 Homomorphisms of DFAs & 1/16 & 0/8 & 1/8 & New \\
 Down-closed sets / preorders & 2/16 & 2/8 & 0/8 & \textbf{Disappeared} \\
 Transitive sets / ordinals & 1/16 & 1/8 & 0/8 & \textbf{Disappeared} \\
+Number systems and algebraic structures (monoids, rings, fields) & -- & -- & -- & New (slides) \\
+Cryptography applications (Diffie-Hellman) & -- & -- & -- & New (slides) \\
+Formal languages & -- & -- & -- & New (slides) \\
+Directed graphs and paths & -- & -- & -- & New (slides) \\
+Diagonalisation (Cantor) & -- & -- & -- & New (slides) \\
+Pumping lemma & -- & -- & -- & New (slides) \\
+Functions (total/partial) & -- & -- & -- & New (slides) \\
+Proof techniques (contradiction, contrapositive) & -- & -- & -- & New (slides) \\
 \end{longtable}
 }
 
@@ -636,6 +661,9 @@ Z-buffer & 2/9 & 2021, 2025 & Stable \\
 Colour matching functions / metamers & 2/9 & 2020, 2024 & Stable \\
 AR/VR rendering & 1/9 & 2024 & \textbf{New} \\
 Display technologies (LCD, e-paper) & 1/9 & 2017 & One-off \\
+Texture mapping (UV, mipmaps, bump/normal mapping) & -- & Course slides & New (slides) \\
+Colour and colour spaces (CIE XYZ, RGB, gamma) & -- & Course slides & New (slides) \\
+Tone mapping and HDR & -- & Course slides & New (slides) \\
 \end{longtable}
 }
 
@@ -705,6 +733,11 @@ Sign test / significance testing & 2/9 & 2019, 2022 & Periodic \\
 Newman-Girvan clustering & 2/9 & 2018, 2025 & Periodic \\
 Bias / fairness in classifiers & 1/9 & 2024 & \textbf{New} \\
 Clustering (unsupervised) & 1/9 & 2024 & New \\
+Hidden Markov Models and Viterbi algorithm & -- & Course slides & New (slides) \\
+Significance testing & -- & Course slides & New (slides) \\
+Betweenness centrality (Brandes) & -- & Course slides & New (slides) \\
+K-means clustering & -- & Course slides & New (slides) \\
+Clustering evaluation & -- & Course slides & New (slides) \\
 \end{longtable}
 }
 
@@ -1504,7 +1537,7 @@ P3 ID & Listing heuristics without connecting to interface & Say ``this violates
 
 \vfill
 \begin{center}
-\small\textcolor{gray}{Document compiled from exhaustive analysis of Cambridge CS Tripos Part~IA Papers 1, 2, and 3, 2010--2025 inclusive (48 papers total across 16 years). Last updated: March 2026.}
+\small\textcolor{gray}{Document compiled from exhaustive analysis of Cambridge CS Tripos Part~IA Papers 1, 2, and 3, 2010--2025 inclusive (48 papers total across 16 years). Last updated: April 2026.}
 \end{center}
 
 \end{document}

@@ -57,7 +57,29 @@ Then update `overall_confidence` as the mean of all individual confidence scores
 
 Write the updated knowledge_map.json.
 
-## Step 5: Save to History
+## Step 5: Extract Content from Image/File Links
+
+Before saving to history, scan the student's answer for any references to local files or images. These may appear as:
+- Absolute paths: `/Users/...`, `~/...`
+- File URLs: `file:///...`
+- Markdown image syntax: `![...](path)`
+- Plain filenames with image extensions: `.png`, `.jpg`, `.jpeg`, `.gif`, `.webp`, `.pdf`
+
+For each local file reference found:
+1. Read/view the file using the Read tool (the tool can handle images and PDFs directly)
+2. Extract all visible content — handwritten notes, diagrams, text, equations, etc.
+3. In the history file's "Student Answer" section, replace the link/reference with the extracted content inline, clearly marked:
+
+```
+[Image: /path/to/file.png]
+<extracted content: describe what is shown — text transcribed verbatim, diagrams described, equations written out>
+```
+
+If the file cannot be read (missing, inaccessible), note it: `[Image: /path/to/file.png — file not found]`
+
+The goal is that the history file is fully self-contained — no dead links.
+
+## Step 6: Save to History
 
 **If marking a question_*.md file from the desktop:**
 

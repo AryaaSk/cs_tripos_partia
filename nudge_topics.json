@@ -1,0 +1,123 @@
+{
+  "generated_from": "nudge_questions.md",
+  "mappings": [
+    {
+      "query": "Red-Black Trees insertion and deletion",
+      "topic_ids": ["alg_balanced_trees"]
+    },
+    {
+      "query": "The potential method for amortised analysis",
+      "topic_ids": ["alg_amortised_analysis"]
+    },
+    {
+      "query": "OpenGL rendering pipeline",
+      "topic_ids": ["gfx_opengl_pipeline"]
+    },
+    {
+      "query": "Covariance, invariance and contravariance in Java generics",
+      "topic_ids": ["java_generics_type_erasure", "java_covariant_arrays"]
+    },
+    {
+      "query": "Java design patterns",
+      "topic_ids": ["java_singleton_pattern", "java_observer_pattern", "java_strategy_pattern", "java_decorator_pattern", "java_composite_pattern", "java_state_pattern", "java_mvc_pattern"]
+    },
+    {
+      "query": "Java UML diagrams",
+      "topic_ids": ["java_uml_diagrams"]
+    },
+    {
+      "query": "Reduction formulae",
+      "topic_ids": ["int_reduction_formulae"]
+    },
+    {
+      "query": "Bellman-Ford algorithm",
+      "topic_ids": ["alg_bellman_ford"]
+    },
+    {
+      "query": "Johnson's algorithm",
+      "topic_ids": ["alg_johnsons_algorithm"]
+    },
+    {
+      "query": "Floyd-Warshall all-pairs shortest paths",
+      "topic_ids": ["alg_floyd_warshall"]
+    },
+    {
+      "query": "Matrix algorithm for all-pairs shortest paths",
+      "topic_ids": ["alg_floyd_warshall", "alg_dynamic_programming"]
+    },
+    {
+      "query": "Ford-Fulkerson and network flow",
+      "topic_ids": ["alg_network_flow"]
+    },
+    {
+      "query": "Colour spaces",
+      "topic_ids": ["gfx_colour_spaces", "gfx_colour_and_colour_spaces"]
+    },
+    {
+      "query": "Lagrange multipliers",
+      "topic_ids": ["series_lagrange_multipliers_p1", "lagrange_p2_constrained_optimisation", "lagrange_p2_geometric_problems"]
+    },
+    {
+      "query": "Ray tracing",
+      "topic_ids": ["gfx_ray_tracing"]
+    },
+    {
+      "query": "Gamma correction",
+      "topic_ids": ["gfx_gamma_correction"]
+    },
+    {
+      "query": "Texture mapping",
+      "topic_ids": ["gfx_texture_mapping"]
+    },
+    {
+      "query": "Relational algebra",
+      "topic_ids": ["db_relational_algebra"]
+    },
+    {
+      "query": "Number theory",
+      "topic_ids": ["dm_gcd_properties", "dm_euclidean_algorithm", "dm_modular_arithmetic", "dm_fermats_little_theorem", "dm_chinese_remainder_theorem"]
+    },
+    {
+      "query": "Intergation factors for multivariable differential equations",
+      "topic_ids": ["ode_integrating_factor", "ode_exact", "exact_diff_integrating_factors"]
+    }
+  ],
+  "topic_ids": [
+    "alg_amortised_analysis",
+    "alg_balanced_trees",
+    "alg_bellman_ford",
+    "alg_dynamic_programming",
+    "alg_floyd_warshall",
+    "alg_johnsons_algorithm",
+    "alg_network_flow",
+    "db_relational_algebra",
+    "dm_chinese_remainder_theorem",
+    "dm_euclidean_algorithm",
+    "dm_fermats_little_theorem",
+    "dm_gcd_properties",
+    "dm_modular_arithmetic",
+    "exact_diff_integrating_factors",
+    "gfx_colour_and_colour_spaces",
+    "gfx_colour_spaces",
+    "gfx_gamma_correction",
+    "gfx_opengl_pipeline",
+    "gfx_ray_tracing",
+    "gfx_texture_mapping",
+    "int_reduction_formulae",
+    "java_composite_pattern",
+    "java_covariant_arrays",
+    "java_decorator_pattern",
+    "java_generics_type_erasure",
+    "java_mvc_pattern",
+    "java_observer_pattern",
+    "java_singleton_pattern",
+    "java_state_pattern",
+    "java_strategy_pattern",
+    "java_uml_diagrams",
+    "lagrange_p2_constrained_optimisation",
+    "lagrange_p2_geometric_problems",
+    "ode_exact",
+    "ode_integrating_factor",
+    "series_lagrange_multipliers_p1"
+  ]
+}

@@ -10,3 +10,505 @@
 [2026-04-02 11:12:18] Questions go to: /Users/aryaask/Desktop/question_*.md
 [2026-04-02 11:12:18] Auto-generates 10 questions daily at 4:00 AM
 [2026-04-02 11:12:18] Log file: /Users/aryaask/Desktop/CS_tripos/agent.log
+[2026-04-02 12:24:18] Mark Questions: starting...
+[2026-04-02 12:26:56] Mark Questions: completed in 158.8s | 358,334 tokens (in: 350,248, out: 8,086) | $0.6353 | 154.6s
+[2026-04-02 12:26:56] Mark Questions: output: ## Marking Summary
+
+**Questions marked: 2** | **Unanswered remaining: 4** (questions 7, 8, 9, 10)
+
+| Topic | Score | Result |
+|---|---|---|
+| Paging and virtual memory | 0.5 | PARTIAL |
+| DFA construction | 0.2 | INCORRECT |
+
+### Detailed Breakdown
+
+**Paging and virtual memory (0.5)** — Parts (a) and (b) were perfect. Part (c) missed multiplying entries by PTE size. Part (d) confused page size (4 KB) with PTE size (4 bytes), giving 4 GB instead of ~4 MB. Confidence: 0.15 → 0.255 (improving from 
+[2026-04-02 14:05:24] Next auto-generate at 16:00 (1.9 hours)
+[2026-04-02 14:05:24] Dashboard running at http://localhost:5050
+[2026-04-02 14:05:24] Knowledge map: /Users/aryaask/Desktop/CS_tripos/knowledge_map.json
+[2026-04-02 14:05:24] Questions go to: /Users/aryaask/Desktop/question_*.md
+[2026-04-02 14:05:24] Auto-generates 10 questions daily at 4:00 AM
+[2026-04-02 14:05:24] Log file: /Users/aryaask/Desktop/CS_tripos/agent.log
+[2026-04-02 15:59:59] Auto-generate: 4 unanswered on desktop, generating 6 more to reach 10
+[2026-04-02 15:59:59] Auto-generate: starting (6 questions)...
+[2026-04-02 16:01:52] Auto-generate: OK in 112.8s | 204,178 tokens | $0.5427
+[2026-04-02 16:01:52] Auto-generate: output: Created 6 questions (question_11.md through question_16.md) on the desktop.
+
+**Summary:**
+
+| # | Paper | Module | Topic | Type | Why selected |
+|---|-------|--------|-------|------|-------------|
+| 11 | P2 | Digital Electronics | D-type flip-flops | NEW | Never tested, 15/16 exam frequency |
+| 12 | P1 | FoCS | Higher-order functions (map/fold/filter) | NEW | Never tested, 11/16 frequency |
+| 13 | NST_Maths_P1 | Linear Algebra | Eigenvalues & eigenvectors | NEW | Never tested, 16/16 frequency |
+|
+[2026-04-02 16:01:52] Next auto-generate at 04:00 (12.0 hours)
+[2026-04-02 17:36:43] Mark Questions: starting...
+[2026-04-02 17:38:45] Mark Questions: completed in 121.8s | 322,299 tokens (in: 316,974, out: 5,325) | $0.6770 | 114.1s
+[2026-04-02 17:38:45] Mark Questions: output: ## Marking Summary
+
+**Questions marked**: 1
+
+| Topic | Score | Result |
+|---|---|---|
+| Eigenvalues and eigenvectors (`la_eigenvalues_eigenvectors`) | 0.65 | PARTIAL |
+
+**Details**:
+- Eigenvalues and eigenvectors correct, but the P and P⁻¹ matrices in the diagonalisation were assembled incorrectly
+- Good conceptual intuition about what diagonalisation means geometrically
+
+**Confidence changes**:
+- `la_eigenvalues_eigenvectors`: 0.0 → 0.195
+- Overall confidence: 0.0063 → 0.0068
+
+**Needs more work
+[2026-04-02 18:02:40] Next auto-generate at 04:00 (10.0 hours)
+[2026-04-02 18:02:40] Dashboard running at http://localhost:5050
+[2026-04-02 18:02:40] Knowledge map: /Users/aryaask/Desktop/CS_tripos/knowledge_map.json
+[2026-04-02 18:02:40] Questions go to: /Users/aryaask/Desktop/question_*.md
+[2026-04-02 18:02:40] Auto-generates 10 questions daily at 4:00 AM
+[2026-04-02 18:02:40] Log file: /Users/aryaask/Desktop/CS_tripos/agent.log
+[2026-04-02 18:02:54] Mark Questions: starting...
+[2026-04-02 18:04:49] Mark Questions: completed in 114.5s | 258,203 tokens (in: 252,896, out: 5,307) | $0.4092 | 109.8s
+[2026-04-02 18:04:49] Mark Questions: output: ## Marking Summary
+
+**Questions marked**: 1
+
+| Topic | Score | Result |
+|---|---|---|
+| Line integrals (`vc_line_integrals`) | 0.65 | PARTIAL |
+
+**Feedback highlights**: Line integral, curl computation, and conservativeness conclusion were all correct. However, the scalar potential had an algebraic error: you wrote `x²y + x²z` but the correct potential is `x²y + xz²`. The verification only worked by coincidence since both expressions equal 2 at (1,1,1). Be careful when integrating — `z²` with re
+[2026-04-02 22:00:09] Mark Questions: starting...
+[2026-04-02 22:01:30] Mark Questions: completed in 80.6s | 171,718 tokens (in: 168,272, out: 3,446) | $0.3874 | 75.1s
+[2026-04-02 22:01:30] Mark Questions: output: ## Marking Summary
+
+**Questions marked: 1**
+
+| Topic | Score | Result |
+|---|---|---|
+| SQL query writing (`db_sql_query_writing`) | 0.95 | CORRECT |
+
+**Feedback**: Your double NOT EXISTS query and reasoning were spot-on. The "bubble logic" explanation shows you genuinely understand relational division, not just the syntax.
+
+**Confidence changes**:
+- `db_sql_query_writing`: 0.0 → 0.285
+- Overall: 0.0081 → 0.0089
+
+**Topics that improved**: SQL query writing (first test, strong result)
+**Topics ne
+[2026-04-02 22:59:58] Mark Questions: starting...
+[2026-04-02 23:02:45] Mark Questions: completed in 166.5s | 338,400 tokens (in: 330,054, out: 8,346) | $0.5412 | 162.7s
+[2026-04-02 23:02:45] Mark Questions: output: ## Marking Summary
+
+**4 questions marked**
+
+| Topic | Score | Result |
+|---|---|---|
+| D-type flip-flops (de_d_flip_flops) | 0.85 | CORRECT |
+| Higher-order functions (ocaml_higher_order_functions) | 0.60 | PARTIAL |
+| Naive Bayes classifier (ml_naive_bayes) | 0.70 | PARTIAL |
+| Eigenvalues and eigenvectors (la_eigenvalues_eigenvectors) | 0.85 | CORRECT |
+
+**Topics improved:**
+- **de_d_flip_flops**: 0.24 → 0.423 (+0.183) — strong improvement, now tested twice and correct both times
+- **la_eigenv
+[2026-04-02 23:48:17] Mark Questions: starting...
+[2026-04-02 23:51:47] Mark Questions: completed in 209.8s | 657,828 tokens (in: 648,286, out: 9,542) | $0.7641 | 205.3s
+[2026-04-02 23:51:47] Mark Questions: output: ---
+
+## Marking Summary
+
+**3 questions marked.**
+
+| Topic | Score | Result |
+|---|---|---|
+| Java: Writing classes (OOP) | 0.6 | PARTIAL |
+| Binomial distribution (Probability) | 0.9 | CORRECT |
+| Naive Bayes classifier (ML) | 0.85 | CORRECT |
+
+### Topics improved
+- **ml_naive_bayes**: 0.273 → 0.446 (strong recall answer — you've clearly solidified your conceptual understanding)
+- **prob_binomial_distribution**: 0.0 → 0.27 (first test, strong start)
+- **java_writing_classes**: 0.0 → 0.18 (first 
+[2026-04-03 03:59:59] Auto-generate: 0 unanswered on desktop, generating 10 more to reach 10
+[2026-04-03 03:59:59] Auto-generate: starting (10 questions)...
+[2026-04-03 04:02:27] Auto-generate: OK in 147.9s | 335,109 tokens | $0.9873
+[2026-04-03 04:02:27] Auto-generate: output: All 10 question files created on the desktop. Here's the summary:
+
+## Questions Generated: 8 new + 2 recall
+
+| # | Paper | Module | Topic | Type | Why selected |
+|---|-------|--------|-------|------|-------------|
+| 1 | P1 | FoCS | Pattern matching in OCaml | NEW | Never tested, 12/16 frequency |
+| 2 | P1 | Algorithms | Amortised analysis | NEW | Never tested, 10/16 frequency |
+| 3 | P2 | Digital Electronics | Karnaugh maps | NEW | Never tested, 14/16 frequency |
+| 4 | P2 | Operating Systems | P
+[2026-04-03 04:02:27] Next auto-generate at 16:00 (12.0 hours)
+[2026-04-03 11:07:34] Mark Questions: starting...
+[2026-04-03 11:10:21] Mark Questions: completed in 167.4s | 346,318 tokens (in: 338,927, out: 7,391) | $0.5282 | 164.0s
+[2026-04-03 11:10:21] Mark Questions: output: ---
+
+## Marking Summary
+
+**Questions marked: 2**
+
+| # | Topic | Score | Result |
+|---|-------|-------|--------|
+| 1 | OCaml Pattern Matching | 0.85 | CORRECT |
+| 2 | Amortised Analysis (potential method) | 0.50 | PARTIAL |
+
+**Improved topics:**
+- **ocaml_pattern_matching**: 0.0 → 0.255 — strong first attempt, you nailed all three parts
+- **alg_amortised_analysis**: 0.0 → 0.15 — good aggregate argument, but the potential function needs work
+
+**Needs more work:**
+- **Amortised analysis** — learn t
+[2026-04-03 11:24:56] Mark Questions: starting...
+[2026-04-03 11:26:28] Mark Questions: completed in 92.3s | 256,392 tokens (in: 251,827, out: 4,565) | $0.4377 | 88.2s
+[2026-04-03 11:26:28] Mark Questions: output: ## Marking Summary
+
+**Questions marked:** 1
+
+| Topic | Score | Result |
+|---|---|---|
+| Karnaugh maps (`de_karnaugh_maps`) | 0.85 | CORRECT |
+
+**Confidence changes:**
+- `de_karnaugh_maps`: 0.0 → 0.255
+- Overall confidence: 0.0141 → 0.0148
+
+**Topics that improved:** Karnaugh maps — good first result, K-map was accurate and minimal SOP was correct.
+
+**Topics to work on:** Strengthen justifications — explicitly use terminology like "essential prime implicants" and explain *why* groupings are unique
+[2026-04-03 11:51:34] Mark Questions: starting...
+[2026-04-03 11:53:45] Mark Questions: completed in 130.9s | 278,010 tokens (in: 271,044, out: 6,966) | $0.5433 | 126.5s
+[2026-04-03 11:53:45] Mark Questions: output: ## Marking Summary
+
+**Questions marked: 2**
+
+| # | Topic | Score | Result |
+|---|-------|-------|--------|
+| Q10 | Line integrals (`vc_line_integrals`) | 0.7 | PARTIAL |
+| Q8 | Conservative fields (`vc_conservative_fields`) | 0.7 | PARTIAL |
+
+**Confidence changes:**
+- `vc_line_integrals`: 0.195 → 0.347 (+0.152)
+- `vc_conservative_fields`: 0.0 → 0.21 (+0.21)
+- Overall: 0.0148 → 0.0159
+
+**What improved:** Both vector calculus topics moved up. Notably, the scalar potential computation for line inte
+[2026-04-03 12:05:44] Mark Questions: starting...
+[2026-04-03 12:07:25] Mark Questions: completed in 100.7s | 198,216 tokens (in: 193,651, out: 4,565) | $0.4134 | 96.2s
+[2026-04-03 12:07:25] Mark Questions: output: ## Marking Summary
+
+**Questions marked: 1**
+
+| Topic | Score | Result |
+|---|---|---|
+| java_writing_classes (Writing Java classes) | 0.55 | PARTIAL |
+
+**Confidence changes:**
+- `java_writing_classes`: 0.18 → 0.29 (improved)
+- Overall: 0.0159 → 0.0162
+
+**What improved:** Your class structure, GCD algorithm, and add logic are solid — clear improvement from the previous BankAccount attempt in overall design.
+
+**Needs more work:**
+- **Primitive vs object types** — calling `.toString()` on `int` is 
+[2026-04-03 12:38:23] Mark Questions: starting...
+[2026-04-03 12:38:28] Mark Questions: FAILED in 5.0s | 0 tokens (in: 0, out: 0) | $0.0000 | 0.2s
+[2026-04-03 12:38:28] Mark Questions: output: You're out of extra usage · resets Apr 4 at 2pm (Europe/London)
+[2026-04-03 12:38:28] Mark Questions: error: 
+[2026-04-03 12:43:32] Mark Questions: starting...
+[2026-04-03 12:47:20] Mark Questions: completed in 227.6s | 340,549 tokens (in: 329,413, out: 11,136) | $0.4129 | 225.6s
+[2026-04-03 12:47:20] Mark Questions: output: ---
+
+**Marked: 1 question**
+
+| Topic | Score | Result |
+|---|---|---|
+| os_process_scheduling — Process scheduling algorithms | 0.45 | PARTIAL |
+
+---
+
+**Breakdown:**
+
+- **(a)** Gantt charts (FCFS and SRTF) were correct, but you computed **turnaround times** and labeled them as "wait times" — the question asked for waiting time. Correct averages: FCFS wait = **4**, SRTF wait = **2** (not 8 and 6).
+- **(b)** Good overall, but the convoy effect is specifically about *short* processes blocked by a *
+[2026-04-03 14:50:21] Mark Questions: starting...
+[2026-04-03 14:52:49] Mark Questions: completed in 148.2s | 477,037 tokens (in: 469,184, out: 7,853) | $0.4097 | 145.6s
+[2026-04-03 14:52:49] Mark Questions: output: ---
+
+**Summary**
+
+| # | Topic | Score | Result |
+|---|-------|-------|--------|
+| 1 | De Moivre's theorem (`cn_de_moivre`) | 0.9 | CORRECT |
+
+**Confidence change:** 0.0 → 0.27 (+0.27)
+**Overall confidence:** 0.01661 → 0.01740
+
+**Feedback:** All three parts correct. Part (a) clean De Moivre + binomial derivation. Part (b) correct substitution, found all 6 candidates, properly deduplicated to 3 exact solutions. Part (c) all 5 exponential roots correct with real root identified. Minor: the duplicat
+[2026-04-03 15:08:32] Mark Questions: starting...
+[2026-04-03 15:10:06] Mark Questions: completed in 93.9s | 261,719 tokens (in: 256,580, out: 5,139) | $0.2158 | 91.7s
+[2026-04-03 15:10:06] Mark Questions: output: ---
+
+**Summary**
+
+- **Questions marked**: 1
+- **dm_structural_rule_induction** — Score: 0.0 — **INCORRECT**
+  - Student wrote "3 most recent working files in downloads" — completely unrelated to the question.
+- **Topics needing work**: Structural and rule induction (confidence 0.0, never correctly answered)
+- **Confidence change**: 0.0 → 0.0 (no change — score of 0.0 applied via EMA)
+- **Unanswered questions remaining on desktop**: 0
+[2026-04-03 15:41:42] Mark Questions: starting...
+[2026-04-03 15:43:59] Mark Questions: completed in 136.7s | 231,991 tokens (in: 224,797, out: 7,194) | $0.2550 | 134.4s
+[2026-04-03 15:43:59] Mark Questions: output: ---
+
+**Summary**
+
+**1 question marked.**
+
+| Topic | Score | Result |
+|---|---|---|
+| dm_structural_rule_induction (Structural & Rule Induction) | 0.7 | PARTIAL |
+
+**Feedback highlights:**
+- Parts (a) and (b) were fully correct — all strings enumerated, right characterisation.
+- The proof structure in (c) was sound (base case + 3 rule cases + conclusion), but the inductive steps lacked formal counting arguments. Should say "w has n 0s and n 1s → 0w1 has n+1 and n+1" rather than informal language.
+[2026-04-03 16:00:00] Auto-generate: 0 unanswered on desktop, generating 10 more to reach 10
+[2026-04-03 16:00:00] Auto-generate: starting (10 questions)...
+[2026-04-03 16:03:32] Auto-generate: OK in 212.2s | 459,965 tokens | $0.5354
+[2026-04-03 16:03:32] Auto-generate: output: All 10 files created. Here's the summary:
+
+---
+
+## 10 Questions Generated (question_1–10.md on Desktop)
+
+**8 New questions** — all from untested topics (confidence 0.0, times_tested = 0), selected by highest exam frequency:
+
+| # | Paper | Module | Topic | Freq |
+|---|-------|--------|-------|------|
+| 1 | P1 | Foundations of CS | OCaml algebraic datatypes | 12/16 |
+| 2 | P1 | OOP (Java) | Access modifiers | 8/16 |
+| 3 | P1 | Algorithms | Sorting algorithm comparison | 12/16 |
+| 4 | P1 | Probabil
+[2026-04-03 16:03:32] Next auto-generate at 04:00 (11.9 hours)
+[2026-04-03 17:04:19] Mark Questions: starting...
+[2026-04-03 17:07:40] Mark Questions: completed in 201.0s | 495,263 tokens (in: 485,208, out: 10,055) | $0.4500 | 198.6s
+[2026-04-03 17:07:40] Mark Questions: output: ---
+
+**1 question marked.**
+
+| Topic | Score | Result |
+|---|---|---|
+| ml_hmm_definition — Hidden Markov Model definition and parameters | 0.7 | PARTIAL |
+
+**Confidence update:** 0.0 → 0.21 (first attempt on this topic)
+**Overall confidence:** 0.0180 → 0.0186
+
+---
+
+**What went well:**
+- Parts (b) and (c) were strong — correct joint probability expression and both complexities right (O(N^T) brute force, O(N²T) Viterbi)
+- Good DP derivation; correctly recognised greedy ≠ Viterbi and self-correcte
+[2026-04-03 18:03:24] Next auto-generate at 04:00 (9.9 hours)
+[2026-04-03 18:03:24] Dashboard running at http://localhost:5050
+[2026-04-03 18:03:24] Knowledge map: /Users/aryaask/Desktop/CS_tripos/knowledge_map.json
+[2026-04-03 18:03:24] Questions go to: /Users/aryaask/Desktop/question_*.md
+[2026-04-03 18:03:24] Auto-generates 10 questions daily at 4:00 AM
+[2026-04-03 18:03:24] Log file: /Users/aryaask/Desktop/CS_tripos/agent.log
+[2026-04-03 18:47:44] Mark Questions: starting...
+[2026-04-03 18:50:22] Mark Questions: completed in 158.3s | 288,288 tokens (in: 280,823, out: 7,465) | $0.5530 | 156.4s
+[2026-04-03 18:50:22] Mark Questions: output: ## Marking Summary
+
+**Questions marked: 2**
+
+| Topic | Score | Result |
+|---|---|---|
+| OCaml Algebraic Datatypes | 0.7 | PARTIAL |
+| Java Access Modifiers | 0.65 | PARTIAL |
+
+**Feedback highlights:**
+- **OCaml**: Parts a–c were excellent. Part d had a conceptual error — tree depth is structural, not semantic (don't `eval` to pick a branch), plus OCaml syntax errors (`in;`).
+- **Java**: Parts a, b, d were strong. Part c was wrong — `protected` access from a different package only works through a
+[2026-04-03 20:45:03] Mark Questions: starting...
+[2026-04-03 20:47:45] Mark Questions: completed in 161.4s | 234,583 tokens (in: 227,452, out: 7,131) | $0.5130 | 157.7s
+[2026-04-03 20:47:45] Mark Questions: output: ## Marking Summary
+
+**Questions marked:** 1
+
+| Topic | Score | Result |
+|-------|-------|--------|
+| Sorting algorithm comparison (`alg_sorting_general`) | 0.4 | PARTIAL |
+
+**Key issues:**
+- Heapsort best case is Θ(n log n), not O(n) — your sum Σlog(i) = Θ(n log n), not O(log n)
+- Heapsort **is** in-place (you said No)
+- Part (b) lower bound proof needs the **decision tree argument**, not the graph/mother-vertex approach you described
+- Stability is about preserving relative order of equal keys,
+[2026-04-03 22:45:29] Mark Questions: starting...
+[2026-04-03 22:47:35] Mark Questions: completed in 126.3s | 254,046 tokens (in: 248,712, out: 5,334) | $0.4580 | 124.3s
+[2026-04-03 22:47:35] Mark Questions: output: ## Marking Summary
+
+**Questions marked: 1**
+
+| Topic | Score | Result |
+|---|---|---|
+| Process scheduling algorithms (`os_process_scheduling`) | 0.6 | PARTIAL |
+
+**Feedback highlights:**
+- Parts (a) and (d) were solid — formulas correct, RR limits well understood
+- Part (b) needs the **exchange argument** for SJF optimality (your argument was hand-wavy)
+- Part (c) missed the **I/O-bound vs CPU-bound** framing of the convoy effect, and **Round Robin** (not SJF) is the classic solution
+
+**Confide
+[2026-04-03 23:23:53] Mark Questions: starting...
+[2026-04-03 23:26:43] Mark Questions: completed in 169.7s | 222,700 tokens (in: 214,197, out: 8,503) | $0.4639 | 168.0s
+[2026-04-03 23:26:43] Mark Questions: output: ## Marking Summary
+
+**Questions marked:** 1
+
+| Topic | Score | Result |
+|---|---|---|
+| Finite State Machine design (`de_fsm_design`) | 0.75 | PARTIAL |
+
+**Feedback highlights:**
+- Your state encoding, K-maps, and next-state logic derivation were all correct
+- Good Moore/Mealy comparison — correctly identified Mealy needs 3 states
+- **Key issue:** The Z column in your state table appears to vary with input for S₃, which contradicts Moore semantics (Z should be 1 for *both* S₃ rows). You explaine
+[2026-04-03 23:47:26] Mark Questions: starting...
+[2026-04-03 23:49:21] Mark Questions: completed in 115.2s | 158,586 tokens (in: 153,610, out: 4,976) | $0.3072 | 113.4s
+[2026-04-03 23:49:21] Mark Questions: output: ---
+
+## Marking Summary
+
+**Questions marked:** 1
+
+| Topic | Score | Result |
+|---|---|---|
+| Security policy and threat modelling (`sse_threat_modelling`) | 0.5 | PARTIAL |
+
+**Feedback highlights:**
+- Good identification of threat actors and attacks in (a), but **insider threats** (staff/invigilators) are a more standard choice than "rival school"
+- **(b) was the weakest part** — generic definitions instead of specific examples tied to the exam system scenario
+- Parameterised queries in (c) was 
+[2026-04-04 00:06:18] Next auto-generate at 04:00 (3.9 hours)
+[2026-04-04 00:06:18] Dashboard running at http://localhost:5050
+[2026-04-04 00:06:18] Knowledge map: /Users/aryaask/Desktop/CS_tripos/knowledge_map.json
+[2026-04-04 00:06:18] Questions go to: /Users/aryaask/Desktop/question_*.md
+[2026-04-04 00:06:18] Auto-generates 10 questions daily at 4:00 AM
+[2026-04-04 00:06:18] Log file: /Users/aryaask/Desktop/CS_tripos/agent.log
+[2026-04-04 00:12:58] Mark Questions: starting...
+[2026-04-04 00:15:21] Mark Questions: completed in 142.6s | 223,012 tokens (in: 216,333, out: 6,679) | $0.4748 | 140.7s
+[2026-04-04 00:15:21] Mark Questions: output: ## Marking Summary
+
+**Questions marked:** 1
+
+| Topic | Score | Result |
+|---|---|---|
+| Amortised analysis (potential method) | 0.85 | CORRECT |
+
+**Topics improved:**
+- `alg_amortised_analysis`: confidence 0.15 → 0.36 (strong performance on potential method derivation)
+
+**Topics needing more work:**
+- Part (e) reasoning could be more explicit about the push-multipop dependency mechanism — you had the right intuition ("pay for pops during pushes") but didn't connect it fully in the explanation se
+[2026-04-04 01:05:10] Next auto-generate at 04:00 (2.9 hours)
+[2026-04-04 01:05:10] Dashboard running at http://localhost:5050
+[2026-04-04 01:05:10] Knowledge map: /Users/aryaask/Desktop/CS_tripos/knowledge_map.json
+[2026-04-04 01:05:10] Questions go to: /Users/aryaask/Desktop/question_*.md
+[2026-04-04 01:05:10] Auto-generates 10 questions daily at 4:00 AM
+[2026-04-04 01:05:10] Log file: /Users/aryaask/Desktop/CS_tripos/agent.log
+[2026-04-04 01:05:30] Convert Nudge: starting...
+[2026-04-04 01:06:47] Convert Nudge: done — 35 topics resolved
+[2026-04-04 04:00:00] Auto-generate: 0 unanswered on desktop, generating 10 more to reach 10
+[2026-04-04 04:00:00] Auto-generate: starting (10 questions)...
+[2026-04-04 04:01:46] Auto-generate: OK in 106.6s | 133,955 tokens | $0.3553
+[2026-04-04 04:01:46] Auto-generate: output: All 10 questions created. Here's the summary:
+
+**Split: 5 nudge / 4 new / 1 recall**
+
+| # | Paper | Module | Topic | Type |
+|---|-------|--------|-------|------|
+| 1 | P1 | OOP | Observer pattern | Nudge |
+| 2 | P1 | OOP | UML class diagrams | Nudge |
+| 3 | P3 | Intro to Graphics | OpenGL pipeline | Nudge |
+| 4 | NST Maths P1 | Integration Techniques | Reduction formulae | Nudge |
+| 5 | P1 | OOP | Template Method pattern | Nudge |
+| 6 | P1 | OOP | Inheritance hierarchy | New (Tier 1, never teste
+[2026-04-04 04:01:46] Next auto-generate at 16:00 (12.0 hours)
+[2026-04-04 12:30:44] Mark Questions: starting...
+[2026-04-04 12:34:02] Mark Questions: completed in 198.5s | 229,144 tokens (in: 220,806, out: 8,338) | $0.5347 | 196.0s
+[2026-04-04 12:34:02] Mark Questions: output: ## Marking Summary
+
+**2 questions marked.**
+
+| # | Topic | Score | Result |
+|---|-------|-------|--------|
+| Q3 | OpenGL rendering pipeline (`gfx_opengl_pipeline`) | 0.55 | PARTIAL |
+| Q6 | Inheritance and class hierarchy design (`java_inheritance_hierarchy`) | 0.6 | PARTIAL |
+
+### What needs more work
+
+**Both topics need continued practice:**
+
+- **OpenGL pipeline (0.55):** You understand the broad strokes but need to nail the specifics — especially that fragment shaders receive *interpolated va
+[2026-04-04 15:00:18] Convert Nudge: starting...
+[2026-04-04 15:01:42] Convert Nudge: done — 28 topics resolved
+[2026-04-04 16:00:00] Skipping auto-generate: already 11 unanswered questions on desktop
+[2026-04-04 16:00:00] Next auto-generate at 04:00 (12.0 hours)
+[2026-04-05 04:00:00] Auto-generate: 8 unanswered on desktop, generating 2 more to reach 10
+[2026-04-05 04:00:00] Auto-generate: starting (2 questions)...
+[2026-04-05 04:00:39] Auto-generate: OK in 39.8s | 85,424 tokens | $0.2139
+[2026-04-05 04:00:39] Auto-generate: output: Done. Here's the summary:
+
+- **2 new questions, 0 recall questions**
+- **Papers covered:** P2, NST_Maths_P1
+- **Why each topic was selected:**
+  - `dm_nfa_to_regex` (question 18) — Tier 1, Group A: never tested, high-frequency exam topic (Discrete Maths, P2)
+  - `ode_second_order` (question 19) — Tier 1, Group A: never tested, very high frequency (6/16 papers), core NST Maths topic
+[2026-04-05 04:00:39] Next auto-generate at 16:00 (12.0 hours)
+[2026-04-05 10:42:12] Mark Questions: starting...
+[2026-04-05 10:44:32] Mark Questions: completed in 139.6s | 226,716 tokens (in: 220,221, out: 6,495) | $0.4850 | 136.0s
+[2026-04-05 10:44:32] Mark Questions: output: ## Marking Summary
+
+**Questions marked**: 1
+
+| Topic | Score | Result |
+|---|---|---|
+| Polynomial factorisation and root-finding | **0.85** | CORRECT |
+
+**Feedback highlights**:
+- Parts (a), (b), (d) were strong — correct method, clear reasoning, good IVT argument
+- Part (c): correct final answer (x = ±1, ±2) but discriminant calculation error (wrote 5² - 4·1 = 21 instead of 5² - 4·1·4 = 9)
+- Minor slip: wrote "f(2) = 0" in parenthetical when the root was x = -2
+
+**Topic update**: `sa_polynomia
+[2026-04-05 15:59:59] Skipping auto-generate: already 10 unanswered questions on desktop
+[2026-04-05 15:59:59] Next auto-generate at 16:00 (0.0 hours)
+[2026-04-05 16:00:00] Skipping auto-generate: already 10 unanswered questions on desktop
+[2026-04-05 16:00:00] Next auto-generate at 04:00 (12.0 hours)
+[2026-04-05 18:18:16] Convert Nudge: starting...
+[2026-04-05 18:19:51] Convert Nudge: done — 36 topics resolved
+[2026-04-05 22:57:33] Convert Nudge: starting...
+[2026-04-05 22:59:33] Convert Nudge: TIMED OUT
+[2026-04-06 03:59:59] Skipping auto-generate: already 10 unanswered questions on desktop
+[2026-04-06 03:59:59] Next auto-generate at 04:00 (0.0 hours)
+[2026-04-06 04:00:00] Skipping auto-generate: already 10 unanswered questions on desktop
+[2026-04-06 04:00:00] Next auto-generate at 16:00 (12.0 hours)
+[2026-04-06 13:53:02] Mark Questions: starting...
+[2026-04-06 13:55:12] Mark Questions: completed in 130.0s | 425,559 tokens (in: 418,203, out: 7,356) | $0.7095 | 126.1s
+[2026-04-06 13:55:12] Mark Questions: output: ## Summary
+
+**Marked**: 1 question
+
+| Topic | Score | Result |
+|---|---|---|
+| dm_homomorphisms_dfa (Homomorphisms of DFAs) | 0.7 | PARTIAL |
+
+**Topic improved**: `dm_homomorphisms_dfa` confidence 0.0 → 0.21
+
+**Needs more work**: Part (c) — proving non-existence of homomorphisms by forcing assignments and deriving contradictions. Student's mod-2 vs mod-4 example actually admits a homomorphism B→A, so it only blocks one direction. Parts (a) and (b) were strong (correct product DFA construction an

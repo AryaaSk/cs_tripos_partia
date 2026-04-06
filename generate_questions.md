@@ -2,79 +2,77 @@
 
 You are generating study questions for Cambridge CS Tripos Part IA exam preparation.
 
-## Step 1: Load State
+## Step 1: Select Topics via Python Script
 
-1. Read the knowledge map at /Users/aryaask/Desktop/CS_tripos/knowledge_map.json
-2. Check the desktop for any existing question files (question_*.md) — note the highest number so you don't overwrite them
-3. Read the last 10 files in /Users/aryaask/Desktop/CS_tripos/history/ to see what was recently tested
+Run this command to select topics using true randomness:
 
-## Step 2: Select Topics and Question Mix
+```
+python3 ~/Desktop/CS_tripos/pick_topics.py <N>
+```
 
-You are generating N questions (default 10 unless told otherwise). Split them into **new questions** and **active recall questions**:
+Where `<N>` is the number of questions to generate (default 10 unless told otherwise).
 
-- **80% new questions**: Fresh questions on topics selected by the priority system below.
-- **20% active recall**: Questions that revisit topics from history where the student previously scored < 0.8. Ask a SIMILAR but NOT identical question — test the same concept from a different angle.
+The script handles all topic selection logic: priority tiers, recency weighting, paper/module spread enforcement, recall candidate selection, and **NST Maths weighting (25% NST / 75% CS within new questions)**. Trust its output completely — do not second-guess or re-select topics.
 
-Round to the nearest whole number. For example:
-- 10 questions → 8 new, 2 recall
-- 5 questions → 4 new, 1 recall
-- 3 questions → 3 new, 0 recall
-- 1 question → 1 new, 0 recall
+The output is JSON with three arrays:
+- `nudge_questions` — topics the student specifically wants to focus on (from `nudge_questions.md`)
+- `new_questions` — fresh topics selected by tier/recency priority
+- `recall_questions` — topics the student previously struggled on (score < 0.8), to revisit from a new angle
 
-### Priority system for NEW questions:
+The split is determined by per-question random rolls: ~30% nudge, ~40% new, ~30% recall.
 
-1. **Never tested** (times_tested = 0) — highest priority. Cover new ground.
-2. **Low confidence** (confidence < 0.3) — these need reinforcement.
-3. **High frequency, low confidence** — topics that appear often in exams but you're weak on.
-4. **Not tested recently** — if last_tested is more than 5 days ago, resurface it.
-5. **Medium confidence** (0.3-0.7) — keep drilling until solid.
-6. **High confidence** (> 0.7) — only revisit occasionally to prevent decay.
+## Step 2: Check Existing Question Files
 
-Spread questions across different papers and modules — don't cluster them all on one topic area.
-
-### Selecting ACTIVE RECALL questions:
-
-1. Look through history files for topics where the student scored < 0.8 (PARTIAL or INCORRECT)
-2. Pick from these candidates with EQUAL weighting — do NOT prefer topics that have been recalled more often. Every topic with a past failure is equally likely to be picked. This prevents a feedback loop where the same topic keeps getting recalled.
-3. If a topic has already been recalled (has RECALL: yes entries in history) AND the most recent recall score was >= 0.8, do NOT recall it again — the student has demonstrated they learned it.
-4. Ask about the SAME concept but phrase the question differently — different angle, different example, or ask them to explain it in a different way
-5. Mark these questions with `RECALL: yes` in the question file so the student knows it's a revisit
+Check the desktop for existing `question_*.md` files. Find the highest existing number N. Start numbering from N+1.
 
 ## Step 3: Generate Questions
 
-For each selected spec point, write a concise conceptual question. The question should:
+For each topic in the script output, use the `description` field to understand exactly what the topic covers — this is the spec definition. Write a question that targets that specific content. The question should be scoped to what the description says, not broader.
 
-- Test UNDERSTANDING, not exam technique
-- Be answerable in 2-5 minutes
-- Have a clear, definitive correct answer
-- Not require writing full proofs (but can ask "outline the key steps of a proof")
-- Match the style and depth of what Cambridge actually tests
+Each question should:
 
-Question types to use:
-- "Explain..." — test conceptual understanding
-- "What is the time complexity of X and why?"
-- "What happens when..."
-- "Compare X and Y"
-- "Give an example of..."
-- "Why does X work / not work?"
-- "Define X and state its key properties"
-- "What are the steps of algorithm X?"
+- Tests **understanding and reasoning**, not surface-level recall
+- Is answerable in 2–5 minutes
+- Has a clear correct answer
+- Does not require writing full proofs (but may ask "outline the key steps")
 
-For active recall questions, explicitly vary the angle from the previous question on that topic. If they were asked to define something last time, ask them to apply it this time. If they were asked for steps, ask them why a step is necessary.
+**Difficulty — aim slightly above comfortable:**
+- Prefer questions that probe **why** something works, not just what it is
+- Prefer **edge cases, failure modes, and tradeoffs** over straightforward definitions
+- Prefer questions where a student who half-understands will give a partially wrong answer
+- Avoid questions with a one-sentence correct answer
+- Definitions are only acceptable if the definition itself is subtle or often confused
+
+Good question types:
+- "Why does X work / fail in the case of Y?"
+- "What is the time complexity of X and why? What happens if [condition changes]?"
+- "Compare X and Y — when would you choose one over the other?"
+- "What are the key invariants / preconditions for X to be correct?"
+- "Give an example where X would fail / give a wrong result"
+- "Explain the relationship between X and Y"
+- "What happens when [edge case]?"
+- "Outline the key steps of algorithm X and explain why step Y is necessary"
+
+For **nudge questions** (`nudge_questions` array):
+- These are topics the student flagged as wanting to focus on — treat them like new questions
+- Mark with `RECALL: no`
+- Use the same difficulty calibration and question types as new questions
+
+For **recall questions** (`recall_questions` array):
+- Vary the angle from the previous question — if they defined something last time, ask them to apply it; if they explained a mechanism, ask about a tradeoff or edge case
+- Do NOT mention what mistake the student made last time
+- Do NOT include the previous score or any hints about what went wrong
+- Mark these with `RECALL: yes`
 
 ## Step 4: Write Question Files
 
-Check the desktop for existing question_*.md files. Find the highest existing number N. Start numbering from N+1.
-
-For each question, create a file on the desktop:
-
-`/Users/aryaask/Desktop/question_<NUMBER>.md`
+Create each file at `/Users/aryaask/Desktop/question_<NUMBER>.md`
 
 Format:
 ```
 PAPER: <P1/P2/P3/NST_Maths_P1/NST_Maths_P2>
 MODULE: <module name>
-TOPIC: <topic_id from knowledge map>
+TOPIC: <topic_id from the script output>
 TOPIC_NAME: <human readable name>
 RECALL: <yes/no>
 
@@ -86,8 +84,9 @@ YOUR ANSWER (write below this line):
 
 ```
 
-Number them sequentially starting from the next available number.
-
 ## Step 5: Confirm
 
-After creating all files, output a summary of what topics you selected, how many are new vs recall, and why.
+After creating all files, output a brief summary:
+- How many new vs recall questions
+- Which papers were covered
+- Why the script selected each topic (one line each, based on the tier/group in the JSON output)

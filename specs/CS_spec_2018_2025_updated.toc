@@ -1,0 +1,66 @@
+\contentsline {section}{\numberline {1}Complete Module Inventory}{3}{section.1}%
+\contentsline {subsection}{\numberline {1.1}All Modules Across All Three Papers}{3}{subsection.1.1}%
+\contentsline {section}{\numberline {2}Paper Structures and Structural Changes}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Paper 1 -- Structure}{3}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Paper 2 -- Structure (Unchanged 2018--2025)}{3}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Paper 3 -- Structure (Unchanged 2018--2025)}{4}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Consolidated Topic and Subtopic Breakdown by Module}{4}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Foundations of Computer Science (Paper 1, Section A)}{4}{subsection.3.1}%
+\contentsline {subsubsection}{\numberline {3.1.1}Subtopics}{4}{subsubsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.2}Object-Oriented Programming (Paper 1, Section B)}{5}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Algorithms (Paper 1, Sections D/E)}{5}{subsection.3.3}%
+\contentsline {subsubsection}{\numberline {3.3.1}Sorting Algorithms (7/8 years)}{5}{subsubsection.3.3.1}%
+\contentsline {subsubsection}{\numberline {3.3.2}Data Structures}{6}{subsubsection.3.3.2}%
+\contentsline {subsubsection}{\numberline {3.3.3}Graph Algorithms}{6}{subsubsection.3.3.3}%
+\contentsline {subsubsection}{\numberline {3.3.4}Algorithm Design Paradigms}{6}{subsubsection.3.3.4}%
+\contentsline {subsubsection}{\numberline {3.3.5}Analysis and Proofs}{7}{subsubsection.3.3.5}%
+\contentsline {subsection}{\numberline {3.4}Introduction to Probability (Paper 1, Section C, 2020--2025)}{7}{subsection.3.4}%
+\contentsline {subsubsection}{\numberline {3.4.1}Distributions Tested}{7}{subsubsection.3.4.1}%
+\contentsline {subsubsection}{\numberline {3.4.2}Key Concepts}{7}{subsubsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.5}Numerical Methods / Numerical Analysis (Paper 1, Section C, 2018--2019 -- Discontinued)}{7}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.6}Digital Electronics (Paper 2, Section A)}{8}{subsection.3.6}%
+\contentsline {subsection}{\numberline {3.7}Operating Systems (Paper 2, Section B)}{8}{subsection.3.7}%
+\contentsline {subsection}{\numberline {3.8}Software and Security Engineering (Paper 2, Section C)}{9}{subsection.3.8}%
+\contentsline {subsection}{\numberline {3.9}Discrete Mathematics (Paper 2, Section D)}{9}{subsection.3.9}%
+\contentsline {subsection}{\numberline {3.10}Databases (Paper 3, Section A)}{10}{subsection.3.10}%
+\contentsline {subsection}{\numberline {3.11}Introduction to Graphics (Paper 3, Section B)}{11}{subsection.3.11}%
+\contentsline {subsection}{\numberline {3.12}Interaction Design (Paper 3, Section C)}{11}{subsection.3.12}%
+\contentsline {subsection}{\numberline {3.13}Machine Learning and Real-World Data (Paper 3, Section D)}{12}{subsection.3.13}%
+\contentsline {section}{\numberline {4}Cross-Paper Topic Overlaps}{13}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Graph Theory and Graph Algorithms}{13}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Proof Techniques}{13}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Complexity and Asymptotic Analysis}{14}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Data Structures}{14}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Probability and Statistics}{14}{subsection.4.5}%
+\contentsline {subsection}{\numberline {4.6}Software Design and Engineering}{14}{subsection.4.6}%
+\contentsline {subsection}{\numberline {4.7}Formal Languages and OCaml Types}{15}{subsection.4.7}%
+\contentsline {subsection}{\numberline {4.8}Security, Privacy, and Human Factors}{15}{subsection.4.8}%
+\contentsline {section}{\numberline {5}Master Frequency Table}{15}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Topics Appearing Every Year (8/8)}{15}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Topics Appearing 6--7 out of 8 Years}{16}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Topics Appearing 4--5 out of 8 Years}{16}{subsection.5.3}%
+\contentsline {section}{\numberline {6}Unified Must-Know Priority List}{17}{section.6}%
+\contentsline {subsection}{\numberline {6.1}TIER 1: Absolute Essentials (appear nearly every year; virtually guaranteed)}{17}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}TIER 2: Very High Priority (appear 3--5 out of 8 years; likely to appear)}{18}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}TIER 3: Moderate Priority (appear 1--2 times but important or trending upward)}{19}{subsection.6.3}%
+\contentsline {section}{\numberline {7}Highest-Value Topics}{19}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Diamond Tier -- Absolute Highest Value}{19}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Gold Tier -- Excellent Value}{20}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Topics That Cross Multiple Papers (Bonus Value)}{21}{subsection.7.3}%
+\contentsline {section}{\numberline {8}Recommended Study Order}{21}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Phase 1: Foundations (Weeks 1--2)}{21}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Phase 2: Core Theory (Weeks 3--4)}{21}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Phase 3: Applied Skills (Weeks 5--6)}{22}{subsection.8.3}%
+\contentsline {subsection}{\numberline {8.4}Phase 4: Breadth and Depth (Weeks 7--8)}{22}{subsection.8.4}%
+\contentsline {subsection}{\numberline {8.5}Phase 5: Final Polish (Week 9+)}{23}{subsection.8.5}%
+\contentsline {section}{\numberline {9}Structural Changes to Papers Over the Years}{23}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Paper 1 Changes}{24}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Paper 2 Changes}{24}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Paper 3 Changes}{24}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}Summary of Trends Across All Papers}{25}{subsection.9.4}%
+\contentsline {section}{\numberline {10}Exam Strategy Notes}{25}{section.10}%
+\contentsline {subsection}{\numberline {10.1}Time Management (All Papers)}{25}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}Paper 1 Strategy}{25}{subsection.10.2}%
+\contentsline {subsection}{\numberline {10.3}Paper 2 Strategy}{25}{subsection.10.3}%
+\contentsline {subsection}{\numberline {10.4}Paper 3 Strategy}{26}{subsection.10.4}%
+\contentsline {subsection}{\numberline {10.5}General Tips}{26}{subsection.10.5}%
