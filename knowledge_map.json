@@ -1,7 +1,7 @@
 {
       "last_updated": "2026-04-04",
       "total_spec_points": 361,
-      "overall_confidence": 0.0296,
+      "overall_confidence": 0.0411,
       "papers": {
             "P1": {
                   "modules": {
@@ -19,19 +19,19 @@
                                     "ocaml_algebraic_datatypes": {
                                           "name": "Algebraic/variant datatypes in OCaml",
                                           "description": "Define custom variant types (e.g., type colour = Red | Blue), records, and use them in functions",
-                                          "confidence": 0.21,
-                                          "times_tested": 1,
+                                          "confidence": 0.327,
+                                          "times_tested": 2,
                                           "times_correct": 0,
-                                          "last_tested": "2026-04-03",
+                                          "last_tested": "2026-04-07",
                                           "frequency": "12/16"
                                     },
                                     "ocaml_higher_order_functions": {
                                           "name": "Higher-order functions (map, fold, filter)",
                                           "description": "Use and implement map, fold_left, fold_right, filter, and function composition in OCaml",
-                                          "confidence": 0.18,
-                                          "times_tested": 1,
+                                          "confidence": 0.291,
+                                          "times_tested": 2,
                                           "times_correct": 0,
-                                          "last_tested": "2026-04-02",
+                                          "last_tested": "2026-04-07",
                                           "frequency": "11/16"
                                     },
                                     "ocaml_pattern_matching": {
@@ -91,10 +91,10 @@
                                     "ocaml_currying": {
                                           "name": "Currying and partial application",
                                           "description": "Understand and use curried functions, partial application, and the difference between curried and tupled arguments",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.18,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-07",
                                           "frequency": "4/16"
                                     },
                                     "ocaml_lazy_evaluation": {
@@ -724,19 +724,19 @@
                                     "alg_dynamic_programming": {
                                           "name": "Dynamic programming",
                                           "description": "Identify optimal substructure, write recursive formulation, memoisation, reduction to known DP problems (LIS/LDS)",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.318,
+                                          "times_tested": 2,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-08",
                                           "frequency": "5/16"
                                     },
                                     "alg_greedy_algorithms": {
                                           "name": "Greedy algorithms",
                                           "description": "Greedy choice property, exchange argument correctness proofs, car refuelling problem",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.18,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-08",
                                           "frequency": "2/16"
                                     },
                                     "alg_network_flow": {
@@ -1213,10 +1213,10 @@
                                     "os_process_scheduling": {
                                           "name": "Process scheduling algorithms",
                                           "description": "FCFS, SJF, SRTF, Round Robin, CFS: compute waiting/turnaround times, understand convoy effect, batch vs interactive",
-                                          "confidence": 0.2745,
-                                          "times_tested": 2,
-                                          "times_correct": 0,
-                                          "last_tested": "2026-04-03",
+                                          "confidence": 0.4022,
+                                          "times_tested": 3,
+                                          "times_correct": 1,
+                                          "last_tested": "2026-04-08",
                                           "frequency": "9/16"
                                     },
                                     "os_access_control": {
@@ -1240,10 +1240,10 @@
                                     "os_process_states": {
                                           "name": "Process states and transitions",
                                           "description": "Process state machine (created, runnable, running, sleeping, zombie), transitions for timer/IO/signals",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.15,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-08",
                                           "frequency": "3/16"
                                     },
                                     "os_ipc": {
@@ -1402,10 +1402,10 @@
                                     "os_disk_scheduling": {
                                           "name": "Disk scheduling",
                                           "description": "Disk scheduling algorithms: FCFS, SSTF, SCAN, C-SCAN, disk structure and access time components",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
-                                          "times_correct": 0,
-                                          "last_tested": null,
+                                          "confidence": 0.255,
+                                          "times_tested": 1,
+                                          "times_correct": 1,
+                                          "last_tested": "2026-04-06",
                                           "frequency": "0/16"
                                     }
                               }
@@ -1608,19 +1608,19 @@
                                     "dm_dfa_construction": {
                                           "name": "DFA construction",
                                           "description": "Construct DFAs from language descriptions, identify what language an automaton accepts",
-                                          "confidence": 0.06,
-                                          "times_tested": 1,
+                                          "confidence": 0.252,
+                                          "times_tested": 2,
                                           "times_correct": 0,
-                                          "last_tested": "2026-04-02",
+                                          "last_tested": "2026-04-06",
                                           "frequency": "13/16"
                                     },
                                     "dm_regular_expressions": {
                                           "name": "Regular expressions",
                                           "description": "Write regular expressions for given languages, analyse regular expression structure",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.21,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-06",
                                           "frequency": "11/16"
                                     },
                                     "dm_nfa_to_dfa": {
@@ -1644,10 +1644,10 @@
                                     "dm_regularity_proofs": {
                                           "name": "Regularity and non-regularity proofs",
                                           "description": "Prove languages regular via DFA/closure, prove non-regular via pumping lemma or closure arguments",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
-                                          "times_correct": 0,
-                                          "last_tested": null,
+                                          "confidence": 0.447,
+                                          "times_tested": 2,
+                                          "times_correct": 1,
+                                          "last_tested": "2026-04-06",
                                           "frequency": "10/16"
                                     },
                                     "dm_fixed_points": {
@@ -1779,10 +1779,10 @@
                                     "dm_pumping_lemma": {
                                           "name": "Pumping lemma",
                                           "description": "Pumping lemma for regular languages, proof structure, using pumping lemma to prove languages are not regular",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
-                                          "times_correct": 0,
-                                          "last_tested": null,
+                                          "confidence": 0.3,
+                                          "times_tested": 1,
+                                          "times_correct": 1,
+                                          "last_tested": "2026-04-06",
                                           "frequency": "0/16"
                                     },
                                     "dm_functions": {
@@ -1890,19 +1890,19 @@
                                     "gfx_ray_tracing": {
                                           "name": "Ray tracing fundamentals",
                                           "description": "Ray equation O+tD, ray-sphere/cone/plane intersection, recursive ray tracing (reflection, refraction), shadow rays",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.21,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-06",
                                           "frequency": "3/9"
                                     },
                                     "gfx_phong_model": {
                                           "name": "Phong reflection model",
                                           "description": "Ambient, diffuse, specular terms with parameters (ka,kd,ks,n), negative dot product handling, diagram with L/N/R/V vectors",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
-                                          "times_correct": 0,
-                                          "last_tested": null,
+                                          "confidence": 0.255,
+                                          "times_tested": 1,
+                                          "times_correct": 1,
+                                          "last_tested": "2026-04-06",
                                           "frequency": "3/9"
                                     },
                                     "gfx_geometric_transformations": {
@@ -1971,10 +1971,10 @@
                                     "gfx_aliasing_antialiasing": {
                                           "name": "Aliasing and anti-aliasing",
                                           "description": "Spatial and temporal aliasing, super-sampling, distributed ray tracing for anti-aliasing",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.18,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-06",
                                           "frequency": "1/9"
                                     },
                                     "gfx_scene_graphs": {
@@ -2159,10 +2159,10 @@
                                     "ml_naive_bayes": {
                                           "name": "Naive Bayes classifier",
                                           "description": "State Naive Bayes formula P(C|features), compute with conditional independence assumption, handle new/missing features",
-                                          "confidence": 0.4461,
-                                          "times_tested": 3,
+                                          "confidence": 0.4773,
+                                          "times_tested": 4,
                                           "times_correct": 1,
-                                          "last_tested": "2026-04-02",
+                                          "last_tested": "2026-04-06",
                                           "frequency": "8/9"
                                     },
                                     "ml_hmm_definition": {
@@ -2204,10 +2204,10 @@
                                     "ml_smoothing": {
                                           "name": "Smoothing (Laplace/add-one)",
                                           "description": "Apply add-one smoothing to avoid zero probabilities, explain when and why smoothing is needed",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.225,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-06",
                                           "frequency": "4/9"
                                     },
                                     "ml_evaluation_metrics": {
@@ -2222,28 +2222,28 @@
                                     "ml_train_test_cross_validation": {
                                           "name": "Train/test splits and cross-validation",
                                           "description": "Design train/test/dev splits, explain k-fold cross-validation, avoid data leakage",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.12,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-06",
                                           "frequency": "5/9"
                                     },
                                     "ml_social_network_analysis": {
                                           "name": "Social network analysis",
                                           "description": "Compute betweenness centrality, graph diameter, clustering coefficient, identify local bridges and connectors",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.165,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-07",
                                           "frequency": "5/9"
                                     },
                                     "ml_newman_girvan": {
                                           "name": "Newman-Girvan community detection",
                                           "description": "Apply Newman-Girvan algorithm (iterative edge removal by betweenness) to find communities in graphs",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.15,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-07",
                                           "frequency": "2/9"
                                     },
                                     "ml_text_classification": {
@@ -2258,10 +2258,10 @@
                                     "ml_significance_testing": {
                                           "name": "Significance testing",
                                           "description": "Sign test, binomial distribution for testing, null hypothesis, one-tailed vs two-tailed tests, Type I/II errors, p-values, effect size vs significance",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.06,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-06",
                                           "frequency": "2/9"
                                     },
                                     "ml_inter_annotator_agreement": {
@@ -2321,10 +2321,10 @@
                                     "ml_betweenness_centrality": {
                                           "name": "Betweenness centrality",
                                           "description": "Brandes algorithm, BFS-based computation, pairwise dependencies, edge betweenness centrality",
-                                          "confidence": 0.0,
-                                          "times_tested": 0,
+                                          "confidence": 0.15,
+                                          "times_tested": 1,
                                           "times_correct": 0,
-                                          "last_tested": null,
+                                          "last_tested": "2026-04-07",
                                           "frequency": "0/16"
                                     },
                                     "ml_kmeans_clustering": {

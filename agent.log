@@ -512,3 +512,21 @@
 **Topic improved**: `dm_homomorphisms_dfa` confidence 0.0 → 0.21
 
 **Needs more work**: Part (c) — proving non-existence of homomorphisms by forcing assignments and deriving contradictions. Student's mod-2 vs mod-4 example actually admits a homomorphism B→A, so it only blocks one direction. Parts (a) and (b) were strong (correct product DFA construction an
+[2026-04-06 16:00:00] Auto-generate: 9 unanswered on desktop, generating 1 more to reach 10
+[2026-04-06 16:00:00] Auto-generate: starting (1 questions)...
+[2026-04-06 16:00:34] Auto-generate: OK in 34.3s | 116,000 tokens | $0.2718
+[2026-04-06 16:00:34] Auto-generate: output: Created `question_20.md`.
+
+**Summary:**
+- 1 new question, 0 recall
+- Paper: P1 (Algorithms)
+- Topic: Fibonacci heaps — selected as Tier 1, Group A (never tested before, confidence 0.0, frequency 2/16 in past papers)
+[2026-04-06 16:00:34] Next auto-generate at 04:00 (12.0 hours)
+[2026-04-07 04:15:22] Skipping auto-generate: already 10 unanswered questions on desktop
+[2026-04-07 04:15:22] Next auto-generate at 16:00 (11.7 hours)
+[2026-04-07 23:39:37] Skipping auto-generate: already 10 unanswered questions on desktop
+[2026-04-07 23:39:37] Next auto-generate at 04:00 (4.3 hours)
+[2026-04-08 04:22:53] Skipping auto-generate: already 10 unanswered questions on desktop
+[2026-04-08 04:22:53] Next auto-generate at 16:00 (11.6 hours)
+[2026-04-08 19:04:53] Skipping auto-generate: already 10 unanswered questions on desktop
+[2026-04-08 19:04:53] Next auto-generate at 04:00 (8.9 hours)
